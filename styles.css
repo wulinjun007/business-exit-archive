@@ -704,3 +704,12 @@ body[data-page="index"] .page-head .lede { font-size: 21px; line-height: 1.5; co
 .matrix table { table-layout: fixed; width: 100%; }
 .matrix th, .matrix td { padding: 7px 5px; }
 .matrix th:first-child, .matrix td:first-child { width: 118px; min-width: 0; }
+.gtable th:nth-child(1), .gtable td:nth-child(1) { width: 24%; }
+.gtable th:nth-child(2), .gtable td:nth-child(2) { width: 40%; }
+.gtable th:nth-child(3), .gtable td:nth-child(3) { width: 7%; }
+.gtable th:nth-child(4), .gtable td:nth-child(4) { width: 11%; }
+.gtable th:nth-child(5), .gtable td:nth-child(5) { width: 10%; }
+@media (max-width: 680px) {
+  section.block > h2 { flex-direction: column; align-items: flex-start; gap: 4px; }
+  section.block > h2 .hint { font-size: 13.5px; }
+}
