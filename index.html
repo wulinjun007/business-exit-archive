@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>检索案例 · 经营退出档案</title>
+<meta name="description" content="按行业、地域、经营模式、事件类型和证据完整程度检索可核查的经营退出记录。">
+<meta name="theme-color" content="#fbfbfd">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="index">
+<a class="skip" href="#main">跳到正文</a>
+<header class="topbar"><div class="topbar__in">
+  <a class="brand" href="index.html">经营退出档案<small>可核查的经营退出记录</small></a>
+  <nav class="nav" aria-label="主导航">
+    <a href="index.html" aria-current="page">检索案例</a>
+    <a href="stats.html">倒闭统计</a>
+    <a href="lessons.html">为什么倒闭</a>
+    <a href="global.html">全球参照</a>
+    <a href="compare.html">比较</a>
+    <a href="submit.html">提交与纠错</a>
+    <a href="method.html">方法与边界</a>
+  </nav>
+  <span class="asof">核查基准日 <b>2026-12-06</b></span>
+</div></header>
+
+<main id="main" class="wrap">
+  <div class="page-head">
+    <div class="kicker">试点版 · 餐饮门店业态 · 事件窗口 2021—2025</div>
+    <h1>别人是怎么关掉的：可核查的记录</h1>
+    <p class="lede">这里每一条状态都能点到法院文书或公司公告的原文，供准备投入、或正在经营的人检查经营假设、识别风险。它是一份按证据逐条核对的小样本，不是名录，也不回答“成功率有多高”。</p>
+  </div>
+
+  <div class="scopebar">
+    <div><b>收录范围</b>中国大陆 · 餐饮门店业态（烘焙、茶饮、火锅等连锁门店型经营）</div>
+    <div><b>事件窗口</b>2021-01-01 至 2025-12-31；每条记录核查至基准日，后续变化持续更新</div>
+    <div><b>不收录</b>只有媒体传闻的“倒闭”；与品牌仅同名或近似的主体；无法脱敏的个人信息</div>
+    <div><b>回答不了</b>行业失败率；单店关店原因；没有进入司法或披露程序的“安静关闭”</div>
+  </div>
+
+  <div class="filters" id="filters" aria-label="筛选条件"></div>
+
+  <div class="results">
+    <div>
+      <div class="results__bar"><span id="count" aria-live="polite"></span><span class="small">按证据完整程度排序；虚线卡片是尚未成为案例的线索</span></div>
+      <div id="cards" class="cards"></div>
+    </div>
+    <aside class="side">
+      <div class="panel"><h3>记录构成（不是失败率）</h3><div id="composition"></div></div>
+      <div class="panel" id="side-gaps"></div>
+      <div class="panel" id="side-qa"></div>
+      <div class="panel"><h3>你的情况这里没有</h3><p class="small" style="margin:0">个体工商户、单店的关闭，公开渠道几乎没有原因记录。如果你愿意授权讲述，<a href="submit.html?kind=lead">可以提交线索</a>。</p></div>
+    </aside>
+  </div>
+</main>
+
+<footer class="site-foot"><div class="site-foot__in">
+  <p class="site-foot__note">本站是试点样本，不是全量名录，也不计算任何失败率。每条记录标注核查基准日与复核状态；未完成的核查明确标注，虚构示例显著注明。内容不构成法律或投资意见。</p>
+  <div class="site-foot__cols">
+    <div><h4>看什么</h4><a href="index.html">检索案例</a><a href="stats.html">倒闭统计</a><a href="lessons.html">为什么倒闭</a><a href="global.html">全球参照</a></div>
+    <div><h4>怎么核对</h4><a href="method.html">方法与边界</a><a href="method.html#statscope">统计口径</a><a href="method.html#versions">版本记录</a><a href="submit.html">提交补充 / 异议 / 纠错</a></div>
+    <div><h4>来源与代码</h4><a href="https://pccz.court.gov.cn/pcajxxw/index/xxwsy" rel="noopener">全国企业破产重整案件信息网</a><a href="https://www1.hkexnews.hk/" rel="noopener">披露易（香港交易所）</a><a href="https://github.com/wulinjun007/business-exit-archive" rel="noopener">GitHub 仓库</a></div>
+  </div>
+  <p class="site-foot__fine">核查基准日 2026-12-06 · 数据版本 v0.2.1-pilot · 本站文字与代码以 MIT 许可发布；引用的法院文书、公司公告版权归原权利人，本站只做定位与少量引用。</p>
+</div></footer>
+<script src="data.js"></script>
+<script src="rules.js"></script>
+<script src="validation-report.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,557 @@
+{
+ "as_of": "2026-12-06",
+ "checked_at": "2026-12-06T07:34:44.972Z",
+ "total": 62,
+ "ok": 50,
+ "failed": 12,
+ "results": [
+  {
+   "ref": "S01",
+   "url": "https://pccz.court.gov.cn/pcajxxw/gkaj/gkajxq?id=3011E48BB7891D8D577324B0F16476F1D",
+   "ok": true,
+   "status": 200,
+   "type": "text/html;charset=UTF-8",
+   "firstChunkBytes": 12981,
+   "finalUrl": "https://pccz.court.gov.cn/pcajxxw/gkaj/gkajxq?id=3011E48BB7891D8D577324B0F16476F1D"
+  },
+  {
+   "ref": "S02",
+   "url": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=13CAAA761A1773058BB733C4DC009A62",
+   "ok": true,
+   "status": 200,
+   "type": "text/html;charset=UTF-8",
+   "firstChunkBytes": 16384,
+   "finalUrl": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=13CAAA761A1773058BB733C4DC009A62"
+  },
+  {
+   "ref": "S02",
+   "url": "https://pccz.court.gov.cn/filedownloads/2024-02-04/files/2cf9f981e69744b8abb61feb0ffd2605?fn=%E5%BC%82%E8%AE%AE%E5%85%AC%E5%91%8A.pdf",
+   "ok": true,
+   "status": 200,
+   "type": "application/octet-stream",
+   "firstChunkBytes": 16025,
+   "finalUrl": "https://pccz.court.gov.cn/filedownloads/2024-02-04/files/2cf9f981e69744b8abb61feb0ffd2605?fn=%E5%BC%82%E8%AE%AE%E5%85%AC%E5%91%8A.pdf"
+  },
+  {
+   "ref": "S03",
+   "url": "https://pccz.court.gov.cn/pcajxxw/pcws/wsxq?id=1CC0B939E1F58FA78B7CA338086D4403",
+   "ok": true,
+   "status": 200,
+   "type": "text/html;charset=UTF-8",
+   "firstChunkBytes": 14724,
+   "finalUrl": "https://pccz.court.gov.cn/pcajxxw/pcws/wsxq?id=1CC0B939E1F58FA78B7CA338086D4403"
+  },
+  {
+   "ref": "S03",
+   "url": "https://pccz.court.gov.cn/filedownloads//writ_entity/6/20250327/ff808081953adeee0195d5297e4e6d6d_1743038021198.pdf",
+   "ok": true,
+   "status": 200,
+   "type": "application/pdf",
+   "firstChunkBytes": 16079,
+   "finalUrl": "https://pccz.court.gov.cn/filedownloads//writ_entity/6/20250327/ff808081953adeee0195d5297e4e6d6d_1743038021198.pdf"
+  },
+  {
+   "ref": "S04",
+   "url": "https://pccz.court.gov.cn/pcajxxw/gkaj/gkajxq?id=d24fb0037518480f9c1c504c85154845",
+   "ok": true,
+   "status": 200,
+   "type": "text/html;charset=UTF-8",
+   "firstChunkBytes": 14181,
+   "finalUrl": "https://pccz.court.gov.cn/pcajxxw/gkaj/gkajxq?id=d24fb0037518480f9c1c504c85154845"
+  },
+  {
+   "ref": "S05",
+   "url": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=050CCB376BA9D1B9CAC892716FB21F1D",
+   "ok": true,
+   "status": 200,
+   "type": "text/html;charset=UTF-8",
+   "firstChunkBytes": 16384,
+   "finalUrl": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=050CCB376BA9D1B9CAC892716FB21F1D"
+  },
+  {
+   "ref": "S05",
+   "url": "https://pccz.court.gov.cn/filedownloads/2024-04-22/%E5%8F%97%E7%90%86%E3%80%81%E5%80%BA%E6%9D%83%E4%BA%BA%E7%94%B3%E6%8A%A5%E3%80%81%E4%B8%80%E5%80%BA%E4%BC%9A%E5%85%AC%E5%91%8A1713759620249.pdf",
+   "ok": false,
+   "status": 404,
+   "type": "text/html; charset=utf-8",
+   "firstChunkBytes": 548,
+   "finalUrl": "https://pccz.court.gov.cn/filedownloads/2024-04-22/%E5%8F%97%E7%90%86%E3%80%81%E5%80%BA%E6%9D%83%E4%BA%BA%E7%94%B3%E6%8A%A5%E3%80%81%E4%B8%80%E5%80%BA%E4%BC%9A%E5%85%AC%E5%91%8A1713759620249.pdf"
+  },
+  {
+   "ref": "S06",
+   "url": "https://pccz.court.gov.cn/pcajxxw/pcws/wsxq?id=B00C067BBC91A978589FFB6E2F63BCCF",
+   "ok": true,
+   "status": 200,
+   "type": "text/html;charset=UTF-8",
+   "firstChunkBytes": 14814,
+   "finalUrl": "https://pccz.court.gov.cn/pcajxxw/pcws/wsxq?id=B00C067BBC91A978589FFB6E2F63BCCF"
+  },
+  {
+   "ref": "S06",
+   "url": "https://pccz.court.gov.cn/filedownloads//writ_entity/6/20250327/ff808081953adeee0195d529bdcc6d6e_1743038037452.pdf",
+   "ok": true,
+   "status": 200,
+   "type": "application/pdf",
+   "firstChunkBytes": 16079,
+   "finalUrl": "https://pccz.court.gov.cn/filedownloads//writ_entity/6/20250327/ff808081953adeee0195d529bdcc6d6e_1743038037452.pdf"
+  },
+  {
+   "ref": "S07",
+   "url": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=F247526EC7A3FEC420AE53814D6BC979",
+   "ok": true,
+   "status": 200,
+   "type": "text/html;charset=UTF-8",
+   "firstChunkBytes": 16384,
+   "finalUrl": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=F247526EC7A3FEC420AE53814D6BC979"
+  },
+  {
+   "ref": "S07",
+   "url": "https://pccz.court.gov.cn/filedownloads/2025-03-27/%E5%AE%A3%E5%91%8A%E7%BB%88%E7%BB%93%E5%85%AC%E5%91%8A1743038076539.pdf",
+   "ok": false,
+   "status": 0,
+   "error": "超时"
+  },
+  {
+   "ref": "S08",
+   "url": "https://pccz.court.gov.cn/pcajxxw/pcws/wsxq?id=7DE0CD6C4531C08334E846DDCEDFD845",
+   "ok": true,
+   "status": 200,
+   "type": "text/html;charset=UTF-8",
+   "firstChunkBytes": 14624,
+   "finalUrl": "https://pccz.court.gov.cn/pcajxxw/pcws/wsxq?id=7DE0CD6C4531C08334E846DDCEDFD845"
+  },
+  {
+   "ref": "S08",
+   "url": "https://pccz.court.gov.cn/filedownloads/2024-03-21/files/c77291107a894e6da82292dd7d9d680c?fn=%E5%8F%97%E7%90%86%E8%A3%81%E5%AE%9A%E4%B9%A6.pdf",
+   "ok": true,
+   "status": 200,
+   "type": "application/octet-stream",
+   "firstChunkBytes": 16016,
+   "finalUrl": "https://pccz.court.gov.cn/filedownloads/2024-03-21/files/c77291107a894e6da82292dd7d9d680c?fn=%E5%8F%97%E7%90%86%E8%A3%81%E5%AE%9A%E4%B9%A6.pdf"
+  },
+  {
+   "ref": "S09",
+   "url": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=a44ee8ad57804ffa9ad0cf51c9805885",
+   "ok": true,
+   "status": 200,
+   "type": "text/html;charset=UTF-8",
+   "firstChunkBytes": 16384,
+   "finalUrl": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=a44ee8ad57804ffa9ad0cf51c9805885"
+  },
+  {
+   "ref": "S10",
+   "url": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=be8bf9acb60a48348b0a4ae4c6196970",
+   "ok": true,
+   "status": 200,
+   "type": "text/html;charset=UTF-8",
+   "firstChunkBytes": 16384,
+   "finalUrl": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=be8bf9acb60a48348b0a4ae4c6196970"
+  },
+  {
+   "ref": "S11",
+   "url": "https://pccz.court.gov.cn/pcajxxw/gkaj/gkajxq?id=dbfaea4de6324aebbf44e44f58e45939",
+   "ok": true,
+   "status": 200,
+   "type": "text/html;charset=UTF-8",
+   "firstChunkBytes": 14384,
+   "finalUrl": "https://pccz.court.gov.cn/pcajxxw/gkaj/gkajxq?id=dbfaea4de6324aebbf44e44f58e45939"
+  },
+  {
+   "ref": "S12",
+   "url": "https://pccz.court.gov.cn/pcajxxw/gkaj/gkajxq?id=f4a5874357ad48e3a8e31b65caa6e769",
+   "ok": true,
+   "status": 200,
+   "type": "text/html;charset=UTF-8",
+   "firstChunkBytes": 14688,
+   "finalUrl": "https://pccz.court.gov.cn/pcajxxw/gkaj/gkajxq?id=f4a5874357ad48e3a8e31b65caa6e769"
+  },
+  {
+   "ref": "S13",
+   "url": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=ab9d6dd7389c41afa7dc0f0d61cf9e00",
+   "ok": true,
+   "status": 200,
+   "type": "text/html;charset=UTF-8",
+   "firstChunkBytes": 16384,
+   "finalUrl": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=ab9d6dd7389c41afa7dc0f0d61cf9e00"
+  },
+  {
+   "ref": "S14",
+   "url": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=D6F91C9FCA7AD9F8A46913718F0E6DCD",
+   "ok": true,
+   "status": 200,
+   "type": "text/html;charset=UTF-8",
+   "firstChunkBytes": 16384,
+   "finalUrl": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=D6F91C9FCA7AD9F8A46913718F0E6DCD"
+  },
+  {
+   "ref": "S15",
+   "url": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=0896788DA0A591C1B28E176620D81B80",
+   "ok": true,
+   "status": 200,
+   "type": "text/html;charset=UTF-8",
+   "firstChunkBytes": 16384,
+   "finalUrl": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=0896788DA0A591C1B28E176620D81B80"
+  },
+  {
+   "ref": "S16",
+   "url": "https://pccz.court.gov.cn/pcajxxw/pcws/wsxq?id=253098961497635FA180CC6B3654C818",
+   "ok": true,
+   "status": 200,
+   "type": "text/html;charset=UTF-8",
+   "firstChunkBytes": 15315,
+   "finalUrl": "https://pccz.court.gov.cn/pcajxxw/pcws/wsxq?id=253098961497635FA180CC6B3654C818"
+  },
+  {
+   "ref": "S16",
+   "url": "https://pccz.court.gov.cn/filedownloads/2025-03-13/%E5%8F%97%E7%90%86%E5%80%BA%E5%8A%A1%E4%BA%BA%E7%9A%84%E7%A0%B4%E4%BA%A7%E6%B8%85%E7%AE%97%E7%94%B3%E8%AF%B7-%E6%B0%91%E4%BA%8B%E8%A3%81%E5%AE%9A%E4%B9%A61741828257001.pdf",
+   "ok": false,
+   "status": 404,
+   "type": "text/html; charset=utf-8",
+   "firstChunkBytes": 548,
+   "finalUrl": "https://pccz.court.gov.cn/filedownloads/2025-03-13/%E5%8F%97%E7%90%86%E5%80%BA%E5%8A%A1%E4%BA%BA%E7%9A%84%E7%A0%B4%E4%BA%A7%E6%B8%85%E7%AE%97%E7%94%B3%E8%AF%B7-%E6%B0%91%E4%BA%8B%E8%A3%81%E5%AE%9A%E4%B9%A61741828257001.pdf"
+  },
+  {
+   "ref": "S17",
+   "url": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=75F373963998ACB7F43B70F3B2638193",
+   "ok": true,
+   "status": 200,
+   "type": "text/html;charset=UTF-8",
+   "firstChunkBytes": 16384,
+   "finalUrl": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=75F373963998ACB7F43B70F3B2638193"
+  },
+  {
+   "ref": "S17",
+   "url": "https://pccz.court.gov.cn/filedownloads/2025-03-18/%E5%8F%97%E7%90%86%E7%A0%B4%E4%BA%A7%E6%B8%85%E7%AE%97%E7%94%B3%E8%AF%B7%E4%B8%80%E6%8C%87%E5%AE%9A%E7%AE%A1%E7%90%86%E4%BA%BA%E4%B8%80%E5%80%BA%E6%9D%83%E7%94%B3%E6%8A%A5%E4%B8%80%E5%80%BA%E4%BC%9A%E5%85%AC%E5%91%8A1742262704658.pdf",
+   "ok": false,
+   "status": 404,
+   "type": "text/html; charset=utf-8",
+   "firstChunkBytes": 548,
+   "finalUrl": "https://pccz.court.gov.cn/filedownloads/2025-03-18/%E5%8F%97%E7%90%86%E7%A0%B4%E4%BA%A7%E6%B8%85%E7%AE%97%E7%94%B3%E8%AF%B7%E4%B8%80%E6%8C%87%E5%AE%9A%E7%AE%A1%E7%90%86%E4%BA%BA%E4%B8%80%E5%80%BA%E6%9D%83%E7%94%B3%E6%8A%A5%E4%B8%80%E5%80%BA%E4%BC%9A%E5%85%AC%E5%91%8A1742262704658.pdf"
+  },
+  {
+   "ref": "S18",
+   "url": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=0827be5def31441da869ac6b61ccc89a",
+   "ok": true,
+   "status": 200,
+   "type": "text/html;charset=UTF-8",
+   "firstChunkBytes": 16384,
+   "finalUrl": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=0827be5def31441da869ac6b61ccc89a"
+  },
+  {
+   "ref": "S19",
+   "url": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=5a0266ecc1ef4bc98524b55c0408ee2c",
+   "ok": true,
+   "status": 200,
+   "type": "text/html;charset=UTF-8",
+   "firstChunkBytes": 16384,
+   "finalUrl": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=5a0266ecc1ef4bc98524b55c0408ee2c"
+  },
+  {
+   "ref": "S20",
+   "url": "https://pccz.court.gov.cn/pcajxxw/pcws/wsxq?id=04DBCDDB66431B6E89B507EE526FC6A3",
+   "ok": true,
+   "status": 200,
+   "type": "text/html;charset=UTF-8",
+   "firstChunkBytes": 15424,
+   "finalUrl": "https://pccz.court.gov.cn/pcajxxw/pcws/wsxq?id=04DBCDDB66431B6E89B507EE526FC6A3"
+  },
+  {
+   "ref": "S20",
+   "url": "https://pccz.court.gov.cn/filedownloads/2025-05-15/%E5%8D%97%E4%BA%AC%E5%85%8B%E8%8E%89%E4%B8%9D%E6%B1%80%E9%A3%9F%E5%93%81%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E7%A0%B4%E4%BA%A7%E5%8F%97%E7%90%86%E8%A3%81%E5%AE%9A%E4%B9%A61747273163374.pdf",
+   "ok": false,
+   "status": 404,
+   "type": "text/html; charset=utf-8",
+   "firstChunkBytes": 548,
+   "finalUrl": "https://pccz.court.gov.cn/filedownloads/2025-05-15/%E5%8D%97%E4%BA%AC%E5%85%8B%E8%8E%89%E4%B8%9D%E6%B1%80%E9%A3%9F%E5%93%81%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E7%A0%B4%E4%BA%A7%E5%8F%97%E7%90%86%E8%A3%81%E5%AE%9A%E4%B9%A61747273163374.pdf"
+  },
+  {
+   "ref": "S21",
+   "url": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=BA60248C3BD678C84F4429536771B94C",
+   "ok": true,
+   "status": 200,
+   "type": "text/html;charset=UTF-8",
+   "firstChunkBytes": 16384,
+   "finalUrl": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=BA60248C3BD678C84F4429536771B94C"
+  },
+  {
+   "ref": "S21",
+   "url": "https://pccz.court.gov.cn/filedownloads/2025-05-15/%E5%8D%97%E4%BA%AC%E5%85%8B%E8%8E%89%E4%B8%9D%E6%B1%80%E9%A3%9F%E5%93%81%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E7%A0%B4%E4%BA%A7%E6%B8%85%E7%AE%97%E5%85%AC%E5%91%8A1747273377046.pdf",
+   "ok": false,
+   "status": 0,
+   "error": "超时"
+  },
+  {
+   "ref": "S22",
+   "url": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=DD0438D485185E0D8114ACDB4E775D55",
+   "ok": true,
+   "status": 200,
+   "type": "text/html;charset=UTF-8",
+   "firstChunkBytes": 16384,
+   "finalUrl": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=DD0438D485185E0D8114ACDB4E775D55"
+  },
+  {
+   "ref": "S22",
+   "url": "https://pccz.court.gov.cn/filedownloads/2025-05-15/%E5%85%8B%E8%8E%89%E4%B8%9D%E6%B1%80%E4%B8%80%E5%80%BA%E4%BC%9A%E5%85%AC%E5%91%8A1747303248773.pdf",
+   "ok": false,
+   "status": 404,
+   "type": "text/html; charset=utf-8",
+   "firstChunkBytes": 548,
+   "finalUrl": "https://pccz.court.gov.cn/filedownloads/2025-05-15/%E5%85%8B%E8%8E%89%E4%B8%9D%E6%B1%80%E4%B8%80%E5%80%BA%E4%BC%9A%E5%85%AC%E5%91%8A1747303248773.pdf"
+  },
+  {
+   "ref": "S23",
+   "url": "https://pccz.court.gov.cn/pcajxxw/gkaj/gkajxq?id=891515BA39045117F5028589E0C1FAD3",
+   "ok": true,
+   "status": 200,
+   "type": "text/html;charset=UTF-8",
+   "firstChunkBytes": 14785,
+   "finalUrl": "https://pccz.court.gov.cn/pcajxxw/gkaj/gkajxq?id=891515BA39045117F5028589E0C1FAD3"
+  },
+  {
+   "ref": "S24",
+   "url": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=E9884D63AD4C685C3187932E25F8C074",
+   "ok": true,
+   "status": 200,
+   "type": "text/html;charset=UTF-8",
+   "firstChunkBytes": 16384,
+   "finalUrl": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=E9884D63AD4C685C3187932E25F8C074"
+  },
+  {
+   "ref": "S25",
+   "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2021/1105/2021110500947_c.pdf",
+   "ok": true,
+   "status": 200,
+   "type": "application/pdf",
+   "firstChunkBytes": 1016,
+   "finalUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2021/1105/2021110500947_c.pdf"
+  },
+  {
+   "ref": "S26",
+   "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2022/0221/2022022100088_c.pdf",
+   "ok": true,
+   "status": 200,
+   "type": "application/pdf",
+   "firstChunkBytes": 979,
+   "finalUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2022/0221/2022022100088_c.pdf"
+  },
+  {
+   "ref": "S27",
+   "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2022/0323/2022032301012_c.pdf",
+   "ok": true,
+   "status": 200,
+   "type": "application/pdf",
+   "firstChunkBytes": 15512,
+   "finalUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2022/0323/2022032301012_c.pdf"
+  },
+  {
+   "ref": "S28",
+   "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2023/0330/2023033001797_c.pdf",
+   "ok": true,
+   "status": 200,
+   "type": "application/pdf",
+   "firstChunkBytes": 923,
+   "finalUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2023/0330/2023033001797_c.pdf"
+  },
+  {
+   "ref": "S29",
+   "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0326/2024032601044_c.pdf",
+   "ok": true,
+   "status": 200,
+   "type": "application/pdf",
+   "firstChunkBytes": 15512,
+   "finalUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0326/2024032601044_c.pdf"
+  },
+  {
+   "ref": "S30",
+   "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0307/2025030700675_c.pdf",
+   "ok": true,
+   "status": 200,
+   "type": "application/pdf",
+   "firstChunkBytes": 979,
+   "finalUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0307/2025030700675_c.pdf"
+  },
+  {
+   "ref": "S31",
+   "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2023/0403/2023040300040_c.pdf",
+   "ok": true,
+   "status": 200,
+   "type": "application/pdf",
+   "firstChunkBytes": 979,
+   "finalUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2023/0403/2023040300040_c.pdf"
+  },
+  {
+   "ref": "S32",
+   "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2024/1023/2024102300823.pdf",
+   "ok": true,
+   "status": 200,
+   "type": "application/pdf",
+   "firstChunkBytes": 981,
+   "finalUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2024/1023/2024102300823.pdf"
+  },
+  {
+   "ref": "S33",
+   "url": "https://www.court.gov.cn/zixun/xiangqing/314461.html",
+   "ok": true,
+   "status": 200,
+   "type": "text/html; charset=utf-8",
+   "firstChunkBytes": 12886,
+   "finalUrl": "https://www.court.gov.cn/zixun/xiangqing/314461.html"
+  },
+  {
+   "ref": "S34",
+   "url": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_11169835.html",
+   "ok": false,
+   "status": 0,
+   "error": "Error: 809D90EC01000000:error:0A000132:SSL routines:tls_process_ske_ecdhe:bad ecpoint:../deps/openssl/openssl/ssl/statem"
+  },
+  {
+   "ref": "S35",
+   "url": "https://www.21jingji.com/article/20230403/herald/4d5799bcb1d7585a3360805a93c665d6.html",
+   "ok": true,
+   "status": 200,
+   "type": "text/html",
+   "firstChunkBytes": 16384,
+   "finalUrl": "https://www.21jingji.com/article/20230403/herald/4d5799bcb1d7585a3360805a93c665d6.html"
+  },
+  {
+   "ref": "S36",
+   "url": "http://www.ce.cn/cysc/sp/info/202304/22/t20230422_38512859.shtml",
+   "ok": true,
+   "status": 200,
+   "type": "text/html",
+   "firstChunkBytes": 2558,
+   "finalUrl": "http://www.ce.cn/cysc/sp/info/202304/22/t20230422_38512859.shtml"
+  },
+  {
+   "ref": "S37",
+   "url": "https://m.bjnews.com.cn/detail/1706156577169815.html",
+   "ok": true,
+   "status": 200,
+   "type": "text/html; charset=UTF-8",
+   "firstChunkBytes": 16384,
+   "finalUrl": "https://m.bjnews.com.cn/detail/1706156577169815.html"
+  },
+  {
+   "ref": "S38",
+   "url": "https://www.yicai.com/news/101970814.html",
+   "ok": true,
+   "status": 200,
+   "type": "text/html; charset=utf-8",
+   "firstChunkBytes": 16384,
+   "finalUrl": "https://www.yicai.com/news/101970814.html"
+  },
+  {
+   "ref": "S39",
+   "url": "https://www.tmtpost.com/6902269.html",
+   "ok": true,
+   "status": 200,
+   "type": "text/html;charset=utf-8",
+   "firstChunkBytes": 16384,
+   "finalUrl": "https://www.tmtpost.com/6902269.html"
+  },
+  {
+   "ref": "S40",
+   "url": "https://36kr.com/p/2022474419367168",
+   "ok": true,
+   "status": 200,
+   "type": "text/html",
+   "firstChunkBytes": 16152,
+   "finalUrl": "https://36kr.com/p/2022474419367168"
+  },
+  {
+   "ref": "CAT-01",
+   "url": "https://pccz.court.gov.cn/pcajxxw/index/xxwsy",
+   "ok": true,
+   "status": 200,
+   "type": "text/html;charset=UTF-8",
+   "firstChunkBytes": 16384,
+   "finalUrl": "https://pccz.court.gov.cn/pcajxxw/index/xxwsy"
+  },
+  {
+   "ref": "CAT-02",
+   "url": "https://www.gsxt.gov.cn/",
+   "ok": false,
+   "status": 521,
+   "type": "",
+   "firstChunkBytes": 869,
+   "finalUrl": "https://www.gsxt.gov.cn/"
+  },
+  {
+   "ref": "CAT-03",
+   "url": "https://wenshu.court.gov.cn/",
+   "ok": true,
+   "status": 200,
+   "type": "text/html; charset=utf-8",
+   "firstChunkBytes": 2374,
+   "finalUrl": "https://wenshu.court.gov.cn/"
+  },
+  {
+   "ref": "CAT-04",
+   "url": "http://zxgk.court.gov.cn/",
+   "ok": true,
+   "status": 200,
+   "type": "text/html; charset=utf-8",
+   "firstChunkBytes": 16384,
+   "finalUrl": "https://zxgk.court.gov.cn/"
+  },
+  {
+   "ref": "CAT-05",
+   "url": "https://rmfygg.court.gov.cn/",
+   "ok": true,
+   "status": 200,
+   "type": "text/html;charset=UTF-8",
+   "firstChunkBytes": 16384,
+   "finalUrl": "https://rmfygg.court.gov.cn/"
+  },
+  {
+   "ref": "CAT-06",
+   "url": "http://www.cninfo.com.cn/",
+   "ok": true,
+   "status": 200,
+   "type": "text/html;charset=utf-8",
+   "firstChunkBytes": 1049,
+   "finalUrl": "http://www.cninfo.com.cn/"
+  },
+  {
+   "ref": "CAT-07",
+   "url": "https://www.hkexnews.hk/",
+   "ok": true,
+   "status": 200,
+   "type": "text/html",
+   "firstChunkBytes": 9165,
+   "finalUrl": "https://www.hkexnews.hk/index.htm"
+  },
+  {
+   "ref": "CAT-08",
+   "url": "https://www.court.gov.cn/",
+   "ok": true,
+   "status": 200,
+   "type": "text/html; charset=utf-8",
+   "firstChunkBytes": 15748,
+   "finalUrl": "https://www.court.gov.cn/index.html"
+  },
+  {
+   "ref": "CAT-09",
+   "url": "https://www.sz.gov.cn/",
+   "ok": false,
+   "status": 0,
+   "error": "Error: 809D90EC01000000:error:0A000132:SSL routines:tls_process_ske_ecdhe:bad ecpoint:../deps/openssl/openssl/ssl/statem"
+  },
+  {
+   "ref": "CAT-10",
+   "url": "https://jyj.syggs.mofcom.gov.cn/",
+   "ok": false,
+   "status": 0,
+   "error": "Error: Client network socket disconnected before secure TLS connection was established"
+  },
+  {
+   "ref": "CAT-11",
+   "url": "https://www.creditchina.gov.cn/",
+   "ok": false,
+   "status": 412,
+   "type": "text/html; charset=utf-8",
+   "firstChunkBytes": 2655,
+   "finalUrl": "https://www.creditchina.gov.cn/"
+  }
+ ]
+}

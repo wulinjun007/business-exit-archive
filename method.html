@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>方法与边界 · 经营退出档案</title>
+<meta name="description" content="经营退出档案的收录规则、证据分级、状态定义、来源访问条件、统计口径与已知缺口。">
+<meta name="theme-color" content="#fbfbfd">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="method">
+<a class="skip" href="#main">跳到正文</a>
+<header class="topbar"><div class="topbar__in">
+  <a class="brand" href="index.html">经营退出档案<small>可核查的经营退出记录</small></a>
+  <nav class="nav" aria-label="主导航">
+    <a href="index.html">检索案例</a>
+    <a href="stats.html">倒闭统计</a>
+    <a href="lessons.html">为什么倒闭</a>
+    <a href="global.html">全球参照</a>
+    <a href="compare.html">比较</a>
+    <a href="submit.html">提交与纠错</a>
+    <a href="method.html" aria-current="page">方法与边界</a>
+  </nav>
+  <span class="asof">核查基准日 <b>2026-12-06</b></span>
+</div></header>
+
+<main id="main" class="wrap">
+  <div class="page-head">
+    <div class="kicker">方法与边界</div>
+    <h1>这份档案怎么做的，以及它做不到什么</h1>
+    <p class="lede">读案例之前先读这一页：哪些东西被收录、状态怎么判定、证据分几等、数字从哪里来。知道边界，案例才有用。</p>
+  </div>
+
+  <div class="layout">
+    <nav class="rail" aria-label="页内导航">
+      <h4>本页内容</h4>
+      <a href="#scope">收录与排除</a>
+      <a href="#claims">判断的四种类型</a>
+      <a href="#levels">证据完整程度</a>
+      <a href="#status">四类状态</a>
+      <a href="#forbid">禁止的推导</a>
+      <a href="#sources">来源与访问条件</a>
+      <a href="#searches">我们查了什么</a>
+      <a href="#stat">统计说明</a>
+      <a href="#statscope">倒闭统计的口径</a>
+      <a href="#causecode">原因编码</a>
+      <a href="#privacy">个人信息与授权</a>
+      <a href="#process">质量与更新流程</a>
+      <a href="#correction">纠错的独立性</a>
+      <a href="#gaps">已知缺口</a>
+      <a href="#qa">发布前校验</a>
+      <a href="#versions">数据集版本记录</a>
+    </nav>
+
+    <div class="main">
+      <section class="block" id="scope" style="border-top:0;padding-top:6px"><h2>收录与排除</h2>
+        <div class="deflist">
+          <div class="def"><b>收录</b><span>在中国大陆登记的经营主体（公司、个体工商户）及依法进入个人破产程序的自然人；属于餐饮门店业态；在事件窗口内发生可核查的退出类事件；<b>至少有一份可核对的一手材料</b>（法院文书、登记记录、公司原始披露，或经授权的第一手经营记录）。</span></div>
+          <div class="def"><b>对照</b><span>相近条件下仍在经营、主动收缩后恢复、或亏损收缩但仍在经营的记录，用来检验经验的边界。</span></div>
+          <div class="def"><b>排除</b><span>只有媒体传闻或搜索摘要的“倒闭”（登记为待核线索，不发布为案例）；与品牌仅同名、近音或近形的主体；无法完成脱敏的个人信息；非法经营活动。</span></div>
+          <div class="def"><b>记录单位</b><span>以法人或个体工商户为单位。品牌、集团是聚合层，不持有法律状态。门店是经营单位，关店不改变主体状态。</span></div>
+          <div class="def"><b>暂不回答</b><span>行业或地区的失败率与存活率；单店层面的关店原因分布；未进入司法或披露程序的关闭；深圳以外地区的个人破产；个案的精确负债总额（只展示法院或管理人载明的数字）；一家公司从停业到申请破产隔了多久（文书一般不载明停业日期）；非上市公司为什么经营失败（没有经营期材料）。</span></div>
+        </div></section>
+
+      <section class="block" id="claims"><h2>每条判断的四种类型</h2><div id="ctypes"></div>
+        <p class="small muted" style="margin-top:12px">时间线与判断列表里的每个标签都对应以上四类之一。把“当事人自述”当成事实，是把案例读错的最常见方式。</p></section>
+
+      <section class="block" id="levels"><h2>证据完整程度</h2><div id="levels-list"></div>
+        <p class="small muted" style="margin-top:12px">等级决定一条记录能展示什么：L0 不显示时间线；L1、L2 只做事件记录；L3 以上才做复盘，且原因不作结论。</p></section>
+
+      <section class="block" id="status"><h2>四类状态分开维护</h2>
+        <div class="table-wrap"><table class="table"><thead><tr><th>维度</th><th>取值</th><th>依据</th></tr></thead><tbody>
+          <tr><td><b>经营状态</b></td><td>正常经营 / 部分停业 / 暂停营业 / 停止经营（推断）/ 未知</td><td>门店现场、平台状态、公司披露、法院文书。确认不了就写“未知”，推断必须标“推断”。</td></tr>
+          <tr><td><b>登记状态</b></td><td>存续 / 在业 / 吊销 / 吊销未注销 / 注销 / 迁出 / 未核验 / 未识别 / 不适用</td><td>只采信国家企业信用信息公示系统的查询结果，并记录核验日期。本次试点所有登记状态均为“未核验”。</td></tr>
+          <tr><td><b>司法程序</b></td><td>未见破产程序记录 / 破产申请审查中 / 已受理破产清算 / 已宣告破产 / 程序已终结 / 个人破产程序</td><td>由可核对的法院文书自动推导，同时记录法院、案号、适用规则、法域与核验日期。只有受理之后超过一年没有新文书时，写“后续进展未取得”。</td></tr>
+          <tr><td><b>经济结果</b></td><td>确认债权、可分配财产、各顺位清偿比例、是否资不抵债</td><td>只用法院或管理人载明的数字，注明时点与口径。没有就写未知，不用媒体报道的金额替代。</td></tr>
+        </tbody></table></div></section>
+
+      <section class="block" id="forbid"><h2>禁止的推导</h2>
+        <p>以下每一条都对应测试集里的一个用例。站内任何页面都不得出现这种推导。</p>
+        <div class="deflist">
+          <div class="def"><b>关店 → 经营失败</b><span>不成立。海底捞 2021 年关闭 276 家餐厅，此后继续经营。</span></div>
+          <div class="def"><b>注销或吊销 → 破产</b><span>不成立。登记状态与司法程序是两个独立维度。</span></div>
+          <div class="def"><b>欠款、被执行、执行终本 → 破产</b><span>不成立。执行终本可能成为破产申请的事实基础，但它本身不是破产。</span></div>
+          <div class="def"><b>被申请破产 → 破产</b><span>不成立。申请、审查、受理、宣告是四个节点，对应四种状态。</span></div>
+          <div class="def"><b>程序终结 → 债务已清偿</b><span>不成立。多数因无财产可供分配而终结。</span></div>
+          <div class="def"><b>一个法人破产 → 品牌、集团或创始人破产</b><span>不成立。每个法人独立进入程序；个人破产另有法定条件。</span></div>
+          <div class="def"><b>创业失败 → 个人破产</b><span>不成立。个人破产是法定程序，目前仅深圳经济特区有专门立法。</span></div>
+          <div class="def"><b>关键词命中 → 该主体涉案</b><span>不成立。按“海底捞”检索到的破产案件，债务人都不是上市公司本身。</span></div>
+          <div class="def"><b>多篇报道 → 多方证实</b><span>不成立。同源转载只算一个来源。</span></div>
+          <div class="def"><b>公司自述的原因 → 已证实的原因</b><span>不成立。只标为自述。</span></div>
+          <div class="def"><b>未检索到 → 没有发生</b><span>不成立。只说明在已查的渠道里没有找到。</span></div>
+          <div class="def"><b>案号带“破” → 已经受理破产</b><span>不成立。样本里（2025）粤19破158号名下是“驳回破产清算申请公告”。</span></div>
+          <div class="def"><b>文书标题含“终结” → 已经宣告破产</b><span>不成立。只说明标题写了终结；宣告要看标题或正文有没有写。</span></div>
+          <div class="def"><b>案件页写着“申请人：债务人” → 债务人自己申请了破产</b><span>不成立。本站最初就是这样读错的：逐份读文书正文后，写明申请人的案件以债权人为主，字段与正文相反。案件页的“申请人”“债务人”栏都不作判断依据，以文书正文为准。</span></div>
+          <div class="def"><b>字段或标题里没有 → 没有发生</b><span>不成立。只读字段会漏掉正文里的写法（“根据 ××× 的申请”），只读标题会漏掉正文里的日期和金额；读不到的记“未知”，不记“没有”。</span></div>
+          <div class="def"><b>多家公司都写了“消费疲软” → 这就是倒闭原因</b><span>不成立。共同背景区分不了谁倒下；公司自述只标为自述。</span></div>
+        </div></section>
+
+      <section class="block" id="sources"><h2>来源与访问条件 <span class="hint">本次实测，不代表长期可用</span></h2>
+        <p>不预设任何来源可以批量抓取、实时更新或完整覆盖。每个渠道都在基准日实际测试过，条件写在下表。</p><div id="catalog"></div></section>
+
+      <section class="block" id="searches"><h2>我们查了什么 <span class="hint">检索记录，用来界定覆盖范围</span></h2><div id="searches"></div></section>
+
+      <section class="block" id="stat"><h2>统计说明 <span class="hint">每个数字都带来源、范围、期间与方法</span></h2><div id="stat-body"></div></section>
+
+      <section class="block" id="statscope"><h2>倒闭统计的口径 <span class="hint">机器编码，未经人工逐条复核</span></h2><div id="statscope-body"></div></section>
+
+      <section class="block" id="causecode"><h2>原因编码 <span class="hint">三层分开记录，空白不补默认原因</span></h2><div id="causecode-body"></div></section>
+
+      <section class="block" id="privacy"><h2>个人信息与授权</h2>
+        <div class="deflist">
+          <div class="def"><b>一律不展示</b><span>出生日期、住址、证件号码、电话、邮箱。法院文书与管理人公告中常含这些信息，本站在摘录时就已去除。</span></div>
+          <div class="def"><b>姓名</b><span>只以公开职务出现（如裁定书载明的法定代表人）；普通当事人显示为“姓＋某”；官方文本已匿名的沿用其匿名方式。</span></div>
+          <div class="def"><b>非公开经营材料</b><span>须提交人确认有权提供并同意展示，展示范围不超出授权范围；授权可以撤回，撤回后下架对应内容。</span></div>
+          <div class="def"><b>摘录</b><span>原文摘录如做了脱敏替换，会在摘录处标明“人名已替换”，其余文字不改。</span></div>
+        </div></section>
+
+      <section class="block" id="process"><h2>质量与更新流程</h2>
+        <div class="deflist">
+          <div class="def"><b>采集</b><span>按法人全称或品牌词在法院平台与披露平台检索；媒体只用于发现线索。</span></div>
+          <div class="def"><b>主体核对</b><span>逐份核对债务人全称，要求完全一致；名称相近、同音的另立主体。平台字段与文书正文冲突时以正文为准，并登记冲突。</span></div>
+          <div class="def"><b>字段抽取</b><span>AI 可以辅助抽取与整理，但每个字段都要带来源编号、定位与原文摘录。</span></div>
+          <div class="def"><b>证据复核</b><span>重要状态、数字和原因判断经人工复核后才发布：事实须有可核对的一手材料；数字须能重算；原因须标明推断与未知项。脱敏扫描与边界测试集必须全部通过。</span></div>
+          <div class="def"><b>发布</b><span>所有页面从同一份数据渲染，状态只由规则模块推导。更正一处，品牌页、列表与统计同步更新。</span></div>
+          <div class="def"><b>持续更新</b><span>每条记录保留最近核查日期；进入程序的记录按最新文书更新状态；更正写明原因、变更字段与复核人。</span></div>
+        </div></section>
+
+      <section class="block" id="correction"><h2>纠错的独立性</h2>
+        <p>纠错处理依据证据进行，不能受付费或商业合作影响。本站不出售处理优先级，不接受以删改、淡化或提前处理为目的的付费或合作；存在利益冲突的审核人须回避；处理结果（不含个人信息）公开显示。被异议的内容在处理期间保持不变，并加注“有异议待处理”。</p></section>
+
+      <section class="block" id="gaps"><h2>已知缺口</h2><div id="gaps-list"></div></section>
+
+      <section class="block" id="qa"><h2>发布前校验 <span class="hint">数据与规则函数的自动检查</span></h2><div id="qa-body"></div></section>
+
+      <section class="block" id="versions"><h2>数据集版本记录</h2><div id="dataset-versions"></div></section>
+    </div>
+  </div>
+</main>
+
+<footer class="site-foot"><div class="site-foot__in">
+  <p class="site-foot__note">本站是试点样本，不是全量名录，也不计算任何失败率。每条记录标注核查基准日与复核状态；未完成的核查明确标注，虚构示例显著注明。内容不构成法律或投资意见。</p>
+  <div class="site-foot__cols">
+    <div><h4>看什么</h4><a href="index.html">检索案例</a><a href="stats.html">倒闭统计</a><a href="lessons.html">为什么倒闭</a><a href="global.html">全球参照</a></div>
+    <div><h4>怎么核对</h4><a href="method.html">方法与边界</a><a href="method.html#statscope">统计口径</a><a href="method.html#versions">版本记录</a><a href="submit.html">提交补充 / 异议 / 纠错</a></div>
+    <div><h4>来源与代码</h4><a href="https://pccz.court.gov.cn/pcajxxw/index/xxwsy" rel="noopener">全国企业破产重整案件信息网</a><a href="https://www1.hkexnews.hk/" rel="noopener">披露易（香港交易所）</a><a href="https://github.com/wulinjun007/business-exit-archive" rel="noopener">GitHub 仓库</a></div>
+  </div>
+  <p class="site-foot__fine">核查基准日 2026-12-06 · 数据版本 v0.2.1-pilot · 本站文字与代码以 MIT 许可发布；引用的法院文书、公司公告版权归原权利人，本站只做定位与少量引用。</p>
+</div></footer>
+<script src="data.js"></script>
+<script src="rules.js"></script>
+<script src="stats.js"></script>
+<script src="validation-report.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+{
+ "ingested_at": "2026-12-06T09:17:14.294Z",
+ "as_of": "2026-12-06",
+ "source_dir_note": "采集脚本输出位于临时目录，不属于仓库；入库的是脱敏后的副本。",
+ "files": {
+  "cases.json": {
+   "bytes": 93744,
+   "sha256": "5761492784e8fd9a0715e3145a09a3be7a8066ad530f918a19c1e0c527676c56",
+   "records": 180
+  },
+  "docs.json": {
+   "bytes": 247551,
+   "sha256": "742f3ed69e2babbf8865bd28ee4d767f60d9951d590ab57700889da269369083",
+   "records": 164
+  },
+  "bodies.json": {
+   "bytes": 121710,
+   "sha256": "1ee6a20347de5097a6838132b60eaec85dfb10bdd1ec2bc76f9e5a3f80a39fae",
+   "records": 35
+  }
+ },
+ "changed": {
+  "title_person": 2,
+  "applicant_name": 0,
+  "respondent_masked": 0,
+  "org_name_dropped": 0
+ }
+}

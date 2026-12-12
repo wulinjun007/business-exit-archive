@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>提交与纠错 · 经营退出档案</title>
+<meta name="theme-color" content="#fbfbfd">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="submit">
+<a class="skip" href="#main">跳到正文</a>
+<header class="topbar"><div class="topbar__in">
+  <a class="brand" href="index.html">经营退出档案<small>可核查的经营退出记录</small></a>
+  <nav class="nav" aria-label="主导航">
+    <a href="index.html">检索案例</a>
+    <a href="stats.html">倒闭统计</a>
+    <a href="lessons.html">为什么倒闭</a>
+    <a href="global.html">全球参照</a>
+    <a href="compare.html">比较</a>
+    <a href="submit.html" aria-current="page">提交与纠错</a>
+    <a href="method.html">方法与边界</a>
+  </nav>
+  <span class="asof">核查基准日 <b>2026-12-06</b></span>
+</div></header>
+
+<main id="main" class="wrap">
+  <div class="page-head">
+    <div class="kicker">补充材料 · 异议 · 纠错 · 线索</div>
+    <h1>提交补充材料、异议或纠错</h1>
+    <p class="lede">处理只依据证据。付费、合作、广告或任何商业关系都不会改变处理顺序与结果，也不会让某条记录被隐藏、淡化或提前处理。</p>
+  </div>
+  <div class="notice notice--info"><p><b>原型说明：</b>这个页面的提交只保存在你当前的浏览器里，不会发送到任何服务器。标有“虚构示例”的工单只用来演示状态流转，不是真实提交。</p></div>
+
+  <div class="layout">
+    <nav class="rail" aria-label="页内导航">
+      <h4>本页内容</h4>
+      <a href="#sec-form">提交</a>
+      <a href="#sec-lookup">查询处理结果</a>
+      <a href="#sec-mine">我的提交</a>
+      <a href="#sec-demo">状态示例</a>
+      <a href="#sec-rules">处理规则</a>
+    </nav>
+    <div class="main">
+      <section class="block" id="sec-form" style="border-top:0;padding-top:6px"><h2>提交</h2>
+        <form class="form" id="submit-form" novalidate>
+          <div class="field"><span class="lbl">类型</span>
+            <div class="radios">
+              <label><input type="radio" name="kind" value="补充材料" checked>补充材料</label>
+              <label><input type="radio" name="kind" value="异议">异议</label>
+              <label><input type="radio" name="kind" value="纠错">纠错</label>
+              <label><input type="radio" name="kind" value="线索">线索</label>
+            </div></div>
+          <div class="field"><label for="f-target">针对哪条记录或判断</label><select id="f-target" name="target"></select></div>
+          <div class="field"><label for="f-claim">你要说明的内容</label><textarea id="f-claim" name="claim" required placeholder="例：页面写该主体“程序进行中”，但我查到法院已于某日公告终结。"></textarea>
+            <div class="help">请写清楚：哪个判断、你认为哪里不对、依据是什么。</div></div>
+          <div class="field"><label for="f-evidence">材料：链接、文书编号，或你持有的原始记录</label><textarea id="f-evidence" name="evidence" placeholder="例：https://…（法院公告链接）；案号（2025）…；或：我是该店经营者，可提供停业前 12 个月的流水与租约。"></textarea>
+            <div class="help">没有可定位材料的异议，会以“待补充材料”显示在对应记录上；补充之前，原判断保持不变，并标注“有异议待处理”。</div></div>
+          <div class="field"><span class="lbl">你与当事方的关系</span>
+            <div class="radios">
+              <label><input type="radio" name="relation" value="当事人">我是当事人</label>
+              <label><input type="radio" name="relation" value="第三方" checked>我是无关的第三方</label>
+              <label><input type="radio" name="relation" value="不愿说明">我不愿说明</label>
+            </div></div>
+          <div class="field"><label for="f-contact">联系方式（选填）</label><input id="f-contact" type="email" name="contact" placeholder="仅用于向你核实，不公开">
+            <div class="help">联系方式不会出现在页面上，也不会用于任何推广。</div></div>
+          <div class="field check"><input type="checkbox" id="c-redact" name="consent-redact" value="yes"><label for="c-redact"><b>脱敏与授权。</b>我同意按脱敏规则处理我提交的内容：自然人姓名显示为“姓＋某”，出生日期、住址、证件号、电话、邮箱不展示。如涉及非公开经营材料，我确认我有权提供，并同意在上述范围内展示。</label></div>
+          <div class="field check"><input type="checkbox" id="c-truth" name="consent-truth" value="yes"><label for="c-truth"><b>真实性与独立性。</b>我确认所述内容真实；我理解处理只依据证据，与是否付费或合作无关；我理解处理结果（不含个人信息）会公开显示在对应记录上。</label></div>
+          <div id="form-errors"></div>
+          <div><button class="btn btn--primary" type="submit">提交</button></div>
+        </form>
+        <div id="done" style="margin-top:18px"></div>
+      </section>
+
+      <section class="block" id="sec-lookup"><h2>查询处理结果</h2>
+        <form id="lookup" class="filters__row"><input class="pill" style="padding:7px 14px" id="lookup-id" type="text" placeholder="输入工单编号，如 TK-…" aria-label="工单编号"><button class="btn" type="submit">查询</button></form>
+        <div id="lookup-result"></div>
+      </section>
+
+      <section class="block" id="sec-mine"><h2>我在本浏览器的提交</h2><div id="mine"></div></section>
+
+      <section class="block" id="sec-demo"><h2>处理状态示例 <span class="hint">虚构数据，仅演示流程</span></h2>
+        <div class="notice notice--lead"><p>下面三条工单是<b>虚构的</b>，不是任何人的真实提交，也不是案例。它们只说明一条提交会经历哪些状态。</p></div>
+        <div id="demo"></div></section>
+
+      <section class="block" id="sec-rules"><h2>处理规则</h2>
+        <div class="deflist">
+          <div class="def"><b>只看证据</b><span>采纳与否只取决于提交的材料能否定位、能否核对。当事人自述会被标为自述，不会升级为事实。</span></div>
+          <div class="def"><b>商业关系不影响</b><span>本站不出售处理优先级，不接受以删改、淡化、提前处理为目的的任何付费或合作。存在利益冲突的审核人须回避。</span></div>
+          <div class="def"><b>时限目标</b><span>10 个工作日内完成初核：能核对的直接处理；不能核对的转为“待补充材料”并说明缺什么。原型阶段没有值守人员，这是上线后的目标，不是现状。</span></div>
+          <div class="def"><b>更正留痕</b><span>采纳后修改记录，在版本记录中写明更正原因、变更字段与复核人；更正同步到品牌页、检索列表与统计。</span></div>
+          <div class="def"><b>异议期间的显示</b><span>被异议的判断保持不变，但加注“有异议待处理”并显示异议要点（不含个人信息）。处理完成后显示结论；不采纳的附理由。</span></div>
+          <div class="def"><b>结果公开，身份不公开</b><span>处理结果公开展示；提交人的联系方式、身份信息不展示、不转交。</span></div>
+        </div></section>
+    </div>
+  </div>
+</main>
+
+<footer class="site-foot"><div class="site-foot__in">
+  <p class="site-foot__note">本站是试点样本，不是全量名录，也不计算任何失败率。每条记录标注核查基准日与复核状态；未完成的核查明确标注，虚构示例显著注明。内容不构成法律或投资意见。</p>
+  <div class="site-foot__cols">
+    <div><h4>看什么</h4><a href="index.html">检索案例</a><a href="stats.html">倒闭统计</a><a href="lessons.html">为什么倒闭</a><a href="global.html">全球参照</a></div>
+    <div><h4>怎么核对</h4><a href="method.html">方法与边界</a><a href="method.html#statscope">统计口径</a><a href="method.html#versions">版本记录</a><a href="submit.html">提交补充 / 异议 / 纠错</a></div>
+    <div><h4>来源与代码</h4><a href="https://pccz.court.gov.cn/pcajxxw/index/xxwsy" rel="noopener">全国企业破产重整案件信息网</a><a href="https://www1.hkexnews.hk/" rel="noopener">披露易（香港交易所）</a><a href="https://github.com/wulinjun007/business-exit-archive" rel="noopener">GitHub 仓库</a></div>
+  </div>
+  <p class="site-foot__fine">核查基准日 2026-12-06 · 数据版本 v0.2.1-pilot · 本站文字与代码以 MIT 许可发布；引用的法院文书、公司公告版权归原权利人，本站只做定位与少量引用。</p>
+</div></footer>
+<script src="data.js"></script>
+<script src="rules.js"></script>
+<script src="validation-report.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

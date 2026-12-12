@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>案例 · 经营退出档案</title>
+<meta name="theme-color" content="#fbfbfd">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="case">
+<a class="skip" href="#main">跳到正文</a>
+<header class="topbar"><div class="topbar__in">
+  <a class="brand" href="index.html">经营退出档案<small>可核查的经营退出记录</small></a>
+  <nav class="nav" aria-label="主导航">
+    <a href="index.html">检索案例</a>
+    <a href="stats.html">倒闭统计</a>
+    <a href="lessons.html">为什么倒闭</a>
+    <a href="global.html">全球参照</a>
+    <a href="compare.html">比较</a>
+    <a href="submit.html">提交与纠错</a>
+    <a href="method.html">方法与边界</a>
+  </nav>
+  <span class="asof">核查基准日 <b>2026-12-06</b></span>
+</div></header>
+
+<main id="main" class="wrap">
+  <nav class="crumb" id="crumb" aria-label="面包屑"></nav>
+  <div class="case-head">
+    <div><h1 id="case-title"></h1><div class="sub" id="case-sub"></div></div>
+    <div style="display:grid;gap:10px;justify-items:end"><div id="case-status"></div><div class="case-head__actions" id="case-actions"></div></div>
+  </div>
+
+  <div class="layout layout--case">
+
+    <div class="main" id="case-main">
+      <p class="summary" id="case-summary"></p>
+      <div class="statusgrid"><h3 style="margin-bottom:10px">四类状态分开维护</h3><div class="stat4" id="axes"></div></div>
+      <div id="case-notices"></div>
+
+      <section class="block" id="sec-relations"><h2>主体关系 <span class="hint">品牌、法人、门店、经营者分别记录</span></h2><div id="relations"></div></section>
+      <section class="block" id="sec-timeline"><h2>时间线 <span class="hint">事实与自述按时间交错；可按类型筛选</span></h2><div class="tl-toggle" id="tl-toggle"></div><div id="timeline"></div></section>
+      <section class="block" id="sec-claims"><h2>关键判断 <span class="hint">每条判断标明类型、证明范围与未知项</span></h2><div id="claims"></div></section>
+      <section class="block" id="sec-causes"><h2>原因编码 <span class="hint">只列有材料的；每一格带判断类型。空白不等于没有</span></h2><div id="causes"></div></section>
+      <section class="block" id="sec-conflicts"><h2>证据冲突 <span class="hint">材料互相矛盾时原样呈现，不替任何一方背书</span></h2><div id="conflicts"></div></section>
+      <section class="block" id="sec-review"><h2>复盘 <span class="hint">材料充分时才做；原因不作结论</span></h2><div id="review"></div></section>
+      <section class="block" id="sec-controls"><h2>对照案例 <span class="hint">相近条件下仍在经营、收缩或恢复的记录</span></h2><div id="controls"></div></section>
+      <section class="block" id="sec-sources"><h2>证据清单 <span class="hint">点标题打开原文；同组的条目不算交叉验证</span></h2><div id="sources"></div></section>
+      <section class="block" id="sec-gaps"><h2>本站缺口 <span class="hint">这些是已知的不知道，不是遗漏</span></h2><div id="gaps"></div></section>
+      <section class="block" id="sec-versions"><h2>版本记录 <span class="hint">更正原因、变更字段、复核状态</span></h2><div id="versions"></div></section>
+    </div>
+
+    <aside class="aside">
+      <nav class="rail" aria-label="页内导航">
+        <h4>本页内容</h4>
+      <a href="#sec-relations">主体关系</a>
+      <a href="#sec-timeline">时间线</a>
+      <a href="#sec-claims">关键判断</a>
+      <a href="#sec-causes">原因编码</a>
+      <a href="#sec-conflicts">证据冲突</a>
+      <a href="#sec-review">复盘</a>
+      <a href="#sec-controls">对照案例</a>
+      <a href="#sec-sources">证据清单</a>
+      <a href="#sec-gaps">本站缺口</a>
+      <a href="#sec-versions">版本记录</a>
+      </nav>
+      <div class="panel"><h3>证据完整程度</h3><div id="aside-meter"></div></div>
+      <div class="panel" id="identity"></div>
+      <div class="panel"><h3>怎么读这一页</h3><div class="legend">
+        <div><span class="dot"></span><span><b>事实</b>：法院文书、登记记录或公司披露直接载明，可点开摘录并打开原文。</span></div>
+        <div><span class="dot self"></span><span><b>当事人自述</b>：公司、创始人、员工的说法，未经独立核实。</span></div>
+        <div><span class="dot inference"></span><span><b>研究推断</b>：本站的推断，标明样本范围，不外推。</span></div>
+        <div><span class="dot unconfirmed"></span><span><b>未确认</b>：只有线索，不能作为判断依据。</span></div>
+      </div><p class="small muted" style="margin:10px 0 0">关店、注销、吊销、欠款、被执行、被申请破产，任何一项都不能单独推出“经营失败”或“被宣告破产”。</p></div>
+    </aside>
+  </div>
+</main>
+
+<footer class="site-foot"><div class="site-foot__in">
+  <p class="site-foot__note">本站是试点样本，不是全量名录，也不计算任何失败率。每条记录标注核查基准日与复核状态；未完成的核查明确标注，虚构示例显著注明。内容不构成法律或投资意见。</p>
+  <div class="site-foot__cols">
+    <div><h4>看什么</h4><a href="index.html">检索案例</a><a href="stats.html">倒闭统计</a><a href="lessons.html">为什么倒闭</a><a href="global.html">全球参照</a></div>
+    <div><h4>怎么核对</h4><a href="method.html">方法与边界</a><a href="method.html#statscope">统计口径</a><a href="method.html#versions">版本记录</a><a href="submit.html">提交补充 / 异议 / 纠错</a></div>
+    <div><h4>来源与代码</h4><a href="https://pccz.court.gov.cn/pcajxxw/index/xxwsy" rel="noopener">全国企业破产重整案件信息网</a><a href="https://www1.hkexnews.hk/" rel="noopener">披露易（香港交易所）</a><a href="https://github.com/wulinjun007/business-exit-archive" rel="noopener">GitHub 仓库</a></div>
+  </div>
+  <p class="site-foot__fine">核查基准日 2026-12-06 · 数据版本 v0.2.1-pilot · 本站文字与代码以 MIT 许可发布；引用的法院文书、公司公告版权归原权利人，本站只做定位与少量引用。</p>
+</div></footer>
+<script src="data.js"></script>
+<script src="rules.js"></script>
+<script src="validation-report.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

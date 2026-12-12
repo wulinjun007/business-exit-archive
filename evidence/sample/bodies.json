@@ -1,0 +1,2952 @@
+[
+ {
+  "case_no": "（2025）浙0225破60号",
+  "respondent": "象山石浦鼎兴餐饮有限公司",
+  "court": "象山县人民法院",
+  "applicants": {
+   "natural_persons": 0,
+   "organisations": 1,
+   "org_names": [
+    "象山石浦鼎兴餐饮有限公司"
+   ],
+   "truncated": false,
+   "empty": false
+  },
+  "case_url": "https://pccz.court.gov.cn/pcajxxw/gkaj/gkajxq?id=fa53375dc5e949ce96f969ac4322cc03",
+  "docs_read": [
+   {
+    "title": "（2025）浙0225破60号（2025）浙0225破60号2025破60-公告之一（终结破产程序）",
+    "kind": "案件公告",
+    "date": "2026-05-21",
+    "stage": "close",
+    "url": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=4d0b742eeaff4bcc9aee7a92e95ec631",
+    "pdf_url": "https://pccz.court.gov.cn/filedownloads/pcajxxw/202605/fa53375dc5e949ce96f969ac4322cc03/4d0b742eeaff4bcc9aee7a92e95ec631/4d0b742eeaff4bcc9aee7a92e95ec631.pdf?fn=（2025）浙0225破60号2025破60-公告之一（终结破产程序）.pdf",
+    "has_text": true,
+    "chars": 292,
+    "petitioner": "creditor_government",
+    "self_petition_phrase": false,
+    "transfer_from_enforcement": false,
+    "basis_unable_to_pay": false,
+    "basis_balance_sheet": false,
+    "basis_clearly_lacking": false,
+    "declared_bankrupt": true,
+    "no_property_to_distribute": true,
+    "insufficient_for_expenses": true,
+    "distribution_plan": false,
+    "no_books": false,
+    "stopped_operating": false,
+    "no_employees": false,
+    "wage_arrears": false,
+    "nobody_sought_reorganisation": false,
+    "confirmed_claims_total": null,
+    "employee_claims": null,
+    "property_taken_over": null,
+    "bankruptcy_expenses": null,
+    "amount_in_chinese_numerals": false,
+    "snippets": {
+     "petitioner": [
+      "浙江省象山县人民法院公告（2025）浙0225破60号之一2025年12月2日，本院根据债权人象山县市场监督管理局的申请，裁定受理象山石浦鼎兴餐饮有限公司破产清算一案，并于同日指定浙江浙耀律师事务所为该公司管理人。"
+     ],
+     "no_property": [
+      "有限公司破产清算一案，并于同日指定浙江浙耀律师事务所为该公司管理人。查明，象山石浦鼎兴餐饮有限公司无财产可供执行且名下亦无财产可供分配。本院认为，象山石浦鼎兴餐饮有限公司的财产不足以清偿破产费用，管理人提请宣告破产并终结破产程序的申请，符合法律规定，本院",
+      "公司管理人。查明，象山石浦鼎兴餐饮有限公司无财产可供执行且名下亦无财产可供分配。本院认为，象山石浦鼎兴餐饮有限公司的财产不足以清偿破产费用，管理人提请宣告破产并终结破产程序的申请，符合法律规定，本院予以准许。依照《中华人民共和国企业破产法》第四十三条第四款、"
+     ],
+     "declared": [
+      "供执行且名下亦无财产可供分配。本院认为，象山石浦鼎兴餐饮有限公司的财产不足以清偿破产费用，管理人提请宣告破产并终结破产程序的申请，符合法律规定，本院予以准许。依照《中华人民共和国企业破产法》第四十三条第四款、第一百零七"
+     ],
+     "transfer": [],
+     "stopped": [],
+     "accept_date": [],
+     "no_books": []
+    },
+    "source_text": "pdf",
+    "petitioner_how": "genju",
+    "petitioner_snippet": "浙江省象山县人民法院公告（2025）浙0225破60号之一2025年12月2日，本院根据债权人象山县市场监督管理局的申请，裁定受理象山石浦鼎兴餐饮有限公司破产清算一案，并于同日指定浙江浙耀律师事务所为该公司管理人。"
+   }
+  ],
+  "selected": [
+   "（2025）浙0225破60号（2025）浙0225破60号2025破60-公告之一（终结破产程序）"
+  ]
+ },
+ {
+  "case_no": "（2025）京01破534号",
+  "respondent": "北京青年阳光餐饮有限公司",
+  "court": "北京市第一中级人民法院",
+  "applicants": {
+   "natural_persons": 0,
+   "organisations": 1,
+   "org_names": [
+    "北京青年阳光餐饮有限公司"
+   ],
+   "truncated": false,
+   "empty": false
+  },
+  "case_url": "https://pccz.court.gov.cn/pcajxxw/gkaj/gkajxq?id=95cb14286537466483d581a4a1f37b2e",
+  "docs_read": [
+   {
+    "title": "（2025）京01破534号（2025）京01破534号宣破公告 青年阳光",
+    "kind": "案件公告",
+    "date": "2026-05-29",
+    "stage": "close",
+    "url": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=762c5daf5e6f46048309eaa446207cb6",
+    "pdf_url": "https://pccz.court.gov.cn/filedownloads/pcajxxw/202605/95cb14286537466483d581a4a1f37b2e/762c5daf5e6f46048309eaa446207cb6/762c5daf5e6f46048309eaa446207cb6.pdf?fn=（2025）京01破534号宣破公告+青年阳光.pdf",
+    "has_text": true,
+    "chars": 421,
+    "petitioner": "not_stated",
+    "self_petition_phrase": false,
+    "transfer_from_enforcement": false,
+    "basis_unable_to_pay": true,
+    "basis_balance_sheet": true,
+    "basis_clearly_lacking": false,
+    "declared_bankrupt": true,
+    "no_property_to_distribute": false,
+    "insufficient_for_expenses": false,
+    "distribution_plan": false,
+    "no_books": false,
+    "stopped_operating": false,
+    "no_employees": false,
+    "wage_arrears": false,
+    "nobody_sought_reorganisation": true,
+    "confirmed_claims_total": null,
+    "employee_claims": null,
+    "property_taken_over": null,
+    "bankruptcy_expenses": null,
+    "amount_in_chinese_numerals": false,
+    "snippets": {
+     "petitioner": [],
+     "no_property": [],
+     "declared": [
+      "可以确认青年阳光公司已经不能清偿到期债务且资产不足以清偿全部债务，并且无人提出重整、和解申请，已具备宣告破产的法定条件。依照《中华人民共和国企业破产法》第二条第一款、第一百零七条之规定，本院于2026年5月26日裁定宣告青年阳光公司破产。特此公告二"
+     ],
+     "transfer": [],
+     "stopped": [],
+     "accept_date": [],
+     "no_books": []
+    },
+    "source_text": "pdf",
+    "petitioner_how": null,
+    "petitioner_snippet": null
+   }
+  ],
+  "selected": [
+   "（2025）京01破534号（2025）京01破534号宣破公告 青年阳光"
+  ]
+ },
+ {
+  "case_no": "（2025）浙0402破56号",
+  "respondent": "嘉兴麒珑餐饮管理有限公司",
+  "court": "嘉兴市南湖区人民法院",
+  "applicants": {
+   "natural_persons": 0,
+   "organisations": 1,
+   "org_names": [
+    "嘉兴麒珑餐饮管理有限公司"
+   ],
+   "truncated": false,
+   "empty": false
+  },
+  "case_url": "https://pccz.court.gov.cn/pcajxxw/gkaj/gkajxq?id=16f1766e00ab472c8d132a2e526332bc",
+  "docs_read": [
+   {
+    "title": "（2025）浙0402破56号（2025）浙0402破56号公告之一宣告破产",
+    "kind": "案件公告",
+    "date": "2026-07-23",
+    "stage": "close",
+    "url": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=389fc0fef50d488ba0fb6bf2f810f41b",
+    "pdf_url": "https://pccz.court.gov.cn/filedownloads/pcajxxw/202607/16f1766e00ab472c8d132a2e526332bc/389fc0fef50d488ba0fb6bf2f810f41b/389fc0fef50d488ba0fb6bf2f810f41b.pdf?fn=（2025）浙0402破56号公告之一宣告破产.pdf",
+    "has_text": true,
+    "chars": 387,
+    "petitioner": "creditor_person",
+    "self_petition_phrase": false,
+    "transfer_from_enforcement": false,
+    "basis_unable_to_pay": true,
+    "basis_balance_sheet": true,
+    "basis_clearly_lacking": false,
+    "declared_bankrupt": true,
+    "no_property_to_distribute": false,
+    "insufficient_for_expenses": false,
+    "distribution_plan": false,
+    "no_books": false,
+    "stopped_operating": false,
+    "no_employees": false,
+    "wage_arrears": false,
+    "nobody_sought_reorganisation": true,
+    "confirmed_claims_total": null,
+    "employee_claims": "11810",
+    "property_taken_over": null,
+    "bankruptcy_expenses": null,
+    "amount_in_chinese_numerals": false,
+    "snippets": {
+     "petitioner": [
+      "浙江省嘉兴市南湖区人民法院公告（2025）浙0402破56号之一2025年12月29日，本院根据〔一名自然人，姓名已隐去〕的申请裁定受理嘉兴麒珑餐饮管理有限公司破产清算一案。"
+     ],
+     "no_property": [],
+     "declared": [
+      "餐饮管理有限公司不能清偿到期债务，并且资产不足以清偿全部债务，符合《中华人民共和国企业破产法》规定的宣告破产条件。依照《中华人民共和国企业破产法》第二条第一款、第一百零七条之规定，本院于2026年7月21日宣告嘉兴麒珑餐饮管理有限公司破产。特"
+     ],
+     "transfer": [],
+     "stopped": [],
+     "accept_date": [],
+     "no_books": []
+    },
+    "source_text": "pdf",
+    "petitioner_how": "genju",
+    "petitioner_snippet": "浙江省嘉兴市南湖区人民法院公告（2025）浙0402破56号之一2025年12月29日，本院根据〔一名自然人，姓名已隐去〕的申请裁定受理嘉兴麒珑餐饮管理有限公司破产清算一案。"
+   },
+   {
+    "title": "（2025）浙0402破56号（2025）浙0402破56号25破二56 公告 受理破产申请",
+    "kind": "案件公告",
+    "date": "2026-01-09",
+    "stage": "accept",
+    "url": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=df3df498f782466fa504f67c07c61fe4",
+    "pdf_url": "https://pccz.court.gov.cn/filedownloads/pcajxxw/202601/16f1766e00ab472c8d132a2e526332bc/df3df498f782466fa504f67c07c61fe4/df3df498f782466fa504f67c07c61fe4.pdf?fn=（2025）浙0402破56号25破二56+公告+受理破产申请.pdf",
+    "has_text": true,
+    "chars": 627,
+    "petitioner": "creditor_person",
+    "self_petition_phrase": false,
+    "transfer_from_enforcement": false,
+    "basis_unable_to_pay": false,
+    "basis_balance_sheet": false,
+    "basis_clearly_lacking": false,
+    "declared_bankrupt": false,
+    "no_property_to_distribute": false,
+    "insufficient_for_expenses": false,
+    "distribution_plan": false,
+    "no_books": false,
+    "stopped_operating": false,
+    "no_employees": false,
+    "wage_arrears": false,
+    "nobody_sought_reorganisation": false,
+    "confirmed_claims_total": null,
+    "employee_claims": null,
+    "property_taken_over": null,
+    "bankruptcy_expenses": null,
+    "amount_in_chinese_numerals": false,
+    "snippets": {
+     "petitioner": [
+      "浙江省嘉兴市南湖区人民法院公告（2025）浙0402破56号本院根据〔一名自然人，姓名已隐去〕的申请，于2025年12月29日作出（2025）浙0402破申64号民事裁定书，裁定受理嘉兴麒珑餐饮管理有限公司破产清算一案，并指定浙江南湖律师事务所为管理人。"
+     ],
+     "no_property": [],
+     "declared": [],
+     "transfer": [],
+     "stopped": [],
+     "accept_date": [],
+     "no_books": []
+    },
+    "source_text": "pdf",
+    "petitioner_how": "genju",
+    "petitioner_snippet": "浙江省嘉兴市南湖区人民法院公告（2025）浙0402破56号本院根据〔一名自然人，姓名已隐去〕的申请，于2025年12月29日作出（2025）浙0402破申64号民事裁定书，裁定受理嘉兴麒珑餐饮管理有限公司破产清算一案，并指定浙江南湖律师事务所为管理人。"
+   }
+  ],
+  "selected": [
+   "（2025）浙0402破56号（2025）浙0402破56号公告之一宣告破产",
+   "（2025）浙0402破56号（2025）浙0402破56号25破二56 公告 受理破产申请"
+  ]
+ },
+ {
+  "case_no": "（2025）豫0183破9号",
+  "respondent": "河南省香乐居餐饮服务有限公司",
+  "court": "新密市人民法院",
+  "applicants": {
+   "natural_persons": 0,
+   "organisations": 1,
+   "org_names": [
+    "河南省香乐居餐饮服务有限公司"
+   ],
+   "truncated": false,
+   "empty": false
+  },
+  "case_url": "https://pccz.court.gov.cn/pcajxxw/gkaj/gkajxq?id=a2ebbeb7e2924cce862b17c1f43a92f8",
+  "docs_read": [
+   {
+    "title": "（2025）豫0183破9号（2025）豫0183破9号香乐居宣告破产-民事裁定",
+    "kind": "裁判文书",
+    "date": "2026-06-16",
+    "stage": "close",
+    "url": "https://pccz.court.gov.cn/pcajxxw/pcws/wsxq?id=fe3e0d13822c4189a9ae470de9b4e132",
+    "pdf_url": "https://pccz.court.gov.cn/filedownloads/pcajxxw/202606/a2ebbeb7e2924cce862b17c1f43a92f8/fe3e0d13822c4189a9ae470de9b4e132/fe3e0d13822c4189a9ae470de9b4e132.pdf?fn=（2025）豫0183破9号香乐居宣告破产-民事裁定.pdf",
+    "has_text": true,
+    "chars": 1137,
+    "petitioner": "creditor_org",
+    "self_petition_phrase": false,
+    "transfer_from_enforcement": false,
+    "basis_unable_to_pay": true,
+    "basis_balance_sheet": true,
+    "basis_clearly_lacking": false,
+    "declared_bankrupt": true,
+    "no_property_to_distribute": false,
+    "insufficient_for_expenses": false,
+    "distribution_plan": false,
+    "no_books": false,
+    "stopped_operating": false,
+    "no_employees": false,
+    "wage_arrears": false,
+    "nobody_sought_reorganisation": false,
+    "confirmed_claims_total": "6465548.75",
+    "employee_claims": "380703.77",
+    "property_taken_over": null,
+    "bankruptcy_expenses": null,
+    "amount_in_chinese_numerals": false,
+    "snippets": {
+     "petitioner": [
+      "2025年10月16日，郑州市中级人民法院作出（2025）豫01破申298号民事裁定书，裁定受理河南盈科实业有限公司对香乐居公司的破产清算申请，并于同日作出（2025）豫01破申298号之一民事裁定书，裁定该案由本院审理。"
+     ],
+     "no_property": [],
+     "declared": [
+      "》第二条规定的破产条件。依照《中华人民共和国企业破产法》第二条、第一百-2-零七条之规定，裁定如下：宣告河南省香乐居餐饮服务有限公司破产。本裁定自即日起生效。审判长邹银华审判员王玉萍审判员李贝贝二〇二六年五月十三日书记员冯倩倩-3-"
+     ],
+     "transfer": [],
+     "stopped": [],
+     "accept_date": [],
+     "no_books": []
+    },
+    "source_text": "pdf",
+    "petitioner_how": "shouli_dui",
+    "petitioner_snippet": "2025年10月16日，郑州市中级人民法院作出（2025）豫01破申298号民事裁定书，裁定受理河南盈科实业有限公司对香乐居公司的破产清算申请，并于同日作出（2025）豫01破申298号之一民事裁定书，裁定该案由本院审理。"
+   },
+   {
+    "title": "（2025）豫0183破9号债权申报通知及附件",
+    "kind": "其他公告",
+    "date": "2025-11-14",
+    "stage": "accept",
+    "url": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=16006783377162240",
+    "pdf_url": null,
+    "has_text": false,
+    "error": "page fetched",
+    "error_detail": "no pdf link on page"
+   }
+  ],
+  "selected": [
+   "（2025）豫0183破9号（2025）豫0183破9号香乐居宣告破产-民事裁定",
+   "（2025）豫0183破9号债权申报通知及附件"
+  ]
+ },
+ {
+  "case_no": "（2025）新01破203号",
+  "respondent": "新疆巴鑫餐饮管理有限公司",
+  "court": "新疆维吾尔自治区乌鲁木齐市中级人民法院",
+  "applicants": {
+   "natural_persons": 0,
+   "organisations": 1,
+   "org_names": [
+    "新疆巴鑫餐饮管理有限公司"
+   ],
+   "truncated": false,
+   "empty": false
+  },
+  "case_url": "https://pccz.court.gov.cn/pcajxxw/gkaj/gkajxq?id=4ec74c9adeb84b5888c3e2347242bc9c",
+  "docs_read": [
+   {
+    "title": "（2025）新01破203号新疆巴鑫餐饮管理有限公司破产清算一案申报债权公告",
+    "kind": "其他公告",
+    "date": "2025-11-07",
+    "stage": "accept",
+    "url": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=af1f7cb80a444def98e0b6f860bbc318",
+    "pdf_url": null,
+    "has_text": true,
+    "source_text": "page",
+    "chars": 606,
+    "petitioner": "creditor_sole_proprietor",
+    "self_petition_phrase": true,
+    "transfer_from_enforcement": false,
+    "basis_unable_to_pay": false,
+    "basis_balance_sheet": false,
+    "basis_clearly_lacking": false,
+    "declared_bankrupt": false,
+    "no_property_to_distribute": false,
+    "insufficient_for_expenses": false,
+    "distribution_plan": false,
+    "no_books": false,
+    "stopped_operating": false,
+    "no_employees": false,
+    "wage_arrears": false,
+    "nobody_sought_reorganisation": false,
+    "confirmed_claims_total": null,
+    "employee_claims": null,
+    "property_taken_over": null,
+    "bankruptcy_expenses": null,
+    "amount_in_chinese_numerals": false,
+    "snippets": {
+     "petitioner": [
+      "分享申报债权公告新疆巴鑫餐饮管理有限公司各债权人:乌鲁木齐市中级人民法院根据〔一家个体工商户，名称已隐去〕的申请，于2025年9月19日作出(2025)新01破申243号民事裁定书，依法裁定受理对新疆巴鑫餐饮管理有限公司(以下简称巴鑫餐饮公司或债务人)的破产清算申请。"
+     ],
+     "no_property": [],
+     "declared": [],
+     "transfer": [],
+     "stopped": [],
+     "accept_date": [],
+     "no_books": []
+    },
+    "petitioner_how": "genju",
+    "petitioner_snippet": "分享申报债权公告新疆巴鑫餐饮管理有限公司各债权人:乌鲁木齐市中级人民法院根据〔一家个体工商户，名称已隐去〕的申请，于2025年9月19日作出(2025)新01破申243号民事裁定书，依法裁定受理对新疆巴鑫餐饮管理有限公司(以下简称巴鑫餐饮公司或债务人)的破产清算申请。"
+   }
+  ],
+  "selected": [
+   "（2025）新01破203号新疆巴鑫餐饮管理有限公司破产清算一案申报债权公告"
+  ]
+ },
+ {
+  "case_no": "（2025）苏0102破54号",
+  "respondent": "南京寸草心餐饮管理有限公司",
+  "court": "南京市玄武区人民法院",
+  "applicants": {
+   "natural_persons": 0,
+   "organisations": 1,
+   "org_names": [
+    "南京寸草心餐饮管理有限公司"
+   ],
+   "truncated": false,
+   "empty": false
+  },
+  "case_url": "https://pccz.court.gov.cn/pcajxxw/gkaj/gkajxq?id=9A32E7DDEDF7420157B712C667EA35D7",
+  "docs_read": [
+   {
+    "title": "（2025）苏0102破54号受理破产清算申请-公告",
+    "kind": "案件公告",
+    "date": "2025-09-10",
+    "stage": "accept",
+    "url": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=87415CBC7938769A5002DBD711303F5A",
+    "pdf_url": "https://pccz.court.gov.cn/filedownloads/2025/2025-09-10/受理破产清算申请-公告1757468855149.pdf?fn=受理破产清算申请-公告.pdf",
+    "has_text": true,
+    "chars": 795,
+    "petitioner": "debtor_side",
+    "self_petition_phrase": false,
+    "transfer_from_enforcement": false,
+    "basis_unable_to_pay": false,
+    "basis_balance_sheet": false,
+    "basis_clearly_lacking": false,
+    "declared_bankrupt": false,
+    "no_property_to_distribute": false,
+    "insufficient_for_expenses": false,
+    "distribution_plan": false,
+    "no_books": false,
+    "stopped_operating": false,
+    "no_employees": false,
+    "wage_arrears": false,
+    "nobody_sought_reorganisation": false,
+    "confirmed_claims_total": null,
+    "employee_claims": null,
+    "property_taken_over": null,
+    "bankruptcy_expenses": null,
+    "amount_in_chinese_numerals": false,
+    "snippets": {
+     "petitioner": [
+      "江苏省南京市玄武区人民法院公告（2025）苏0102破54号2025年9月9日，本院根据南京寸草心餐饮管理有限公司清算组的申请，裁定受理南京寸草心餐饮管理有限公司（以下简称寸草心公司）破产清算一案。"
+     ],
+     "no_property": [],
+     "declared": [],
+     "transfer": [],
+     "stopped": [],
+     "accept_date": [],
+     "no_books": []
+    },
+    "source_text": "pdf",
+    "petitioner_how": "genju",
+    "petitioner_snippet": "江苏省南京市玄武区人民法院公告（2025）苏0102破54号2025年9月9日，本院根据南京寸草心餐饮管理有限公司清算组的申请，裁定受理南京寸草心餐饮管理有限公司（以下简称寸草心公司）破产清算一案。"
+   }
+  ],
+  "selected": [
+   "（2025）苏0102破54号受理破产清算申请-公告"
+  ]
+ },
+ {
+  "case_no": "（2025）粤0803破2号",
+  "respondent": "湛江市八宝芸餐饮有限公司",
+  "court": "湛江市霞山区人民法院",
+  "applicants": {
+   "natural_persons": 0,
+   "organisations": 1,
+   "org_names": [
+    "湛江市八宝芸餐饮有限公司"
+   ],
+   "truncated": false,
+   "empty": false
+  },
+  "case_url": "https://pccz.court.gov.cn/pcajxxw/gkaj/gkajxq?id=C821847147D52676617BD86B510FBD66",
+  "docs_read": [
+   {
+    "title": "（2025）粤0803破2号宣告债务人破产-民事裁定书",
+    "kind": "裁判文书",
+    "date": "2025-11-28",
+    "stage": "close",
+    "url": "https://pccz.court.gov.cn/pcajxxw/pcws/wsxq?id=070D2368C4F7224516E5CEB1DA5830FF",
+    "pdf_url": "https://pccz.court.gov.cn/filedownloads/2025/2025-11-28/宣告债务人破产-民事裁定书1764293658002.pdf?fn=宣告债务人破产-民事裁定书.pdf",
+    "has_text": true,
+    "chars": 758,
+    "petitioner": "not_stated",
+    "self_petition_phrase": true,
+    "transfer_from_enforcement": false,
+    "basis_unable_to_pay": false,
+    "basis_balance_sheet": false,
+    "basis_clearly_lacking": false,
+    "declared_bankrupt": true,
+    "no_property_to_distribute": true,
+    "insufficient_for_expenses": false,
+    "distribution_plan": false,
+    "no_books": true,
+    "stopped_operating": true,
+    "no_employees": true,
+    "wage_arrears": false,
+    "nobody_sought_reorganisation": false,
+    "confirmed_claims_total": null,
+    "employee_claims": null,
+    "property_taken_over": null,
+    "bankruptcy_expenses": null,
+    "amount_in_chinese_numerals": false,
+    "snippets": {
+     "petitioner": [],
+     "no_property": [
+      "产总额为0元，无可变现的财产；负债总额为111925元。本院认为，根据管理人核查的情况，湛江市八宝芸餐饮有限公司管理人已无财产可供分配，根据《中华人民共和国企业破产法》第一百二十条第一款“破产人无财产可供分配的，管理人应当请求人民法院裁定终结破产程序”的",
+      "人核查的情况，湛江市八宝芸餐饮有限公司管理人已无财产可供分配，根据《中华人民共和国企业破产法》第一百二十条第一款“破产人无财产可供分配的，管理人应当请求人民法院裁定终结破产程序”的规定，管理人请求宣告破产并终结破产程序于法有据。依照《中华人民共和国企业破"
+     ],
+     "declared": [
+      "调查，该公司内部运作机制停滞，现已停业多年，职工已全部离职，没有任何财产、账册等资料，故请求本院裁定宣告该公司破产并终结破产程序。本院查明，根据管理人核查的情况，截至管理人作出破产清算报告之日，该公司资产总额为0元，无可变现"
+     ],
+     "transfer": [],
+     "stopped": [
+      "书（2025）粤0803破2号申请人〔已隐去〕。2025年11月19日，湛江市八宝芸餐饮有限公司管理人向本院提出申请，称经调查，该公司内部运作机制停滞，现已停业多年，职工已全部离职，没有任何财产、账册等资料，故请求本院裁定宣告该公司破产并终结破产程序。本院查明，根据管理人核查的情况，截至管理人作出破产清算报告",
+      "0803破2号申请人〔已隐去〕。2025年11月19日，湛江市八宝芸餐饮有限公司管理人向本院提出申请，称经调查，该公司内部运作机制停滞，现已停业多年，职工已全部离职，没有任何财产、账册等资料，故请求本院裁定宣告该公司破产并终结破产程序。本院查明，根据管理人核查的情况，截至管理人作出破产清算报告之日，该公"
+     ],
+     "accept_date": [],
+     "no_books": []
+    },
+    "source_text": "pdf",
+    "petitioner_how": null,
+    "petitioner_snippet": null
+   },
+   {
+    "title": "（2025）粤0803破2号受理破产清算申请-公告",
+    "kind": "案件公告",
+    "date": "2025-09-18",
+    "stage": "accept",
+    "url": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=E7C2A1C4DA39960BAB92420E691DFC82",
+    "pdf_url": "https://pccz.court.gov.cn/filedownloads/2025/2025-09-18/受理破产清算申请-公告1758179081507.pdf?fn=受理破产清算申请-公告.pdf",
+    "has_text": true,
+    "chars": 665,
+    "petitioner": "creditor_person",
+    "self_petition_phrase": false,
+    "transfer_from_enforcement": false,
+    "basis_unable_to_pay": false,
+    "basis_balance_sheet": false,
+    "basis_clearly_lacking": false,
+    "declared_bankrupt": false,
+    "no_property_to_distribute": false,
+    "insufficient_for_expenses": false,
+    "distribution_plan": true,
+    "no_books": false,
+    "stopped_operating": false,
+    "no_employees": false,
+    "wage_arrears": false,
+    "nobody_sought_reorganisation": false,
+    "confirmed_claims_total": null,
+    "employee_claims": null,
+    "property_taken_over": null,
+    "bankruptcy_expenses": null,
+    "amount_in_chinese_numerals": false,
+    "snippets": {
+     "petitioner": [
+      "广东省湛江市霞山区人民法院公告（2025）粤0803破2号本院根据〔一名自然人，姓名已隐去〕的申请于2025年9月5日裁定受理湛江市八宝芸餐饮有限公司破产清算一案，并于2025年9月8日选定广东中安信会计师事务所为湛江市八宝芸餐饮有限公司管理人。"
+     ],
+     "no_property": [],
+     "declared": [],
+     "transfer": [],
+     "stopped": [],
+     "accept_date": [],
+     "no_books": []
+    },
+    "source_text": "pdf",
+    "petitioner_how": "genju",
+    "petitioner_snippet": "广东省湛江市霞山区人民法院公告（2025）粤0803破2号本院根据〔一名自然人，姓名已隐去〕的申请于2025年9月5日裁定受理湛江市八宝芸餐饮有限公司破产清算一案，并于2025年9月8日选定广东中安信会计师事务所为湛江市八宝芸餐饮有限公司管理人。"
+   }
+  ],
+  "selected": [
+   "（2025）粤0803破2号宣告债务人破产-民事裁定书",
+   "（2025）粤0803破2号受理破产清算申请-公告"
+  ]
+ },
+ {
+  "case_no": "（2025）苏0205破92号",
+  "respondent": "无锡今日牧场零叁餐饮管理有限公司",
+  "court": "无锡市锡山区人民法院",
+  "applicants": {
+   "natural_persons": 0,
+   "organisations": 1,
+   "org_names": [
+    "无锡今日牧场零叁餐饮管理有限公司"
+   ],
+   "truncated": false,
+   "empty": false
+  },
+  "case_url": "https://pccz.court.gov.cn/pcajxxw/gkaj/gkajxq?id=17076F2531AAA9A51894A6AF707955BC",
+  "docs_read": [
+   {
+    "title": "（2025）苏0205破92号宣告并终结公告",
+    "kind": "案件公告",
+    "date": "2025-12-11",
+    "stage": "close",
+    "url": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=4053A83C432287EC21544AB2617DF908",
+    "pdf_url": null,
+    "has_text": true,
+    "source_text": "page",
+    "chars": 221,
+    "petitioner": "not_stated",
+    "self_petition_phrase": false,
+    "transfer_from_enforcement": false,
+    "basis_unable_to_pay": false,
+    "basis_balance_sheet": false,
+    "basis_clearly_lacking": false,
+    "declared_bankrupt": true,
+    "no_property_to_distribute": false,
+    "insufficient_for_expenses": true,
+    "distribution_plan": false,
+    "no_books": false,
+    "stopped_operating": false,
+    "no_employees": false,
+    "wage_arrears": false,
+    "nobody_sought_reorganisation": false,
+    "confirmed_claims_total": null,
+    "employee_claims": null,
+    "property_taken_over": null,
+    "bankruptcy_expenses": null,
+    "amount_in_chinese_numerals": false,
+    "snippets": {
+     "petitioner": [],
+     "no_property": [
+      "餐饮管理有限公司破产清算一案，并指定无锡市昊天经济信息咨询有限公司担任管理人。因无锡今日牧场零参餐饮管理有限公司破产财产不足以清偿破产费用，经管理人申请，依据《中华人民共和国企业破产法》第一百二十条之规定，本院于2025年11月25日裁定宣告无锡今日牧场零叁"
+     ],
+     "declared": [
+      "，经管理人申请，依据《中华人民共和国企业破产法》第一百二十条之规定，本院于2025年11月25日裁定宣告无锡今日牧场零叁餐饮管理有限公司破产，并终结破产程序。特此公告二〇二五年十一月二十五日"
+     ],
+     "transfer": [],
+     "stopped": [],
+     "accept_date": [],
+     "no_books": []
+    },
+    "petitioner_how": null,
+    "petitioner_snippet": null
+   },
+   {
+    "title": "（2025）苏0205破92号申报债权公告",
+    "kind": "案件公告",
+    "date": "2025-08-20",
+    "stage": "accept",
+    "url": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=FD841E4A6DF159162652457FD3D3B150",
+    "pdf_url": null,
+    "has_text": true,
+    "source_text": "page",
+    "chars": 430,
+    "petitioner": "creditor_person",
+    "self_petition_phrase": false,
+    "transfer_from_enforcement": false,
+    "basis_unable_to_pay": false,
+    "basis_balance_sheet": false,
+    "basis_clearly_lacking": false,
+    "declared_bankrupt": false,
+    "no_property_to_distribute": false,
+    "insufficient_for_expenses": false,
+    "distribution_plan": false,
+    "no_books": false,
+    "stopped_operating": false,
+    "no_employees": false,
+    "wage_arrears": false,
+    "nobody_sought_reorganisation": false,
+    "confirmed_claims_total": null,
+    "employee_claims": null,
+    "property_taken_over": null,
+    "bankruptcy_expenses": null,
+    "amount_in_chinese_numerals": false,
+    "snippets": {
+     "petitioner": [
+      "分享江苏省无锡市锡山区人民法院公告（2025）苏0205破92号本院根据〔一名自然人，姓名已隐去〕的申请，于2025年7月31日裁定受理无锡今日牧场零叁餐饮管理有限公司（以下简称今日牧场公司）破产清算一案，并依法指定无锡市昊天经济信息咨询有限公司为今日牧场公司管理人。"
+     ],
+     "no_property": [],
+     "declared": [],
+     "transfer": [],
+     "stopped": [],
+     "accept_date": [],
+     "no_books": []
+    },
+    "petitioner_how": "genju",
+    "petitioner_snippet": "分享江苏省无锡市锡山区人民法院公告（2025）苏0205破92号本院根据〔一名自然人，姓名已隐去〕的申请，于2025年7月31日裁定受理无锡今日牧场零叁餐饮管理有限公司（以下简称今日牧场公司）破产清算一案，并依法指定无锡市昊天经济信息咨询有限公司为今日牧场公司管理人。"
+   }
+  ],
+  "selected": [
+   "（2025）苏0205破92号宣告并终结公告",
+   "（2025）苏0205破92号申报债权公告"
+  ]
+ },
+ {
+  "case_no": "（2025）浙0782破103号",
+  "respondent": "义乌海缘餐饮管理有限公司",
+  "court": "义乌市人民法院",
+  "applicants": {
+   "natural_persons": 0,
+   "organisations": 1,
+   "org_names": [
+    "义乌海缘餐饮管理有限公司"
+   ],
+   "truncated": false,
+   "empty": false
+  },
+  "case_url": "https://pccz.court.gov.cn/pcajxxw/gkaj/gkajxq?id=f4de2c220fe74e7d811dd718206ef9ee",
+  "docs_read": [
+   {
+    "title": "（2025）浙0782破103号（2025）浙0782破103号破产公告 （宣告破产）",
+    "kind": null,
+    "date": "2025-10-17",
+    "stage": "close",
+    "url": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=9f34a5ba548f47b6a0b48dda3527a649",
+    "pdf_url": "https://pccz.court.gov.cn/filedownloads/pcajxxw/202510/f4de2c220fe74e7d811dd718206ef9ee/9f34a5ba548f47b6a0b48dda3527a649/9f34a5ba548f47b6a0b48dda3527a649.pdf?fn=（2025）浙0782破103号破产公告+（宣告破产）.pdf",
+    "has_text": true,
+    "chars": 189,
+    "petitioner": "creditor_person",
+    "self_petition_phrase": false,
+    "transfer_from_enforcement": false,
+    "basis_unable_to_pay": true,
+    "basis_balance_sheet": false,
+    "basis_clearly_lacking": true,
+    "declared_bankrupt": true,
+    "no_property_to_distribute": false,
+    "insufficient_for_expenses": false,
+    "distribution_plan": false,
+    "no_books": false,
+    "stopped_operating": false,
+    "no_employees": false,
+    "wage_arrears": false,
+    "nobody_sought_reorganisation": false,
+    "confirmed_claims_total": null,
+    "employee_claims": null,
+    "property_taken_over": null,
+    "bankruptcy_expenses": null,
+    "amount_in_chinese_numerals": false,
+    "snippets": {
+     "petitioner": [
+      "浙江省义乌市人民法院公告（2025）浙0782破103号之一2025年7月28日，本院根据〔一名自然人，姓名已隐去〕的申请裁定受理义乌海缘餐饮管理有限公司破产清算一案。"
+     ],
+     "no_property": [],
+     "declared": [
+      "显缺乏清偿能力。依据《中华人民共和国企业破产法》第一百零七条之规定，本院于2025年10月15日裁定宣告义乌海缘餐饮管理有限公司破产。特此公告二〇二五年十月十五日"
+     ],
+     "transfer": [],
+     "stopped": [],
+     "accept_date": [],
+     "no_books": []
+    },
+    "source_text": "pdf",
+    "petitioner_how": "genju",
+    "petitioner_snippet": "浙江省义乌市人民法院公告（2025）浙0782破103号之一2025年7月28日，本院根据〔一名自然人，姓名已隐去〕的申请裁定受理义乌海缘餐饮管理有限公司破产清算一案。"
+   },
+   {
+    "title": "（2025）浙0782破103号（2025）浙0782破103号债权申报公告（海缘）",
+    "kind": "案件公告",
+    "date": "2025-08-01",
+    "stage": "accept",
+    "url": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=fcdabd27a6974496a3cb89f0e25d836e",
+    "pdf_url": "https://pccz.court.gov.cn/filedownloads/pcajxxw/202508/f4de2c220fe74e7d811dd718206ef9ee/fcdabd27a6974496a3cb89f0e25d836e/fcdabd27a6974496a3cb89f0e25d836e.pdf?fn=（2025）浙0782破103号债权申报公告（海缘）.pdf",
+    "has_text": true,
+    "chars": 946,
+    "petitioner": "creditor_person",
+    "self_petition_phrase": true,
+    "transfer_from_enforcement": false,
+    "basis_unable_to_pay": false,
+    "basis_balance_sheet": false,
+    "basis_clearly_lacking": false,
+    "declared_bankrupt": false,
+    "no_property_to_distribute": false,
+    "insufficient_for_expenses": false,
+    "distribution_plan": false,
+    "no_books": false,
+    "stopped_operating": false,
+    "no_employees": false,
+    "wage_arrears": false,
+    "nobody_sought_reorganisation": false,
+    "confirmed_claims_total": null,
+    "employee_claims": null,
+    "property_taken_over": null,
+    "bankruptcy_expenses": null,
+    "amount_in_chinese_numerals": false,
+    "snippets": {
+     "petitioner": [
+      "9595浙江省义乌市人民法院公告（2025）浙0782破103号本院根据〔一名自然人，姓名已隐去〕的申请，于2025年7月28日裁定受理义乌海缘餐饮管理有限公司破产清算一案，并指定浙江明达会计师事务所有限公司为义乌海缘餐饮管理有限公司的管理人，现将有关事项公告如下：一、债务人须知义乌海缘餐饮管理有限公司的法定代表人〔已隐去〕、股东〔已隐去〕、高管及财务负责人〔已隐去〕者本院提交以下材料，未在期限内提交相关材料的，将依法追究相应的法律责任：1.述职报告并提交财产状况说明；"
+     ],
+     "no_property": [],
+     "declared": [],
+     "transfer": [],
+     "stopped": [],
+     "accept_date": [],
+     "no_books": []
+    },
+    "source_text": "pdf",
+    "petitioner_how": "genju",
+    "petitioner_snippet": "9595浙江省义乌市人民法院公告（2025）浙0782破103号本院根据〔一名自然人，姓名已隐去〕的申请，于2025年7月28日裁定受理义乌海缘餐饮管理有限公司破产清算一案，并指定浙江明达会计师事务所有限公司为义乌海缘餐饮管理有限公司的管理人，现将有关事项公告如下：一、债务人须知义乌海缘餐饮管理有限公司的法定代表人〔已隐去〕、股东〔已隐去〕、高管及财务负责人〔已隐去〕者本院提交以下材料，未在期限内提交相关材料的，将依法追究相应的法律责任：1.述职报告并提交财产状况说明；"
+   }
+  ],
+  "selected": [
+   "（2025）浙0782破103号（2025）浙0782破103号破产公告 （宣告破产）",
+   "（2025）浙0782破103号（2025）浙0782破103号债权申报公告（海缘）"
+  ]
+ },
+ {
+  "case_no": "（2025）鲁0502破70号",
+  "respondent": "北京蓝颐餐饮管理有限公司",
+  "court": "东营市东营区人民法院",
+  "applicants": {
+   "natural_persons": 0,
+   "organisations": 1,
+   "org_names": [
+    "北京蓝颐餐饮管理有限公司"
+   ],
+   "truncated": false,
+   "empty": false
+  },
+  "case_url": "https://pccz.court.gov.cn/pcajxxw/gkaj/gkajxq?id=8E50C9C48E2CB65F43EA39C9C9B8589B",
+  "docs_read": [
+   {
+    "title": "（2025）鲁0502破70号合并重整裁定书",
+    "kind": "裁判文书",
+    "date": "2025-08-01",
+    "stage": "close",
+    "url": "https://pccz.court.gov.cn/pcajxxw/pcws/wsxq?id=612E43292CB122141CDA459C7F25D9AC",
+    "pdf_url": "https://pccz.court.gov.cn/filedownloads/2025/2025-08-01/合并重整裁定书1754040176343.pdf?fn=合并重整裁定书.pdf",
+    "has_text": true,
+    "chars": 20501,
+    "petitioner": "not_stated",
+    "self_petition_phrase": true,
+    "transfer_from_enforcement": false,
+    "basis_unable_to_pay": false,
+    "basis_balance_sheet": false,
+    "basis_clearly_lacking": true,
+    "declared_bankrupt": false,
+    "no_property_to_distribute": false,
+    "insufficient_for_expenses": false,
+    "distribution_plan": false,
+    "no_books": false,
+    "stopped_operating": false,
+    "no_employees": false,
+    "wage_arrears": false,
+    "nobody_sought_reorganisation": false,
+    "confirmed_claims_total": null,
+    "employee_claims": null,
+    "property_taken_over": null,
+    "bankruptcy_expenses": null,
+    "amount_in_chinese_numerals": false,
+    "snippets": {
+     "petitioner": [],
+     "no_property": [],
+     "declared": [],
+     "transfer": [],
+     "stopped": [],
+     "accept_date": [],
+     "no_books": []
+    },
+    "source_text": "pdf",
+    "petitioner_how": null,
+    "petitioner_snippet": null
+   }
+  ],
+  "selected": [
+   "（2025）鲁0502破70号合并重整裁定书"
+  ]
+ },
+ {
+  "case_no": "（2025）赣0323破2号",
+  "respondent": "萍乡仙凤三宝水乐园旅游管理有限公司, 萍乡市凤栖餐饮管理有限...",
+  "court": "芦溪县人民法院",
+  "applicants": {
+   "natural_persons": 0,
+   "organisations": 2,
+   "org_names": [
+    "萍乡仙凤三宝水乐园旅游管理有限公司",
+    "萍乡市凤栖餐饮管理有限..."
+   ],
+   "truncated": true,
+   "empty": false
+  },
+  "case_url": "https://pccz.court.gov.cn/pcajxxw/gkaj/gkajxq?id=F61E85094D279919CD7C629A2DC04B4E",
+  "docs_read": [
+   {
+    "title": "（2025）赣0323破2号批准重整计划公告（破1破2号之一）",
+    "kind": "裁判文书",
+    "date": "2025-10-29",
+    "stage": "close",
+    "url": "https://pccz.court.gov.cn/pcajxxw/pcws/wsxq?id=CC7D8F5AD198CCA8EEB781F4FEF10627",
+    "pdf_url": "https://pccz.court.gov.cn/filedownloads//writ_entity/6/20251029/ff80808199ef81e6019a2f8e1d1e1d75_1761734434078.pdf?fn=批准重整计划公告（破1破2号之一）.pdf",
+    "has_text": true,
+    "chars": 168,
+    "petitioner": "not_stated",
+    "self_petition_phrase": false,
+    "transfer_from_enforcement": false,
+    "basis_unable_to_pay": false,
+    "basis_balance_sheet": false,
+    "basis_clearly_lacking": false,
+    "declared_bankrupt": false,
+    "no_property_to_distribute": false,
+    "insufficient_for_expenses": false,
+    "distribution_plan": false,
+    "no_books": false,
+    "stopped_operating": false,
+    "no_employees": false,
+    "wage_arrears": false,
+    "nobody_sought_reorganisation": false,
+    "confirmed_claims_total": null,
+    "employee_claims": null,
+    "property_taken_over": null,
+    "bankruptcy_expenses": null,
+    "amount_in_chinese_numerals": false,
+    "snippets": {
+     "petitioner": [],
+     "no_property": [],
+     "declared": [],
+     "transfer": [],
+     "stopped": [],
+     "accept_date": [],
+     "no_books": []
+    },
+    "source_text": "pdf",
+    "petitioner_how": null,
+    "petitioner_snippet": null
+   }
+  ],
+  "selected": [
+   "（2025）赣0323破2号批准重整计划公告（破1破2号之一）"
+  ]
+ },
+ {
+  "case_no": "（2025）苏0507破38号",
+  "respondent": "苏州江南印象餐饮管理有限公司",
+  "court": "苏州市相城区人民法院",
+  "applicants": {
+   "natural_persons": 0,
+   "organisations": 1,
+   "org_names": [
+    "苏州江南印象餐饮管理有限公司"
+   ],
+   "truncated": false,
+   "empty": false
+  },
+  "case_url": "https://pccz.court.gov.cn/pcajxxw/gkaj/gkajxq?id=B34C76CEAB3FA2442BB59672BE147672",
+  "docs_read": [
+   {
+    "title": "（2025）苏0507破38号昆山市艾特玖玖青少年托管有限公司终结裁定",
+    "kind": "案件公告",
+    "date": "2025-08-20",
+    "stage": "close",
+    "url": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=F4F195F611ED74EBAF36098445B41B1F",
+    "pdf_url": null,
+    "has_text": true,
+    "source_text": "page",
+    "chars": 150,
+    "petitioner": "not_stated",
+    "self_petition_phrase": false,
+    "transfer_from_enforcement": false,
+    "basis_unable_to_pay": false,
+    "basis_balance_sheet": false,
+    "basis_clearly_lacking": false,
+    "declared_bankrupt": false,
+    "no_property_to_distribute": false,
+    "insufficient_for_expenses": false,
+    "distribution_plan": true,
+    "no_books": false,
+    "stopped_operating": false,
+    "no_employees": false,
+    "wage_arrears": false,
+    "nobody_sought_reorganisation": false,
+    "confirmed_claims_total": null,
+    "employee_claims": null,
+    "property_taken_over": null,
+    "bankruptcy_expenses": null,
+    "amount_in_chinese_numerals": false,
+    "snippets": {
+     "petitioner": [],
+     "no_property": [],
+     "declared": [],
+     "transfer": [],
+     "stopped": [],
+     "accept_date": [],
+     "no_books": []
+    },
+    "petitioner_how": null,
+    "petitioner_snippet": null
+   },
+   {
+    "title": "（2025）苏0507破38号苏州江南印象餐饮管理有限公司破产清算案裁定书、决定书、公告、通知书、债权申报材料",
+    "kind": "案件公告",
+    "date": "2025-07-10",
+    "stage": "accept",
+    "url": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=6E76D2B20658B90C452299C4526382D5",
+    "pdf_url": null,
+    "has_text": true,
+    "source_text": "page",
+    "chars": 831,
+    "petitioner": "creditor_person",
+    "self_petition_phrase": true,
+    "transfer_from_enforcement": false,
+    "basis_unable_to_pay": false,
+    "basis_balance_sheet": false,
+    "basis_clearly_lacking": false,
+    "declared_bankrupt": false,
+    "no_property_to_distribute": false,
+    "insufficient_for_expenses": false,
+    "distribution_plan": false,
+    "no_books": false,
+    "stopped_operating": false,
+    "no_employees": false,
+    "wage_arrears": false,
+    "nobody_sought_reorganisation": false,
+    "confirmed_claims_total": null,
+    "employee_claims": null,
+    "property_taken_over": null,
+    "bankruptcy_expenses": null,
+    "amount_in_chinese_numerals": false,
+    "snippets": {
+     "petitioner": [
+      "分享江苏省苏州市相城区人民法院公告（2025）苏0507破38号，本院于2025年5月19日裁定受理了申请人〔一名自然人，姓名已隐去〕申请被申请人苏州江南印象餐饮管理有限公司破产清算一案，并依法指定江苏凡创律师事务所担任债务人苏州江南印象餐饮管理有限公司管理人。"
+     ],
+     "no_property": [],
+     "declared": [],
+     "transfer": [],
+     "stopped": [],
+     "accept_date": [],
+     "no_books": []
+    },
+    "petitioner_how": "shouli_shenqingren",
+    "petitioner_snippet": "分享江苏省苏州市相城区人民法院公告（2025）苏0507破38号，本院于2025年5月19日裁定受理了申请人〔一名自然人，姓名已隐去〕申请被申请人苏州江南印象餐饮管理有限公司破产清算一案，并依法指定江苏凡创律师事务所担任债务人苏州江南印象餐饮管理有限公司管理人。"
+   }
+  ],
+  "selected": [
+   "（2025）苏0507破38号昆山市艾特玖玖青少年托管有限公司终结裁定",
+   "（2025）苏0507破38号苏州江南印象餐饮管理有限公司破产清算案裁定书、决定书、公告、通知书、债权申报材料"
+  ]
+ },
+ {
+  "case_no": "（2025）渝05破126号",
+  "respondent": "重庆新膳源餐饮管理有限责任公司",
+  "court": "重庆市第五中级人民法院",
+  "applicants": {
+   "natural_persons": 0,
+   "organisations": 1,
+   "org_names": [
+    "重庆新膳源餐饮管理有限责任公司"
+   ],
+   "truncated": false,
+   "empty": false
+  },
+  "case_url": "https://pccz.court.gov.cn/pcajxxw/gkaj/gkajxq?id=27C5EA8D406A80F664903C7896724164",
+  "docs_read": [
+   {
+    "title": "（2025）渝05破126号债权申报及一债会公告",
+    "kind": "案件公告",
+    "date": "2025-04-10",
+    "stage": "accept",
+    "url": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=60D941A65346C385FE27205CF6DD40C3",
+    "pdf_url": "https://pccz.court.gov.cn/filedownloads/2025/2025-04-07/债权申报及一债会公告1744008454224.pdf?fn=债权申报及一债会公告.pdf",
+    "has_text": true,
+    "chars": 729,
+    "petitioner": "creditor_person",
+    "self_petition_phrase": false,
+    "transfer_from_enforcement": false,
+    "basis_unable_to_pay": false,
+    "basis_balance_sheet": false,
+    "basis_clearly_lacking": false,
+    "declared_bankrupt": false,
+    "no_property_to_distribute": false,
+    "insufficient_for_expenses": false,
+    "distribution_plan": true,
+    "no_books": false,
+    "stopped_operating": false,
+    "no_employees": false,
+    "wage_arrears": false,
+    "nobody_sought_reorganisation": false,
+    "confirmed_claims_total": null,
+    "employee_claims": null,
+    "property_taken_over": null,
+    "bankruptcy_expenses": null,
+    "amount_in_chinese_numerals": false,
+    "snippets": {
+     "petitioner": [
+      "重庆市第五中级人民法院公告（2025）渝05破126号2025年3月24日，本院作出（2025）渝05破申102号民事裁定书，受理〔一名自然人，姓名已隐去〕对被申请人重庆新膳源餐饮管理有限责任公司的破产清算申请。"
+     ],
+     "no_property": [],
+     "declared": [],
+     "transfer": [],
+     "stopped": [],
+     "accept_date": [],
+     "no_books": []
+    },
+    "source_text": "pdf",
+    "petitioner_how": "shouli_dui",
+    "petitioner_snippet": "重庆市第五中级人民法院公告（2025）渝05破126号2025年3月24日，本院作出（2025）渝05破申102号民事裁定书，受理〔一名自然人，姓名已隐去〕对被申请人重庆新膳源餐饮管理有限责任公司的破产清算申请。"
+   }
+  ],
+  "selected": [
+   "（2025）渝05破126号债权申报及一债会公告"
+  ]
+ },
+ {
+  "case_no": "（2025）京01破175号",
+  "respondent": "北京华餐餐饮管理有限公司",
+  "court": "北京市第一中级人民法院",
+  "applicants": {
+   "natural_persons": 0,
+   "organisations": 1,
+   "org_names": [
+    "北京华餐餐饮管理有限公司"
+   ],
+   "truncated": false,
+   "empty": false
+  },
+  "case_url": "https://pccz.court.gov.cn/pcajxxw/gkaj/gkajxq?id=E9FF1A4872086CBB2744D4EAA709FBC8",
+  "docs_read": [
+   {
+    "title": "（2025）京01破175号（2025）京01破175号2025-175-华餐-宣破+终结裁定",
+    "kind": "裁判文书",
+    "date": "2026-05-27",
+    "stage": "close",
+    "url": "https://pccz.court.gov.cn/pcajxxw/pcws/wsxq?id=3de3efc5aeb5443190fc8ff6da05c39c",
+    "pdf_url": "https://pccz.court.gov.cn/filedownloads/pcajxxw/202605/E9FF1A4872086CBB2744D4EAA709FBC8/3de3efc5aeb5443190fc8ff6da05c39c/3de3efc5aeb5443190fc8ff6da05c39c.pdf?fn=（2025）京01破175号2025-175-华餐-宣破+终结裁定.pdf",
+    "has_text": true,
+    "chars": 950,
+    "petitioner": "creditor_org",
+    "self_petition_phrase": false,
+    "transfer_from_enforcement": false,
+    "basis_unable_to_pay": true,
+    "basis_balance_sheet": true,
+    "basis_clearly_lacking": false,
+    "declared_bankrupt": true,
+    "no_property_to_distribute": true,
+    "insufficient_for_expenses": true,
+    "distribution_plan": false,
+    "no_books": true,
+    "stopped_operating": false,
+    "no_employees": false,
+    "wage_arrears": false,
+    "nobody_sought_reorganisation": true,
+    "confirmed_claims_total": null,
+    "employee_claims": null,
+    "property_taken_over": null,
+    "bankruptcy_expenses": null,
+    "amount_in_chinese_numerals": false,
+    "snippets": {
+     "petitioner": [
+      "本院于2025年3月27日裁定受理北京利源华厨房设备有限公司申请华餐餐饮管理有限公司（以下简称华餐公司）破产清算一案，并指定北京市环球律师事务所担任华餐公司管理人。"
+     ],
+     "no_property": [
+      "任何财务资料或财产线索，管理人无法对华餐公司依法进行清算。经过管理人调查，华餐公司现有财-1-产无法支付破产费用，该公司无财产可供分配。管理人征询债权人意见，债权人对华餐公司宣告破产并终结破产清算程序未提出异议，且无人申请重整或和解，故管理人依据《中华人",
+      "规定，请求本院依法宣告华餐公司破产并终结破产程序。本院认为：《中华人民共和国企业破产法》第四十三条第四款规定，债务人财产不足以清偿破产费用的，管理人应当提请人民法院终结破产程序。人民法院应当自收到请求之日起十五日内裁定终结破产程序，并予以公告。第一百二十条第"
+     ],
+     "declared": [
+      "华餐公司现有财-1-产无法支付破产费用，该公司无财产可供分配。管理人征询债权人意见，债权人对华餐公司宣告破产并终结破产清算程序未提出异议，且无人申请重整或和解，故管理人依据《中华人民共和国企业破产法》第四十三条第四款、"
+     ],
+     "transfer": [],
+     "stopped": [],
+     "accept_date": [],
+     "no_books": [
+      "司的管理人员、法定代表人〔已隐去〕，未接管到华餐公司的公章、证照、账册等资料，无法掌握华餐公司的财产状况。因华餐公司及其相关人员未向管理人移交任何财务资料或财产线索，管理人无法对华餐公司依法进行清算。经过管理人调查，华餐公司现有财-1-产无法支付破产费用，该公司无财产可供分配。管理人"
+     ]
+    },
+    "source_text": "pdf",
+    "petitioner_how": "shouli_shenqing",
+    "petitioner_snippet": "本院于2025年3月27日裁定受理北京利源华厨房设备有限公司申请华餐餐饮管理有限公司（以下简称华餐公司）破产清算一案，并指定北京市环球律师事务所担任华餐公司管理人。"
+   },
+   {
+    "title": "（2025）京01破175号受理公告",
+    "kind": "裁判文书",
+    "date": "2025-04-14",
+    "stage": "accept",
+    "url": "https://pccz.court.gov.cn/pcajxxw/pcws/wsxq?id=AFF8D70CB6C17D29AB82C1F742AE4DF3",
+    "pdf_url": "https://pccz.court.gov.cn/filedownloads//writ_entity/6/20250414/ff808081953adeee0196330255c42fe6_1744612513220.pdf?fn=受理公告.pdf",
+    "has_text": true,
+    "chars": 789,
+    "petitioner": "creditor_org",
+    "self_petition_phrase": false,
+    "transfer_from_enforcement": false,
+    "basis_unable_to_pay": false,
+    "basis_balance_sheet": false,
+    "basis_clearly_lacking": false,
+    "declared_bankrupt": false,
+    "no_property_to_distribute": false,
+    "insufficient_for_expenses": false,
+    "distribution_plan": true,
+    "no_books": false,
+    "stopped_operating": false,
+    "no_employees": false,
+    "wage_arrears": false,
+    "nobody_sought_reorganisation": false,
+    "confirmed_claims_total": null,
+    "employee_claims": null,
+    "property_taken_over": null,
+    "bankruptcy_expenses": null,
+    "amount_in_chinese_numerals": false,
+    "snippets": {
+     "petitioner": [
+      "北京市第一中级人民法院公告（2025）京01破175号本院于2025年3月27日作出裁定，受理北京利源华厨房设备有限公司申请北京华餐餐饮管理有限公司破产清算一案，并于2025年4月8日指定北京市环球律师事务所为北京华餐餐饮管理有限公司管理人。"
+     ],
+     "no_property": [],
+     "declared": [],
+     "transfer": [],
+     "stopped": [],
+     "accept_date": [],
+     "no_books": []
+    },
+    "source_text": "pdf",
+    "petitioner_how": "shouli_shenqing",
+    "petitioner_snippet": "北京市第一中级人民法院公告（2025）京01破175号本院于2025年3月27日作出裁定，受理北京利源华厨房设备有限公司申请北京华餐餐饮管理有限公司破产清算一案，并于2025年4月8日指定北京市环球律师事务所为北京华餐餐饮管理有限公司管理人。"
+   }
+  ],
+  "selected": [
+   "（2025）京01破175号（2025）京01破175号2025-175-华餐-宣破+终结裁定",
+   "（2025）京01破175号受理公告"
+  ]
+ },
+ {
+  "case_no": "（2025）浙0483破10号",
+  "respondent": "嘉兴甜园蜜语餐饮管理有限公司",
+  "court": "桐乡市人民法院",
+  "applicants": {
+   "natural_persons": 0,
+   "organisations": 1,
+   "org_names": [
+    "嘉兴甜园蜜语餐饮管理有限公司"
+   ],
+   "truncated": false,
+   "empty": false
+  },
+  "case_url": "https://pccz.court.gov.cn/pcajxxw/gkaj/gkajxq?id=49c63928de2d4793a708da966bb8c6db",
+  "docs_read": [
+   {
+    "title": "（2025）浙0483破10号桐乡市人民法院：（2025）浙0483破10号——嘉兴甜园蜜语餐饮管理有限公司公告（债权申报通知等）",
+    "kind": "案件公告",
+    "date": "2025-04-22",
+    "stage": "accept",
+    "url": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=13671119849254912",
+    "pdf_url": null,
+    "has_text": true,
+    "source_text": "page",
+    "chars": 1178,
+    "petitioner": "creditor_person",
+    "self_petition_phrase": false,
+    "transfer_from_enforcement": false,
+    "basis_unable_to_pay": false,
+    "basis_balance_sheet": false,
+    "basis_clearly_lacking": false,
+    "declared_bankrupt": false,
+    "no_property_to_distribute": false,
+    "insufficient_for_expenses": false,
+    "distribution_plan": false,
+    "no_books": false,
+    "stopped_operating": false,
+    "no_employees": false,
+    "wage_arrears": false,
+    "nobody_sought_reorganisation": false,
+    "confirmed_claims_total": null,
+    "employee_claims": null,
+    "property_taken_over": null,
+    "bankruptcy_expenses": null,
+    "amount_in_chinese_numerals": false,
+    "snippets": {
+     "petitioner": [
+      "分享浙江省桐乡市人民法院公告(2025)浙0483破10号本院根据〔一名自然人，姓名已隐去〕的申请,于2025年3月24日裁定受理嘉兴甜园蜜语餐饮管理有限公司破产清算一案，并指定由浙江圣文律师事务所担任管理人。"
+     ],
+     "no_property": [],
+     "declared": [],
+     "transfer": [],
+     "stopped": [],
+     "accept_date": [],
+     "no_books": []
+    },
+    "petitioner_how": "genju",
+    "petitioner_snippet": "分享浙江省桐乡市人民法院公告(2025)浙0483破10号本院根据〔一名自然人，姓名已隐去〕的申请,于2025年3月24日裁定受理嘉兴甜园蜜语餐饮管理有限公司破产清算一案，并指定由浙江圣文律师事务所担任管理人。"
+   }
+  ],
+  "selected": [
+   "（2025）浙0483破10号桐乡市人民法院：（2025）浙0483破10号——嘉兴甜园蜜语餐饮管理有限公司公告（债权申报通知等）"
+  ]
+ },
+ {
+  "case_no": "（2025）鄂1224破9号",
+  "respondent": "湖北盘古鲜生餐饮有限公司",
+  "court": "通山县人民法院",
+  "applicants": {
+   "natural_persons": 0,
+   "organisations": 1,
+   "org_names": [
+    "湖北盘古鲜生餐饮有限公司"
+   ],
+   "truncated": false,
+   "empty": false
+  },
+  "case_url": "https://pccz.court.gov.cn/pcajxxw/gkaj/gkajxq?id=2532E6B88F0A33258E4C57E1CEAC7609",
+  "docs_read": [
+   {
+    "title": "（2025）鄂1224破9号湖北盘古鲜生餐饮有限公司宣告破产裁定书",
+    "kind": "案件公告",
+    "date": "2025-03-26",
+    "stage": "close",
+    "url": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=0CCA8E2AF97BB0D56357C94970E7BEA5",
+    "pdf_url": null,
+    "has_text": false,
+    "error": "page fetched",
+    "error_detail": "no pdf link on page"
+   }
+  ],
+  "selected": [
+   "（2025）鄂1224破9号湖北盘古鲜生餐饮有限公司宣告破产裁定书"
+  ]
+ },
+ {
+  "case_no": "（2025）粤01破50号",
+  "respondent": "广州法麦餐饮管理有限公司",
+  "court": "广东省广州市中级人民法院",
+  "applicants": {
+   "natural_persons": 0,
+   "organisations": 1,
+   "org_names": [
+    "广州法麦餐饮管理有限公司"
+   ],
+   "truncated": false,
+   "empty": false
+  },
+  "case_url": "https://pccz.court.gov.cn/pcajxxw/gkaj/gkajxq?id=E4A32FFFD99A4908C5D1E0018B081968",
+  "docs_read": [
+   {
+    "title": "（2025）粤01破50号广州法麦餐饮管理有限公司宣破公告",
+    "kind": "案件公告",
+    "date": "2025-03-19",
+    "stage": "close",
+    "url": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=06935E4FC349EB89B64711D6DCE94197",
+    "pdf_url": null,
+    "has_text": true,
+    "source_text": "page",
+    "chars": 388,
+    "petitioner": "not_stated",
+    "self_petition_phrase": false,
+    "transfer_from_enforcement": false,
+    "basis_unable_to_pay": true,
+    "basis_balance_sheet": true,
+    "basis_clearly_lacking": false,
+    "declared_bankrupt": true,
+    "no_property_to_distribute": false,
+    "insufficient_for_expenses": false,
+    "distribution_plan": false,
+    "no_books": false,
+    "stopped_operating": false,
+    "no_employees": false,
+    "wage_arrears": false,
+    "nobody_sought_reorganisation": false,
+    "confirmed_claims_total": null,
+    "employee_claims": null,
+    "property_taken_over": null,
+    "bankruptcy_expenses": null,
+    "amount_in_chinese_numerals": false,
+    "snippets": {
+     "petitioner": [],
+     "no_property": [],
+     "declared": [
+      "总局广州市白云区税务局石井税务所等3户债权人合计〔号码已隐去〕.22元的债权。根据管理人提交的《关于宣告广州法麦餐饮管理有限公司破产的申请》，因管理人未接管到法麦公司的财务账册等资料，无法进行审计。经清产核资，法麦公司的主要财产为银"
+     ],
+     "transfer": [],
+     "stopped": [],
+     "accept_date": [],
+     "no_books": []
+    },
+    "petitioner_how": null,
+    "petitioner_snippet": null
+   }
+  ],
+  "selected": [
+   "（2025）粤01破50号广州法麦餐饮管理有限公司宣破公告"
+  ]
+ },
+ {
+  "case_no": "（2024）渝05破368号",
+  "respondent": "重庆千悦餐饮服务有限公司",
+  "court": "重庆市第五中级人民法院",
+  "applicants": {
+   "natural_persons": 0,
+   "organisations": 1,
+   "org_names": [
+    "重庆千悦餐饮服务有限公司"
+   ],
+   "truncated": false,
+   "empty": false
+  },
+  "case_url": "https://pccz.court.gov.cn/pcajxxw/gkaj/gkajxq?id=4296A370D4A2F6057D22052B32049155",
+  "docs_read": [
+   {
+    "title": "（2024）渝05破368号宣告债务人破产-民事裁定书",
+    "kind": "裁判文书",
+    "date": "2025-04-22",
+    "stage": "close",
+    "url": "https://pccz.court.gov.cn/pcajxxw/pcws/wsxq?id=5694A39B08DCDAD4AA5465F8E38B055A",
+    "pdf_url": "https://pccz.court.gov.cn/filedownloads/2025/2025-04-22/宣告债务人破产-民事裁定书1745305452051.pdf?fn=宣告债务人破产-民事裁定书.pdf",
+    "has_text": true,
+    "source_text": "page",
+    "chars": 156,
+    "petitioner": "not_stated",
+    "self_petition_phrase": false,
+    "transfer_from_enforcement": false,
+    "basis_unable_to_pay": false,
+    "basis_balance_sheet": false,
+    "basis_clearly_lacking": false,
+    "declared_bankrupt": false,
+    "no_property_to_distribute": false,
+    "insufficient_for_expenses": false,
+    "distribution_plan": false,
+    "no_books": false,
+    "stopped_operating": false,
+    "no_employees": false,
+    "wage_arrears": false,
+    "nobody_sought_reorganisation": false,
+    "confirmed_claims_total": null,
+    "employee_claims": null,
+    "property_taken_over": null,
+    "bankruptcy_expenses": null,
+    "amount_in_chinese_numerals": false,
+    "snippets": {
+     "petitioner": [],
+     "no_property": [],
+     "declared": [],
+     "transfer": [],
+     "stopped": [],
+     "accept_date": [],
+     "no_books": []
+    },
+    "petitioner_how": null,
+    "petitioner_snippet": null
+   },
+   {
+    "title": "（2024）渝05破368号受理破产清算申请及申报债权公告",
+    "kind": "案件公告",
+    "date": "2024-12-31",
+    "stage": "accept",
+    "url": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=339A71514CD204C81BF2A88303B68D6B",
+    "pdf_url": "https://pccz.court.gov.cn/filedownloads/2024/2024-12-31/受理破产清算申请及申报债权公告1735620395999.pdf?fn=受理破产清算申请及申报债权公告.pdf",
+    "has_text": true,
+    "chars": 775,
+    "petitioner": "debtor_side",
+    "self_petition_phrase": false,
+    "transfer_from_enforcement": false,
+    "basis_unable_to_pay": false,
+    "basis_balance_sheet": false,
+    "basis_clearly_lacking": false,
+    "declared_bankrupt": false,
+    "no_property_to_distribute": false,
+    "insufficient_for_expenses": false,
+    "distribution_plan": true,
+    "no_books": false,
+    "stopped_operating": false,
+    "no_employees": false,
+    "wage_arrears": false,
+    "nobody_sought_reorganisation": false,
+    "confirmed_claims_total": null,
+    "employee_claims": null,
+    "property_taken_over": null,
+    "bankruptcy_expenses": null,
+    "amount_in_chinese_numerals": false,
+    "snippets": {
+     "petitioner": [
+      "重庆市第五中级人民法院公告(2024)渝05破368号2024年12月24日，本院作出(2024)渝05破申820号裁定，裁定受理重庆千悦餐饮服务有限公司清算组对重庆千悦餐饮服务有限公司的破产清算申请。"
+     ],
+     "no_property": [],
+     "declared": [],
+     "transfer": [],
+     "stopped": [],
+     "accept_date": [],
+     "no_books": []
+    },
+    "source_text": "pdf",
+    "petitioner_how": "shouli_dui",
+    "petitioner_snippet": "重庆市第五中级人民法院公告(2024)渝05破368号2024年12月24日，本院作出(2024)渝05破申820号裁定，裁定受理重庆千悦餐饮服务有限公司清算组对重庆千悦餐饮服务有限公司的破产清算申请。"
+   }
+  ],
+  "selected": [
+   "（2024）渝05破368号宣告债务人破产-民事裁定书",
+   "（2024）渝05破368号受理破产清算申请及申报债权公告"
+  ]
+ },
+ {
+  "case_no": "（2024）沪03破994号",
+  "respondent": "上海攀木藤餐饮管理有限公司",
+  "court": "上海市第三中级人民法院",
+  "applicants": {
+   "natural_persons": 0,
+   "organisations": 1,
+   "org_names": [
+    "上海攀木藤餐饮管理有限公司"
+   ],
+   "truncated": false,
+   "empty": false
+  },
+  "case_url": "https://pccz.court.gov.cn/pcajxxw/gkaj/gkajxq?id=5B86FF02A802417C748F90A4781AD65E",
+  "docs_read": [
+   {
+    "title": "（2024）沪03破994号终结破产程序-民事裁定书",
+    "kind": "裁判文书",
+    "date": "2025-05-09",
+    "stage": "close",
+    "url": "https://pccz.court.gov.cn/pcajxxw/pcws/wsxq?id=3042DD5BB8207EDABCCEE853208C670C",
+    "pdf_url": "https://pccz.court.gov.cn/filedownloads//writ_entity/6/20250509/ff808081965ba5f60196b2860f5e49e8_1746751852382.pdf?fn=终结破产程序-民事裁定书.pdf",
+    "has_text": true,
+    "chars": 156,
+    "source_text": "page",
+    "petitioner": "not_stated",
+    "self_petition_phrase": false,
+    "transfer_from_enforcement": false,
+    "basis_unable_to_pay": false,
+    "basis_balance_sheet": false,
+    "basis_clearly_lacking": false,
+    "declared_bankrupt": false,
+    "no_property_to_distribute": false,
+    "insufficient_for_expenses": false,
+    "distribution_plan": false,
+    "no_books": false,
+    "stopped_operating": false,
+    "no_employees": false,
+    "wage_arrears": false,
+    "nobody_sought_reorganisation": false,
+    "confirmed_claims_total": null,
+    "employee_claims": null,
+    "property_taken_over": null,
+    "bankruptcy_expenses": null,
+    "amount_in_chinese_numerals": false,
+    "snippets": {
+     "petitioner": [],
+     "no_property": [],
+     "declared": [],
+     "transfer": [],
+     "stopped": [],
+     "accept_date": [],
+     "no_books": []
+    },
+    "petitioner_how": null,
+    "petitioner_snippet": null
+   },
+   {
+    "title": "（2024）沪03破994号上海攀木藤餐饮管理有限公司破产清算案-债权申报通知",
+    "kind": "案件公告",
+    "date": "2024-11-15",
+    "stage": "accept",
+    "url": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=E5FB5833D14920F243DFB1FA9BDD48EF",
+    "pdf_url": null,
+    "has_text": false,
+    "error": "page fetched",
+    "error_detail": "no pdf link on page"
+   }
+  ],
+  "selected": [
+   "（2024）沪03破994号终结破产程序-民事裁定书",
+   "（2024）沪03破994号上海攀木藤餐饮管理有限公司破产清算案-债权申报通知"
+  ]
+ },
+ {
+  "case_no": "（2024）沪03破948号",
+  "respondent": "上海璟苑餐饮管理有限公司",
+  "court": "上海市第三中级人民法院",
+  "applicants": {
+   "natural_persons": 0,
+   "organisations": 1,
+   "org_names": [
+    "上海璟苑餐饮管理有限公司"
+   ],
+   "truncated": false,
+   "empty": false
+  },
+  "case_url": "https://pccz.court.gov.cn/pcajxxw/gkaj/gkajxq?id=C25229FBBC9247CE57F8AA742D350090",
+  "docs_read": [
+   {
+    "title": "（2024）沪03破948号终结裁定书",
+    "kind": "裁判文书",
+    "date": "2025-01-24",
+    "stage": "close",
+    "url": "https://pccz.court.gov.cn/pcajxxw/pcws/wsxq?id=5D9D687D8072F2554AD995BAB8B23BF4",
+    "pdf_url": "https://pccz.court.gov.cn/filedownloads//writ_entity/6/20250124/ff8080819414e7ca01949650407510b8_1737688629365.pdf?fn=终结裁定书.pdf",
+    "has_text": true,
+    "chars": 156,
+    "source_text": "page",
+    "petitioner": "not_stated",
+    "self_petition_phrase": false,
+    "transfer_from_enforcement": false,
+    "basis_unable_to_pay": false,
+    "basis_balance_sheet": false,
+    "basis_clearly_lacking": false,
+    "declared_bankrupt": false,
+    "no_property_to_distribute": false,
+    "insufficient_for_expenses": false,
+    "distribution_plan": false,
+    "no_books": false,
+    "stopped_operating": false,
+    "no_employees": false,
+    "wage_arrears": false,
+    "nobody_sought_reorganisation": false,
+    "confirmed_claims_total": null,
+    "employee_claims": null,
+    "property_taken_over": null,
+    "bankruptcy_expenses": null,
+    "amount_in_chinese_numerals": false,
+    "snippets": {
+     "petitioner": [],
+     "no_property": [],
+     "declared": [],
+     "transfer": [],
+     "stopped": [],
+     "accept_date": [],
+     "no_books": []
+    },
+    "petitioner_how": null,
+    "petitioner_snippet": null
+   },
+   {
+    "title": "（2024）沪03破948号受理裁定书",
+    "kind": "裁判文书",
+    "date": "2025-01-03",
+    "stage": "accept",
+    "url": "https://pccz.court.gov.cn/pcajxxw/pcws/wsxq?id=AAD656E82CB7218A930266835AB6478E",
+    "pdf_url": "https://pccz.court.gov.cn/filedownloads//writ_entity/6/20250103/ff8080819414e7ca01942b46b4f240c6_1735892841714.pdf?fn=受理裁定书.pdf",
+    "has_text": true,
+    "chars": 156,
+    "source_text": "page",
+    "petitioner": "not_stated",
+    "self_petition_phrase": false,
+    "transfer_from_enforcement": false,
+    "basis_unable_to_pay": false,
+    "basis_balance_sheet": false,
+    "basis_clearly_lacking": false,
+    "declared_bankrupt": false,
+    "no_property_to_distribute": false,
+    "insufficient_for_expenses": false,
+    "distribution_plan": false,
+    "no_books": false,
+    "stopped_operating": false,
+    "no_employees": false,
+    "wage_arrears": false,
+    "nobody_sought_reorganisation": false,
+    "confirmed_claims_total": null,
+    "employee_claims": null,
+    "property_taken_over": null,
+    "bankruptcy_expenses": null,
+    "amount_in_chinese_numerals": false,
+    "snippets": {
+     "petitioner": [],
+     "no_property": [],
+     "declared": [],
+     "transfer": [],
+     "stopped": [],
+     "accept_date": [],
+     "no_books": []
+    },
+    "petitioner_how": null,
+    "petitioner_snippet": null
+   }
+  ],
+  "selected": [
+   "（2024）沪03破948号终结裁定书",
+   "（2024）沪03破948号受理裁定书"
+  ]
+ },
+ {
+  "case_no": "（2024）桂05破7号",
+  "respondent": "北海市守恩餐饮管理有限公司",
+  "court": "广西壮族自治区北海市中级人民法院",
+  "applicants": {
+   "natural_persons": 0,
+   "organisations": 1,
+   "org_names": [
+    "北海市守恩餐饮管理有限公司"
+   ],
+   "truncated": false,
+   "empty": false
+  },
+  "case_url": "https://pccz.court.gov.cn/pcajxxw/gkaj/gkajxq?id=C5852C0241AE398FBE460B58E8F0F1B0",
+  "docs_read": [
+   {
+    "title": "（2024）桂05破7号申报债权公告",
+    "kind": "案件公告",
+    "date": "2024-09-29",
+    "stage": "accept",
+    "url": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=E9C757601B09FEBF0D266D6008512C6F",
+    "pdf_url": "https://pccz.court.gov.cn/filedownloads/2024/2024-09-29/申报债权公告1727595595312.pdf?fn=申报债权公告.pdf",
+    "has_text": true,
+    "chars": 740,
+    "petitioner": "creditor_person",
+    "self_petition_phrase": false,
+    "transfer_from_enforcement": false,
+    "basis_unable_to_pay": false,
+    "basis_balance_sheet": false,
+    "basis_clearly_lacking": false,
+    "declared_bankrupt": false,
+    "no_property_to_distribute": false,
+    "insufficient_for_expenses": false,
+    "distribution_plan": false,
+    "no_books": false,
+    "stopped_operating": false,
+    "no_employees": false,
+    "wage_arrears": false,
+    "nobody_sought_reorganisation": false,
+    "confirmed_claims_total": null,
+    "employee_claims": null,
+    "property_taken_over": null,
+    "bankruptcy_expenses": null,
+    "amount_in_chinese_numerals": false,
+    "snippets": {
+     "petitioner": [
+      "广西壮族自治区北海市中级人民法院公告（2024）桂05破7号本院根据〔一名自然人，姓名已隐去〕的申请，于2024年9月19日裁定受理北海市守恩餐饮管理开发有限公司破产清算一案。"
+     ],
+     "no_property": [],
+     "declared": [],
+     "transfer": [],
+     "stopped": [],
+     "accept_date": [],
+     "no_books": []
+    },
+    "source_text": "pdf",
+    "petitioner_how": "genju",
+    "petitioner_snippet": "广西壮族自治区北海市中级人民法院公告（2024）桂05破7号本院根据〔一名自然人，姓名已隐去〕的申请，于2024年9月19日裁定受理北海市守恩餐饮管理开发有限公司破产清算一案。"
+   }
+  ],
+  "selected": [
+   "（2024）桂05破7号申报债权公告"
+  ]
+ },
+ {
+  "case_no": "（2024）黔04破17号",
+  "respondent": "安顺市怡合园餐饮文化有限公司",
+  "court": "贵州省安顺市中级人民法院",
+  "applicants": {
+   "natural_persons": 0,
+   "organisations": 1,
+   "org_names": [
+    "安顺市怡合园餐饮文化有限公司"
+   ],
+   "truncated": false,
+   "empty": false
+  },
+  "case_url": "https://pccz.court.gov.cn/pcajxxw/gkaj/gkajxq?id=331020241112000245",
+  "docs_read": [
+   {
+    "title": "（2024）黔04破17号不足清偿破产费用时宣告债务人破产并终结破产程序用-公告",
+    "kind": "案件公告",
+    "date": "2025-02-21",
+    "stage": "close",
+    "url": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=69803211E5231B36AC9C32CD4E03B49F",
+    "pdf_url": "https://pccz.court.gov.cn/filedownloads/2025/2025-02-21/不足清偿破产费用时宣告债务人破产并终结破产程序用-公告1740123309442.pdf?fn=不足清偿破产费用时宣告债务人破产并终结破产程序用-公告.pdf",
+    "has_text": true,
+    "chars": 483,
+    "petitioner": "creditor_person",
+    "self_petition_phrase": false,
+    "transfer_from_enforcement": false,
+    "basis_unable_to_pay": false,
+    "basis_balance_sheet": false,
+    "basis_clearly_lacking": false,
+    "declared_bankrupt": true,
+    "no_property_to_distribute": false,
+    "insufficient_for_expenses": true,
+    "distribution_plan": true,
+    "no_books": false,
+    "stopped_operating": false,
+    "no_employees": false,
+    "wage_arrears": false,
+    "nobody_sought_reorganisation": true,
+    "confirmed_claims_total": null,
+    "employee_claims": null,
+    "property_taken_over": null,
+    "bankruptcy_expenses": null,
+    "amount_in_chinese_numerals": false,
+    "snippets": {
+     "petitioner": [
+      "贵州省安顺市中级人民法院公告(2024)黔04破17号之一2024年9月12日，本院根据〔一名自然人，姓名已隐去〕的申请，裁定受理安顺市怡合园餐饮文化有限公司破产清算一案。"
+     ],
+     "no_property": [
+      "亦无债权人、股东受领。安顺市怡合园餐饮文化有限公司经本院裁定无异议的债权为〔号码已隐去〕.37元，已明显资不抵债，且财产不足以清偿破产费用，更无财产可供本案债权人进行分配。同时，安顺市怡合园餐饮文化有限公司第一次债权人会议上无人提出重整或和解申请。依照《中华"
+     ],
+     "declared": [
+      "和解申请。依照《中华人民共和国企业破产法》第二条、第四十三条之规定，本院于2024年12月25日裁定宣告安顺市怡合园餐饮文化有限公司破产并终结安顺市怡合园餐饮文化有限公司破产程序。特此公告[院印]二〇二四年十二月二十五日"
+     ],
+     "transfer": [],
+     "stopped": [],
+     "accept_date": [],
+     "no_books": []
+    },
+    "source_text": "pdf",
+    "petitioner_how": "genju",
+    "petitioner_snippet": "贵州省安顺市中级人民法院公告(2024)黔04破17号之一2024年9月12日，本院根据〔一名自然人，姓名已隐去〕的申请，裁定受理安顺市怡合园餐饮文化有限公司破产清算一案。"
+   },
+   {
+    "title": "（2024）黔04破17号受理破产清算申请-公告",
+    "kind": "案件公告",
+    "date": null,
+    "stage": "accept",
+    "url": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=BBAD6915EA8492DF7812C6FF77DFB3C4",
+    "pdf_url": "https://pccz.court.gov.cn/filedownloads/2025/2025-02-21/受理破产清算申请-公告1740123310235.pdf?fn=受理破产清算申请-公告.pdf",
+    "has_text": true,
+    "chars": 788,
+    "petitioner": "creditor_person",
+    "self_petition_phrase": false,
+    "transfer_from_enforcement": false,
+    "basis_unable_to_pay": false,
+    "basis_balance_sheet": false,
+    "basis_clearly_lacking": false,
+    "declared_bankrupt": false,
+    "no_property_to_distribute": false,
+    "insufficient_for_expenses": false,
+    "distribution_plan": false,
+    "no_books": false,
+    "stopped_operating": false,
+    "no_employees": false,
+    "wage_arrears": false,
+    "nobody_sought_reorganisation": false,
+    "confirmed_claims_total": null,
+    "employee_claims": null,
+    "property_taken_over": null,
+    "bankruptcy_expenses": null,
+    "amount_in_chinese_numerals": false,
+    "snippets": {
+     "petitioner": [
+      "贵州省安顺市中级人民法院公告（2024）黔04破17号本院于2024年9月12日裁定受理〔一名自然人，姓名已隐去〕对安顺市怡合园餐饮文化有限公司提出的破产清算申请，同时指定贵州辅正律师事务所为安顺市怡合园餐饮文化有限公司管理人。"
+     ],
+     "no_property": [],
+     "declared": [],
+     "transfer": [],
+     "stopped": [],
+     "accept_date": [],
+     "no_books": []
+    },
+    "source_text": "pdf",
+    "petitioner_how": "shouli_dui",
+    "petitioner_snippet": "贵州省安顺市中级人民法院公告（2024）黔04破17号本院于2024年9月12日裁定受理〔一名自然人，姓名已隐去〕对安顺市怡合园餐饮文化有限公司提出的破产清算申请，同时指定贵州辅正律师事务所为安顺市怡合园餐饮文化有限公司管理人。"
+   }
+  ],
+  "selected": [
+   "（2024）黔04破17号不足清偿破产费用时宣告债务人破产并终结破产程序用-公告",
+   "（2024）黔04破17号受理破产清算申请-公告"
+  ]
+ },
+ {
+  "case_no": "（2024）苏0991破25号",
+  "respondent": "盐城聚鑫祥餐饮管理有限公司",
+  "court": "盐城经济技术开发区人民法院",
+  "applicants": {
+   "natural_persons": 0,
+   "organisations": 1,
+   "org_names": [
+    "盐城聚鑫祥餐饮管理有限公司"
+   ],
+   "truncated": false,
+   "empty": false
+  },
+  "case_url": "https://pccz.court.gov.cn/pcajxxw/gkaj/gkajxq?id=6F0C61903A6EC04034A945ED4B192036",
+  "docs_read": [
+   {
+    "title": "（2024）苏0991破25号终结破产程序-民事裁定书",
+    "kind": "裁判文书",
+    "date": "2024-12-28",
+    "stage": "close",
+    "url": "https://pccz.court.gov.cn/pcajxxw/pcws/wsxq?id=C385CE525C4D1B9528697099E8958583",
+    "pdf_url": "https://pccz.court.gov.cn/filedownloads//writ_entity/6/20241228/ff8080819400310b01940c02d89f25f7_1735368300703.pdf?fn=终结破产程序-民事裁定书.pdf",
+    "has_text": true,
+    "chars": 725,
+    "petitioner": "debtor_side",
+    "self_petition_phrase": true,
+    "transfer_from_enforcement": false,
+    "basis_unable_to_pay": false,
+    "basis_balance_sheet": false,
+    "basis_clearly_lacking": false,
+    "declared_bankrupt": true,
+    "no_property_to_distribute": true,
+    "insufficient_for_expenses": true,
+    "distribution_plan": false,
+    "no_books": true,
+    "stopped_operating": false,
+    "no_employees": false,
+    "wage_arrears": false,
+    "nobody_sought_reorganisation": false,
+    "confirmed_claims_total": null,
+    "employee_claims": null,
+    "property_taken_over": null,
+    "bankruptcy_expenses": null,
+    "amount_in_chinese_numerals": false,
+    "snippets": {
+     "petitioner": [
+      "盐城经济技术开发区人民法院民事裁定书（2024）苏0991破25号2024年7月29日，本院根据盐城聚鑫祥餐饮管理有限公司管理人的申请，裁定受理盐城聚鑫祥餐饮管理有限公司破产清算申请一案，并于同日指定江苏国磊律师事务所担任盐城聚鑫祥餐饮管理有限公司管理人。"
+     ],
+     "no_property": [
+      "所担任盐城聚鑫祥餐饮管理有限公司管理人。本院查明：经盐城聚鑫祥餐饮管理有限公司管理人调查，盐城聚鑫祥餐饮管理有限公司名下无财产可供分配。2024年9月12日，盐城聚鑫祥餐饮管理有限公司管理人以债务人财产不足以清偿破产费用为由，申请本院裁定盐城聚鑫祥餐饮管",
+      "人调查，盐城聚鑫祥餐饮管理有限公司名下无财产可供分配。2024年9月12日，盐城聚鑫祥餐饮管理有限公司管理人以债务人财产不足以清偿破产费用为由，申请本院裁定盐城聚鑫祥餐饮管理有限公司宣告破产并终结破产程序。本院认为，根据管理人的调查，债务人盐城聚鑫祥餐饮管理"
+     ],
+     "declared": [
+      "鑫祥餐饮管理有限公司管理人以债务人财产不足以清偿破产费用为由，申请本院裁定盐城聚鑫祥餐饮管理有限公司宣告破产并终结破产程序。本院认为，根据管理人的调查，债务人盐城聚鑫祥餐饮管理有限公司的财产不足以清偿破产费用，故管理人"
+     ],
+     "transfer": [],
+     "stopped": [],
+     "accept_date": [],
+     "no_books": [
+      "宣告债务人破产并终结破产程序的请求符合法律规定，本院予以准许。本案破产清算过程中，盐城聚鑫祥餐饮管理有限公司的清算义务人未向管理人提供账册，导致管理人无法对盐城聚鑫祥餐饮管理有限公司进行完整清算，根据《最高人民法院关于债权人对人员下落不明或者财产状况不清的债"
+     ]
+    },
+    "source_text": "pdf",
+    "petitioner_how": "genju",
+    "petitioner_snippet": "盐城经济技术开发区人民法院民事裁定书（2024）苏0991破25号2024年7月29日，本院根据盐城聚鑫祥餐饮管理有限公司管理人的申请，裁定受理盐城聚鑫祥餐饮管理有限公司破产清算申请一案，并于同日指定江苏国磊律师事务所担任盐城聚鑫祥餐饮管理有限公司管理人。"
+   },
+   {
+    "title": "（2024）苏0991破25号申报债权及一债会公告",
+    "kind": "案件公告",
+    "date": "2024-08-06",
+    "stage": "accept",
+    "url": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=6DA90A299C2A77F80455DCF9DFD6F875",
+    "pdf_url": "https://pccz.court.gov.cn/filedownloads/2024/2024-08-06/申报债权及一债会公告1722933148044.pdf?fn=申报债权及一债会公告.pdf",
+    "has_text": true,
+    "chars": 993,
+    "petitioner": "not_stated",
+    "self_petition_phrase": false,
+    "transfer_from_enforcement": false,
+    "basis_unable_to_pay": false,
+    "basis_balance_sheet": false,
+    "basis_clearly_lacking": false,
+    "declared_bankrupt": true,
+    "no_property_to_distribute": false,
+    "insufficient_for_expenses": false,
+    "distribution_plan": true,
+    "no_books": true,
+    "stopped_operating": false,
+    "no_employees": false,
+    "wage_arrears": false,
+    "nobody_sought_reorganisation": false,
+    "confirmed_claims_total": null,
+    "employee_claims": null,
+    "property_taken_over": null,
+    "bankruptcy_expenses": null,
+    "amount_in_chinese_numerals": false,
+    "snippets": {
+     "petitioner": [],
+     "no_property": [],
+     "declared": [
+      "公司清算组。清算组在清理公司资产、编制资产负债表和财产清单后，发现公司财产不足清偿债务，故向本院申请宣告盐城聚鑫祥餐饮管理有限公司破产。为便于开展工作，经本院采用指定方式，依照《最高人民法院关于审理企业破产案件指定管理人的规定》第十五"
+     ],
+     "transfer": [],
+     "stopped": [],
+     "accept_date": [],
+     "no_books": [
+      "企业会计凭证、会计账簿、财产状况说明、债务清册、债权清册、有关财务会计报告及公司印章、执照、财产，若因未提供上述材料导致无法清算的，其股东或实际控制人应对盐城聚鑫祥餐饮管理有限公司的债务承担相应的责任。特此公告。盐城经济技术开发区人民法院二〇二四年"
+     ]
+    },
+    "source_text": "pdf",
+    "petitioner_how": null,
+    "petitioner_snippet": null
+   }
+  ],
+  "selected": [
+   "（2024）苏0991破25号终结破产程序-民事裁定书",
+   "（2024）苏0991破25号申报债权及一债会公告"
+  ]
+ },
+ {
+  "case_no": "（2024）黔01破23号",
+  "respondent": "贵州省良品餐饮娱乐投资管理有限公司",
+  "court": "贵州省贵阳市中级人民法院",
+  "applicants": {
+   "natural_persons": 0,
+   "organisations": 1,
+   "org_names": [
+    "贵州省良品餐饮娱乐投资管理有限公司"
+   ],
+   "truncated": false,
+   "empty": false
+  },
+  "case_url": "https://pccz.court.gov.cn/pcajxxw/gkaj/gkajxq?id=325120241112000638",
+  "docs_read": [
+   {
+    "title": "（2024）黔01破23号贵州省良品餐饮娱乐投资管理有限公司管理人 债权申报公告",
+    "kind": "其他公告",
+    "date": "2024-08-06",
+    "stage": "accept",
+    "url": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=299c368de2c447ca8b8a4d312f71bd7c",
+    "pdf_url": null,
+    "has_text": true,
+    "source_text": "page",
+    "chars": 4022,
+    "petitioner": "creditor_org",
+    "self_petition_phrase": false,
+    "transfer_from_enforcement": false,
+    "basis_unable_to_pay": false,
+    "basis_balance_sheet": false,
+    "basis_clearly_lacking": false,
+    "declared_bankrupt": false,
+    "no_property_to_distribute": false,
+    "insufficient_for_expenses": false,
+    "distribution_plan": false,
+    "no_books": false,
+    "stopped_operating": false,
+    "no_employees": false,
+    "wage_arrears": false,
+    "nobody_sought_reorganisation": false,
+    "confirmed_claims_total": null,
+    "employee_claims": null,
+    "property_taken_over": null,
+    "bankruptcy_expenses": null,
+    "amount_in_chinese_numerals": false,
+    "snippets": {
+     "petitioner": [
+      "分享贵州省良品餐饮娱乐投资管理有限公司管理人​债权申报公告2024年7月26日，贵州省贵阳市中级人民法院根据中国音像著作权集体管理协会的申请，作出（2024）黔01破申46号《民事裁定书》，裁定受理贵州省良品餐饮娱乐投资管理有限公司破产清算一案。"
+     ],
+     "no_property": [],
+     "declared": [],
+     "transfer": [],
+     "stopped": [],
+     "accept_date": [],
+     "no_books": []
+    },
+    "petitioner_how": "genju",
+    "petitioner_snippet": "分享贵州省良品餐饮娱乐投资管理有限公司管理人​债权申报公告2024年7月26日，贵州省贵阳市中级人民法院根据中国音像著作权集体管理协会的申请，作出（2024）黔01破申46号《民事裁定书》，裁定受理贵州省良品餐饮娱乐投资管理有限公司破产清算一案。"
+   }
+  ],
+  "selected": [
+   "（2024）黔01破23号贵州省良品餐饮娱乐投资管理有限公司管理人 债权申报公告"
+  ]
+ },
+ {
+  "case_no": "（2024）苏0923破19号",
+  "respondent": "江苏汉坊滋味餐饮管理有限公司",
+  "court": "阜宁县人民法院",
+  "applicants": {
+   "natural_persons": 0,
+   "organisations": 1,
+   "org_names": [
+    "江苏汉坊滋味餐饮管理有限公司"
+   ],
+   "truncated": false,
+   "empty": false
+  },
+  "case_url": "https://pccz.court.gov.cn/pcajxxw/gkaj/gkajxq?id=C5DCEB4C34C26BDBBF72219E4076DCBC",
+  "docs_read": [
+   {
+    "title": "（2024）苏0923破19号江苏汉坊滋味餐饮管理有限公司债权申报及召开债权人会议公告",
+    "kind": "债权人会议公告",
+    "date": "2024-08-06",
+    "stage": "accept",
+    "url": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=8382A9A1B47E8837FD3060EE27F9E233",
+    "pdf_url": null,
+    "has_text": true,
+    "source_text": "page",
+    "chars": 728,
+    "petitioner": "creditor_government",
+    "self_petition_phrase": false,
+    "transfer_from_enforcement": false,
+    "basis_unable_to_pay": false,
+    "basis_balance_sheet": false,
+    "basis_clearly_lacking": false,
+    "declared_bankrupt": false,
+    "no_property_to_distribute": false,
+    "insufficient_for_expenses": false,
+    "distribution_plan": false,
+    "no_books": false,
+    "stopped_operating": false,
+    "no_employees": false,
+    "wage_arrears": false,
+    "nobody_sought_reorganisation": false,
+    "confirmed_claims_total": null,
+    "employee_claims": null,
+    "property_taken_over": null,
+    "bankruptcy_expenses": null,
+    "amount_in_chinese_numerals": false,
+    "snippets": {
+     "petitioner": [
+      "分享江苏省阜宁县人民法院公告（2024）苏0923破19号本院根据阜宁县人力资源和社会保障局的申请于2024年7月31日裁定受理对江苏汉坊滋味餐饮管理有限公司的破产清算申请，并于2024年8月6日指定江苏一正律师事务所担任江苏汉坊滋味餐饮管理有限公司管理人。"
+     ],
+     "no_property": [],
+     "declared": [],
+     "transfer": [],
+     "stopped": [],
+     "accept_date": [],
+     "no_books": []
+    },
+    "petitioner_how": "genju",
+    "petitioner_snippet": "分享江苏省阜宁县人民法院公告（2024）苏0923破19号本院根据阜宁县人力资源和社会保障局的申请于2024年7月31日裁定受理对江苏汉坊滋味餐饮管理有限公司的破产清算申请，并于2024年8月6日指定江苏一正律师事务所担任江苏汉坊滋味餐饮管理有限公司管理人。"
+   }
+  ],
+  "selected": [
+   "（2024）苏0923破19号江苏汉坊滋味餐饮管理有限公司债权申报及召开债权人会议公告"
+  ]
+ },
+ {
+  "case_no": "（2024）苏0211破18号",
+  "respondent": "无锡天膳餐饮管理有限公司",
+  "court": "无锡市滨湖区人民法院",
+  "applicants": {
+   "natural_persons": 0,
+   "organisations": 1,
+   "org_names": [
+    "无锡天膳餐饮管理有限公司"
+   ],
+   "truncated": false,
+   "empty": false
+  },
+  "case_url": "https://pccz.court.gov.cn/pcajxxw/gkaj/gkajxq?id=8282DD1AD6BF5B6F64029A9DBD0ABA56",
+  "docs_read": [
+   {
+    "title": "（2024）苏0211破18号无锡天膳餐饮管理有限公司宣告破产并终结破产清算程序公告",
+    "kind": "案件公告",
+    "date": "2025-01-03",
+    "stage": "close",
+    "url": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=A5720887EBA9A8D36128FD6A7B5C2492",
+    "pdf_url": null,
+    "has_text": true,
+    "source_text": "page",
+    "chars": 707,
+    "petitioner": "not_stated",
+    "self_petition_phrase": false,
+    "transfer_from_enforcement": false,
+    "basis_unable_to_pay": false,
+    "basis_balance_sheet": false,
+    "basis_clearly_lacking": false,
+    "declared_bankrupt": true,
+    "no_property_to_distribute": false,
+    "insufficient_for_expenses": true,
+    "distribution_plan": false,
+    "no_books": false,
+    "stopped_operating": false,
+    "no_employees": false,
+    "wage_arrears": false,
+    "nobody_sought_reorganisation": false,
+    "confirmed_claims_total": null,
+    "employee_claims": null,
+    "property_taken_over": null,
+    "bankruptcy_expenses": "46931.69",
+    "amount_in_chinese_numerals": false,
+    "snippets": {
+     "petitioner": [],
+     "no_property": [
+      "2月23日，无锡天膳餐饮管理有限公司(以下简称天膳公司)管理人向无锡市滨湖区人民法院提请确认无异议债权,且因天膳公司财产不足以清偿破产费用，请求宣告天公司破产并终结该公司的破产清算程序。经法院查明:经天膳公司管理人核查，已申报的债权总金额为46931.69元",
+      ".69元，审查认定的债权总额为46931.69元。目前管理人未接收到天膳公司任何破产财产，法院认为:天膳公司现有破产财产不足以清偿破产费用，符合宣告破产的条件。根据《中华人民共和国企业破产法》第四十三条的规定，债务人财产不足以清偿破产费用的，管理人应当提请人"
+     ],
+     "declared": [
+      "称天膳公司)管理人向无锡市滨湖区人民法院提请确认无异议债权,且因天膳公司财产不足以清偿破产费用，请求宣告天公司破产并终结该公司的破产清算程序。经法院查明:经天膳公司管理人核查，已申报的债权总金额为46931.69元，审查认定的债权总"
+     ],
+     "transfer": [],
+     "stopped": [],
+     "accept_date": [],
+     "no_books": []
+    },
+    "petitioner_how": null,
+    "petitioner_snippet": null
+   }
+  ],
+  "selected": [
+   "（2024）苏0211破18号无锡天膳餐饮管理有限公司宣告破产并终结破产清算程序公告"
+  ]
+ },
+ {
+  "case_no": "（2024）沪03破393号",
+  "respondent": "宏葡（上海）餐饮有限公司",
+  "court": "上海市第三中级人民法院",
+  "applicants": {
+   "natural_persons": 0,
+   "organisations": 1,
+   "org_names": [
+    "宏葡（上海）餐饮有限公司"
+   ],
+   "truncated": false,
+   "empty": false
+  },
+  "case_url": "https://pccz.court.gov.cn/pcajxxw/gkaj/gkajxq?id=AA74BC03EE76923AC0CD8928D491A64B",
+  "docs_read": [
+   {
+    "title": "（2024）沪03破393号宣破并终结破产程序裁定书",
+    "kind": "裁判文书",
+    "date": "2024-10-14",
+    "stage": "close",
+    "url": "https://pccz.court.gov.cn/pcajxxw/pcws/wsxq?id=B17931586EE783512E3A5145CB7BCCEC",
+    "pdf_url": "https://pccz.court.gov.cn/filedownloads//writ_entity/6/20241014/ff808081928882350192899c99c6043e_1728885594566.pdf?fn=宣破并终结破产程序裁定书.pdf",
+    "has_text": true,
+    "chars": 156,
+    "source_text": "page",
+    "petitioner": "not_stated",
+    "self_petition_phrase": false,
+    "transfer_from_enforcement": false,
+    "basis_unable_to_pay": false,
+    "basis_balance_sheet": false,
+    "basis_clearly_lacking": false,
+    "declared_bankrupt": false,
+    "no_property_to_distribute": false,
+    "insufficient_for_expenses": false,
+    "distribution_plan": false,
+    "no_books": false,
+    "stopped_operating": false,
+    "no_employees": false,
+    "wage_arrears": false,
+    "nobody_sought_reorganisation": false,
+    "confirmed_claims_total": null,
+    "employee_claims": null,
+    "property_taken_over": null,
+    "bankruptcy_expenses": null,
+    "amount_in_chinese_numerals": false,
+    "snippets": {
+     "petitioner": [],
+     "no_property": [],
+     "declared": [],
+     "transfer": [],
+     "stopped": [],
+     "accept_date": [],
+     "no_books": []
+    },
+    "petitioner_how": null,
+    "petitioner_snippet": null
+   },
+   {
+    "title": "（2024）沪03破393号受理裁定书",
+    "kind": "裁判文书",
+    "date": "2024-10-14",
+    "stage": "accept",
+    "url": "https://pccz.court.gov.cn/pcajxxw/pcws/wsxq?id=2FDBF806E4739817876025F0DF345DA7",
+    "pdf_url": "https://pccz.court.gov.cn/filedownloads//writ_entity/6/20241014/ff808081928882350192899be034043b_1728885547060.pdf?fn=受理裁定书.pdf",
+    "has_text": true,
+    "chars": 156,
+    "source_text": "page",
+    "petitioner": "not_stated",
+    "self_petition_phrase": false,
+    "transfer_from_enforcement": false,
+    "basis_unable_to_pay": false,
+    "basis_balance_sheet": false,
+    "basis_clearly_lacking": false,
+    "declared_bankrupt": false,
+    "no_property_to_distribute": false,
+    "insufficient_for_expenses": false,
+    "distribution_plan": false,
+    "no_books": false,
+    "stopped_operating": false,
+    "no_employees": false,
+    "wage_arrears": false,
+    "nobody_sought_reorganisation": false,
+    "confirmed_claims_total": null,
+    "employee_claims": null,
+    "property_taken_over": null,
+    "bankruptcy_expenses": null,
+    "amount_in_chinese_numerals": false,
+    "snippets": {
+     "petitioner": [],
+     "no_property": [],
+     "declared": [],
+     "transfer": [],
+     "stopped": [],
+     "accept_date": [],
+     "no_books": []
+    },
+    "petitioner_how": null,
+    "petitioner_snippet": null
+   }
+  ],
+  "selected": [
+   "（2024）沪03破393号宣破并终结破产程序裁定书",
+   "（2024）沪03破393号受理裁定书"
+  ]
+ },
+ {
+  "case_no": "（2023）苏0105破53号",
+  "respondent": "南京民益餐饮管理有限公司",
+  "court": "南京市建邺区人民法院",
+  "applicants": {
+   "natural_persons": 0,
+   "organisations": 1,
+   "org_names": [
+    "南京民益餐饮管理有限公司"
+   ],
+   "truncated": false,
+   "empty": false
+  },
+  "case_url": "https://pccz.court.gov.cn/pcajxxw/gkaj/gkajxq?id=90D7E95FF76DF7176A0C56E8DE36E0CE",
+  "docs_read": [
+   {
+    "title": "（2023）苏0105破53号裁定书-终结程序",
+    "kind": "裁判文书",
+    "date": "2024-02-05",
+    "stage": "close",
+    "url": "https://pccz.court.gov.cn/pcajxxw/pcws/wsxq?id=01B82292E016FBC1C9F916B38D60FFEB",
+    "pdf_url": "https://pccz.court.gov.cn/filedownloads/2024-02-05/files/1fc2db82799241d794a9dc7c1a71a479?fn=裁定书-终结程序.pdf",
+    "has_text": true,
+    "chars": 382,
+    "petitioner": "not_stated",
+    "self_petition_phrase": false,
+    "transfer_from_enforcement": false,
+    "basis_unable_to_pay": false,
+    "basis_balance_sheet": false,
+    "basis_clearly_lacking": false,
+    "declared_bankrupt": false,
+    "no_property_to_distribute": false,
+    "insufficient_for_expenses": false,
+    "distribution_plan": true,
+    "no_books": false,
+    "stopped_operating": false,
+    "no_employees": false,
+    "wage_arrears": false,
+    "nobody_sought_reorganisation": false,
+    "confirmed_claims_total": null,
+    "employee_claims": null,
+    "property_taken_over": null,
+    "bankruptcy_expenses": null,
+    "amount_in_chinese_numerals": false,
+    "snippets": {
+     "petitioner": [],
+     "no_property": [],
+     "declared": [],
+     "transfer": [],
+     "stopped": [],
+     "accept_date": [],
+     "no_books": []
+    },
+    "source_text": "pdf",
+    "petitioner_how": null,
+    "petitioner_snippet": null
+   }
+  ],
+  "selected": [
+   "（2023）苏0105破53号裁定书-终结程序"
+  ]
+ },
+ {
+  "case_no": "（2023）苏0213破90号",
+  "respondent": "无锡市金钻朝庭餐饮管理有限公司",
+  "court": "无锡市梁溪区人民法院",
+  "applicants": {
+   "natural_persons": 0,
+   "organisations": 1,
+   "org_names": [
+    "无锡市金钻朝庭餐饮管理有限公司"
+   ],
+   "truncated": false,
+   "empty": false
+  },
+  "case_url": "https://pccz.court.gov.cn/pcajxxw/gkaj/gkajxq?id=DCD768807EC99DA0BFDEC1308C1651B2",
+  "docs_read": [
+   {
+    "title": "（2023）苏0213破90号金钻朝庭公司-宣破、终结裁定书、公告、确认债权裁定书",
+    "kind": "案件公告",
+    "date": "2023-12-20",
+    "stage": "close",
+    "url": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=C56C44587FE3D64C99EF329E180E7C8F",
+    "pdf_url": null,
+    "has_text": false,
+    "error": "page fetched",
+    "error_detail": "no pdf link on page"
+   }
+  ],
+  "selected": [
+   "（2023）苏0213破90号金钻朝庭公司-宣破、终结裁定书、公告、确认债权裁定书"
+  ]
+ },
+ {
+  "case_no": "（2023）沪03破246号",
+  "respondent": "上海海沛餐饮管理有限公司",
+  "court": "上海市第三中级人民法院",
+  "applicants": {
+   "natural_persons": 0,
+   "organisations": 1,
+   "org_names": [
+    "上海海沛餐饮管理有限公司"
+   ],
+   "truncated": false,
+   "empty": false
+  },
+  "case_url": "https://pccz.court.gov.cn/pcajxxw/gkaj/gkajxq?id=88E1E7300E56B35D4E2E67184004F938",
+  "docs_read": [
+   {
+    "title": "（2023）沪03破246号终结裁定书",
+    "kind": "裁判文书",
+    "date": "2024-12-18",
+    "stage": "close",
+    "url": "https://pccz.court.gov.cn/pcajxxw/pcws/wsxq?id=24B4E44114BCC9D49E23BEF9E81818C6",
+    "pdf_url": "https://pccz.court.gov.cn/filedownloads//writ_entity/6/20241218/ff80808193b43dd70193d7525cb229db_1734484319410.pdf?fn=终结裁定书.pdf",
+    "has_text": true,
+    "chars": 156,
+    "source_text": "page",
+    "petitioner": "not_stated",
+    "self_petition_phrase": false,
+    "transfer_from_enforcement": false,
+    "basis_unable_to_pay": false,
+    "basis_balance_sheet": false,
+    "basis_clearly_lacking": false,
+    "declared_bankrupt": false,
+    "no_property_to_distribute": false,
+    "insufficient_for_expenses": false,
+    "distribution_plan": false,
+    "no_books": false,
+    "stopped_operating": false,
+    "no_employees": false,
+    "wage_arrears": false,
+    "nobody_sought_reorganisation": false,
+    "confirmed_claims_total": null,
+    "employee_claims": null,
+    "property_taken_over": null,
+    "bankruptcy_expenses": null,
+    "amount_in_chinese_numerals": false,
+    "snippets": {
+     "petitioner": [],
+     "no_property": [],
+     "declared": [],
+     "transfer": [],
+     "stopped": [],
+     "accept_date": [],
+     "no_books": []
+    },
+    "petitioner_how": null,
+    "petitioner_snippet": null
+   },
+   {
+    "title": "（2023）沪03破246号受理裁定书",
+    "kind": "裁判文书",
+    "date": "2024-12-25",
+    "stage": "accept",
+    "url": "https://pccz.court.gov.cn/pcajxxw/pcws/wsxq?id=B700251F9AFFEAAA23966A2315229C26",
+    "pdf_url": "https://pccz.court.gov.cn/filedownloads//writ_entity/6/20241225/ff80808193e1cd3c0193fcd2a4022749_1735113483266.pdf?fn=受理裁定书.pdf",
+    "has_text": true,
+    "chars": 156,
+    "source_text": "page",
+    "petitioner": "not_stated",
+    "self_petition_phrase": false,
+    "transfer_from_enforcement": false,
+    "basis_unable_to_pay": false,
+    "basis_balance_sheet": false,
+    "basis_clearly_lacking": false,
+    "declared_bankrupt": false,
+    "no_property_to_distribute": false,
+    "insufficient_for_expenses": false,
+    "distribution_plan": false,
+    "no_books": false,
+    "stopped_operating": false,
+    "no_employees": false,
+    "wage_arrears": false,
+    "nobody_sought_reorganisation": false,
+    "confirmed_claims_total": null,
+    "employee_claims": null,
+    "property_taken_over": null,
+    "bankruptcy_expenses": null,
+    "amount_in_chinese_numerals": false,
+    "snippets": {
+     "petitioner": [],
+     "no_property": [],
+     "declared": [],
+     "transfer": [],
+     "stopped": [],
+     "accept_date": [],
+     "no_books": []
+    },
+    "petitioner_how": null,
+    "petitioner_snippet": null
+   }
+  ],
+  "selected": [
+   "（2023）沪03破246号终结裁定书",
+   "（2023）沪03破246号受理裁定书"
+  ]
+ },
+ {
+  "case_no": "（2023）苏0583破137号",
+  "respondent": "昆山海沛餐饮管理有限公司",
+  "court": "昆山市人民法院",
+  "applicants": {
+   "natural_persons": 0,
+   "organisations": 1,
+   "org_names": [
+    "昆山海沛餐饮管理有限公司"
+   ],
+   "truncated": false,
+   "empty": false
+  },
+  "case_url": "https://pccz.court.gov.cn/pcajxxw/gkaj/gkajxq?id=FC1AEB3EBEF8C9E1C92437A06E7A4DAA",
+  "docs_read": [
+   {
+    "title": "（2023）苏0583破137号终结破产程序-民事裁定书",
+    "kind": "裁判文书",
+    "date": "2023-08-01",
+    "stage": "close",
+    "url": "https://pccz.court.gov.cn/pcajxxw/pcws/wsxq?id=622DDB6741A1A4791DA9B4B8F1A33D4E",
+    "pdf_url": "https://pccz.court.gov.cn/filedownloads/2023-08-01/files/197b96e5cece4d50ac2063443620b375?fn=终结破产程序-民事裁定书.pdf",
+    "has_text": true,
+    "chars": 811,
+    "petitioner": "not_stated",
+    "self_petition_phrase": false,
+    "transfer_from_enforcement": false,
+    "basis_unable_to_pay": false,
+    "basis_balance_sheet": false,
+    "basis_clearly_lacking": false,
+    "declared_bankrupt": false,
+    "no_property_to_distribute": true,
+    "insufficient_for_expenses": false,
+    "distribution_plan": true,
+    "no_books": false,
+    "stopped_operating": false,
+    "no_employees": false,
+    "wage_arrears": false,
+    "nobody_sought_reorganisation": false,
+    "confirmed_claims_total": null,
+    "employee_claims": "93407.88",
+    "property_taken_over": null,
+    "bankruptcy_expenses": "690",
+    "amount_in_chinese_numerals": false,
+    "snippets": {
+     "petitioner": [],
+     "no_property": [
+      "理有限公司账户名下的余额将用于垫付破产衍生诉讼所需的诉讼费且该余额并不能足以涵盖该笔诉讼费用，昆山海沛餐饮管理有限公司暂无财产可供分配。本院认为，根据现有证据材料，经管理人依法清算，昆山海沛餐饮管理有限公司暂无财产可供分配，符合破产法规定的终结破产程序的",
+      "费用，昆山海沛餐饮管理有限公司暂无财产可供分配。本院认为，根据现有证据材料，经管理人依法清算，昆山海沛餐饮管理有限公司暂无财产可供分配，符合破产法规定的终结破产程序的法定条件，应予以终结破产程序。待后续衍生诉讼裁决生效后且如有可执行到款项时,管理人再予以"
+     ],
+     "declared": [],
+     "transfer": [],
+     "stopped": [],
+     "accept_date": [],
+     "no_books": []
+    },
+    "source_text": "pdf",
+    "petitioner_how": null,
+    "petitioner_snippet": null
+   },
+   {
+    "title": "（2023）苏0583破137号债权申报-通知书",
+    "kind": "裁判文书",
+    "date": "2023-05-06",
+    "stage": "accept",
+    "url": "https://pccz.court.gov.cn/pcajxxw/pcws/wsxq?id=93B6BE61D6C930572695D9817390B11A",
+    "pdf_url": "https://pccz.court.gov.cn/filedownloads/2023-05-06/files/11959edc98a940a39c224c6a991f6c90?fn=债权申报-通知书.pdf",
+    "has_text": true,
+    "chars": 395,
+    "petitioner": "not_stated",
+    "self_petition_phrase": false,
+    "transfer_from_enforcement": false,
+    "basis_unable_to_pay": false,
+    "basis_balance_sheet": false,
+    "basis_clearly_lacking": false,
+    "declared_bankrupt": false,
+    "no_property_to_distribute": false,
+    "insufficient_for_expenses": false,
+    "distribution_plan": false,
+    "no_books": false,
+    "stopped_operating": false,
+    "no_employees": false,
+    "wage_arrears": false,
+    "nobody_sought_reorganisation": false,
+    "confirmed_claims_total": null,
+    "employee_claims": null,
+    "property_taken_over": null,
+    "bankruptcy_expenses": null,
+    "amount_in_chinese_numerals": false,
+    "snippets": {
+     "petitioner": [],
+     "no_property": [],
+     "declared": [],
+     "transfer": [],
+     "stopped": [],
+     "accept_date": [],
+     "no_books": []
+    },
+    "source_text": "pdf",
+    "petitioner_how": null,
+    "petitioner_snippet": null
+   }
+  ],
+  "selected": [
+   "（2023）苏0583破137号终结破产程序-民事裁定书",
+   "（2023）苏0583破137号债权申报-通知书"
+  ]
+ },
+ {
+  "case_no": "（2022）粤03破277号",
+  "respondent": "深圳市速来食线下体验餐饮管理有限公司",
+  "court": "广东省深圳市中级人民法院",
+  "applicants": {
+   "natural_persons": 0,
+   "organisations": 1,
+   "org_names": [
+    "深圳市速来食线下体验餐饮管理有限公司"
+   ],
+   "truncated": false,
+   "empty": false
+  },
+  "case_url": "https://pccz.court.gov.cn/pcajxxw/gkaj/gkajxq?id=42C8886B80B045EE3E2C650D0A9C30A7",
+  "docs_read": [
+   {
+    "title": "（2022）粤03破277号宣告破产并终结破产程序公告",
+    "kind": "案件公告",
+    "date": "2022-11-11",
+    "stage": "close",
+    "url": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=99A3EA08E650AC8B11EB9E7A237C9ABD",
+    "pdf_url": null,
+    "has_text": true,
+    "source_text": "page",
+    "chars": 314,
+    "petitioner": "not_stated",
+    "self_petition_phrase": false,
+    "transfer_from_enforcement": false,
+    "basis_unable_to_pay": true,
+    "basis_balance_sheet": true,
+    "basis_clearly_lacking": false,
+    "declared_bankrupt": true,
+    "no_property_to_distribute": true,
+    "insufficient_for_expenses": false,
+    "distribution_plan": false,
+    "no_books": false,
+    "stopped_operating": false,
+    "no_employees": false,
+    "wage_arrears": false,
+    "nobody_sought_reorganisation": false,
+    "confirmed_claims_total": null,
+    "employee_claims": null,
+    "property_taken_over": null,
+    "bankruptcy_expenses": null,
+    "amount_in_chinese_numerals": false,
+    "snippets": {
+     "petitioner": [],
+     "no_property": [
+      "公司不能清偿到期债务且资产不足以清偿全部债务，符合法定破产条件，依法应当宣告其破产。深圳市速来食线下体验餐饮管理有限公司无财产可供分配，依照《中华人民共和国企业破产法》第二条第一款、第一百零七条、第一百二十条第一款、第三款之规定，本院于2022年11月1"
+     ],
+     "declared": [
+      "市速来食线下体验餐饮管理有限公司不能清偿到期债务且资产不足以清偿全部债务，符合法定破产条件，依法应当宣告其破产。深圳市速来食线下体验餐饮管理有限公司无财产可供分配，依照《中华人民共和国企业破产法》第二条第一款、"
+     ],
+     "transfer": [],
+     "stopped": [],
+     "accept_date": [],
+     "no_books": []
+    },
+    "petitioner_how": null,
+    "petitioner_snippet": null
+   },
+   {
+    "title": "（2022）粤03破277号深 圳市速来食线下体验餐饮管理有限公司债权申报公告",
+    "kind": "案件公告",
+    "date": "2022-06-17",
+    "stage": "accept",
+    "url": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=424B62C9EACBFE3404BEEE884122AC34",
+    "pdf_url": null,
+    "has_text": true,
+    "source_text": "page",
+    "chars": 474,
+    "petitioner": "creditor_person",
+    "self_petition_phrase": false,
+    "transfer_from_enforcement": false,
+    "basis_unable_to_pay": false,
+    "basis_balance_sheet": false,
+    "basis_clearly_lacking": false,
+    "declared_bankrupt": false,
+    "no_property_to_distribute": false,
+    "insufficient_for_expenses": false,
+    "distribution_plan": false,
+    "no_books": false,
+    "stopped_operating": false,
+    "no_employees": false,
+    "wage_arrears": false,
+    "nobody_sought_reorganisation": false,
+    "confirmed_claims_total": null,
+    "employee_claims": null,
+    "property_taken_over": null,
+    "bankruptcy_expenses": null,
+    "amount_in_chinese_numerals": false,
+    "snippets": {
+     "petitioner": [
+      "分享广东省深圳市中级人民法院公告（2022）粤03破277号本院根据〔一名自然人，姓名已隐去〕的申请，于2022年06月10日裁定受理深圳市速来食线下体验餐饮管理有限公司破产清算一案，并指定上海市锦天城（深圳）律师事务所为深圳市速来食线下体验餐饮管理有限公司管理人。"
+     ],
+     "no_property": [],
+     "declared": [],
+     "transfer": [],
+     "stopped": [],
+     "accept_date": [],
+     "no_books": []
+    },
+    "petitioner_how": "genju",
+    "petitioner_snippet": "分享广东省深圳市中级人民法院公告（2022）粤03破277号本院根据〔一名自然人，姓名已隐去〕的申请，于2022年06月10日裁定受理深圳市速来食线下体验餐饮管理有限公司破产清算一案，并指定上海市锦天城（深圳）律师事务所为深圳市速来食线下体验餐饮管理有限公司管理人。"
+   }
+  ],
+  "selected": [
+   "（2022）粤03破277号宣告破产并终结破产程序公告",
+   "（2022）粤03破277号深 圳市速来食线下体验餐饮管理有限公司债权申报公告"
+  ]
+ },
+ {
+  "case_no": "（2021）豫01破61号",
+  "respondent": "河南麦乐餐饮管理有限公司",
+  "court": "河南省郑州市中级人民法院",
+  "applicants": {
+   "natural_persons": 0,
+   "organisations": 1,
+   "org_names": [
+    "河南麦乐餐饮管理有限公司"
+   ],
+   "truncated": false,
+   "empty": false
+  },
+  "case_url": "https://pccz.court.gov.cn/pcajxxw/gkaj/gkajxq?id=45FCB8FA86F1AC1EF5F27916E9278378",
+  "docs_read": [
+   {
+    "title": "（2021）豫01破61号认可和解协议并终止和解程序-公告",
+    "kind": "案件公告",
+    "date": "2021-12-16",
+    "stage": "close",
+    "url": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=85B597954833E8AE063102126D7D2543",
+    "pdf_url": "https://pccz.court.gov.cn/filedownloads/2021-12-16/files/6a3df51d63f7437e92216f88ac84c9ee?fn=认可和解协议并终止和解程序-公告.pdf",
+    "has_text": true,
+    "chars": 175,
+    "petitioner": "not_stated",
+    "self_petition_phrase": false,
+    "transfer_from_enforcement": false,
+    "basis_unable_to_pay": false,
+    "basis_balance_sheet": false,
+    "basis_clearly_lacking": false,
+    "declared_bankrupt": false,
+    "no_property_to_distribute": false,
+    "insufficient_for_expenses": false,
+    "distribution_plan": false,
+    "no_books": false,
+    "stopped_operating": false,
+    "no_employees": false,
+    "wage_arrears": false,
+    "nobody_sought_reorganisation": false,
+    "confirmed_claims_total": null,
+    "employee_claims": null,
+    "property_taken_over": null,
+    "bankruptcy_expenses": null,
+    "amount_in_chinese_numerals": false,
+    "snippets": {
+     "petitioner": [],
+     "no_property": [],
+     "declared": [],
+     "transfer": [],
+     "stopped": [],
+     "accept_date": [],
+     "no_books": []
+    },
+    "source_text": "pdf",
+    "petitioner_how": null,
+    "petitioner_snippet": null
+   },
+   {
+    "title": "（2021）豫01破61号河南麦乐餐饮管理有限公司破产清算案债权申报及第一次债权人会议通知书",
+    "kind": "案件公告",
+    "date": "2021-07-08",
+    "stage": "accept",
+    "url": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=1C5ABF0A8D1C9350CE87015F009DE66C",
+    "pdf_url": null,
+    "has_text": false,
+    "error": "page fetched",
+    "error_detail": "no pdf link on page"
+   }
+  ],
+  "selected": [
+   "（2021）豫01破61号认可和解协议并终止和解程序-公告",
+   "（2021）豫01破61号河南麦乐餐饮管理有限公司破产清算案债权申报及第一次债权人会议通知书"
+  ]
+ },
+ {
+  "case_no": "（2021）苏0508破9号",
+  "respondent": "苏州美味聚餐饮管理有限公司",
+  "court": "苏州市姑苏区人民法院",
+  "applicants": {
+   "natural_persons": 0,
+   "organisations": 1,
+   "org_names": [
+    "苏州美味聚餐饮管理有限公司"
+   ],
+   "truncated": false,
+   "empty": false
+  },
+  "case_url": "https://pccz.court.gov.cn/pcajxxw/gkaj/gkajxq?id=3CBBA434AA690E4DDE1168F3FA9BB5AC",
+  "docs_read": [
+   {
+    "title": "（2021）苏0508破9号终结破产程序-民事裁定书",
+    "kind": "裁判文书",
+    "date": "2021-10-20",
+    "stage": "close",
+    "url": "https://pccz.court.gov.cn/pcajxxw/pcws/wsxq?id=F4ED5D08E04760B52C80D0B7B903BBBA",
+    "pdf_url": "https://pccz.court.gov.cn/filedownloads/2021-10-20/files/50b679bb91f74962b52e38d4ff5ef059?fn=终结破产程序-民事裁定书.pdf",
+    "has_text": true,
+    "chars": 630,
+    "petitioner": "not_stated",
+    "self_petition_phrase": false,
+    "transfer_from_enforcement": false,
+    "basis_unable_to_pay": false,
+    "basis_balance_sheet": false,
+    "basis_clearly_lacking": false,
+    "declared_bankrupt": false,
+    "no_property_to_distribute": false,
+    "insufficient_for_expenses": false,
+    "distribution_plan": true,
+    "no_books": false,
+    "stopped_operating": false,
+    "no_employees": false,
+    "wage_arrears": false,
+    "nobody_sought_reorganisation": false,
+    "confirmed_claims_total": null,
+    "employee_claims": null,
+    "property_taken_over": null,
+    "bankruptcy_expenses": null,
+    "amount_in_chinese_numerals": false,
+    "snippets": {
+     "petitioner": [],
+     "no_property": [],
+     "declared": [],
+     "transfer": [],
+     "stopped": [],
+     "accept_date": [],
+     "no_books": []
+    },
+    "source_text": "pdf",
+    "petitioner_how": null,
+    "petitioner_snippet": null
+   },
+   {
+    "title": "（2021）苏0508破9号受理破产清算申请后通知已知债权人-通知书",
+    "kind": "裁判文书",
+    "date": "2021-05-14",
+    "stage": "accept",
+    "url": "https://pccz.court.gov.cn/pcajxxw/pcws/wsxq?id=3642BD92A9EE38DA99CDE96232A55B51",
+    "pdf_url": "https://pccz.court.gov.cn/filedownloads/2021-05-14/files/829089908d66456d8ec315819c3a9095?fn=受理破产清算申请后通知已知债权人-通知书.pdf",
+    "has_text": true,
+    "chars": 669,
+    "petitioner": "creditor_org",
+    "self_petition_phrase": false,
+    "transfer_from_enforcement": false,
+    "basis_unable_to_pay": false,
+    "basis_balance_sheet": false,
+    "basis_clearly_lacking": false,
+    "declared_bankrupt": false,
+    "no_property_to_distribute": false,
+    "insufficient_for_expenses": false,
+    "distribution_plan": false,
+    "no_books": false,
+    "stopped_operating": false,
+    "no_employees": false,
+    "wage_arrears": false,
+    "nobody_sought_reorganisation": false,
+    "confirmed_claims_total": null,
+    "employee_claims": null,
+    "property_taken_over": null,
+    "bankruptcy_expenses": null,
+    "amount_in_chinese_numerals": false,
+    "snippets": {
+     "petitioner": [
+      "苏州市姑苏区人民法院通知书（2021）苏0508破9号苏州美味聚餐饮管理有限公司全体债权人:本院根据苏州营财投资集团有限公司的申请于2021年5月12日裁定受理苏州美味聚餐饮管理有限公司破产清算一案，并于同日依法指定江苏辰海律师事务所担任苏州美味聚餐饮管理有限公司管理人。"
+     ],
+     "no_property": [],
+     "declared": [],
+     "transfer": [],
+     "stopped": [],
+     "accept_date": [],
+     "no_books": []
+    },
+    "source_text": "pdf",
+    "petitioner_how": "genju",
+    "petitioner_snippet": "苏州市姑苏区人民法院通知书（2021）苏0508破9号苏州美味聚餐饮管理有限公司全体债权人:本院根据苏州营财投资集团有限公司的申请于2021年5月12日裁定受理苏州美味聚餐饮管理有限公司破产清算一案，并于同日依法指定江苏辰海律师事务所担任苏州美味聚餐饮管理有限公司管理人。"
+   }
+  ],
+  "selected": [
+   "（2021）苏0508破9号终结破产程序-民事裁定书",
+   "（2021）苏0508破9号受理破产清算申请后通知已知债权人-通知书"
+  ]
+ },
+ {
+  "case_no": "（2021）苏0402破4号",
+  "respondent": "常州市新福海餐饮服务有限公司",
+  "court": "常州市天宁区人民法院",
+  "applicants": {
+   "natural_persons": 0,
+   "organisations": 1,
+   "org_names": [
+    "常州市新福海餐饮服务有限公司"
+   ],
+   "truncated": false,
+   "empty": false
+  },
+  "case_url": "https://pccz.court.gov.cn/pcajxxw/gkaj/gkajxq?id=2D2F012CC957CAF3E53A190D11C25607",
+  "docs_read": [
+   {
+    "title": "（2021）苏0402破4号宣告债务人破产-民事裁定书",
+    "kind": "裁判文书",
+    "date": "2021-09-03",
+    "stage": "close",
+    "url": "https://pccz.court.gov.cn/pcajxxw/pcws/wsxq?id=3E9DAEF35B35F84E88F3D5884DE42B73",
+    "pdf_url": "https://pccz.court.gov.cn/filedownloads/2021-09-03/files/b638783c41b1455098757cd22eb5d882?fn=宣告债务人破产-民事裁定书.pdf",
+    "has_text": true,
+    "chars": 425,
+    "petitioner": "creditor_person",
+    "self_petition_phrase": true,
+    "transfer_from_enforcement": false,
+    "basis_unable_to_pay": false,
+    "basis_balance_sheet": false,
+    "basis_clearly_lacking": false,
+    "declared_bankrupt": true,
+    "no_property_to_distribute": false,
+    "insufficient_for_expenses": false,
+    "distribution_plan": false,
+    "no_books": false,
+    "stopped_operating": false,
+    "no_employees": false,
+    "wage_arrears": false,
+    "nobody_sought_reorganisation": false,
+    "confirmed_claims_total": null,
+    "employee_claims": null,
+    "property_taken_over": null,
+    "bankruptcy_expenses": null,
+    "amount_in_chinese_numerals": false,
+    "snippets": {
+     "petitioner": [
+      "江苏省常州市天宁区人民法院民事裁定书（2021）苏0402破4号之一2021年4月20日，本院裁定受理〔一名自然人，姓名已隐去〕对常州市新福海餐饮服务有限公司的破产清算申请。"
+     ],
+     "no_property": [],
+     "declared": [
+      "。根据核查的债务人资产情况和债权人申报债权情况，常州市新福海餐饮服务有限公司已严重资不抵债，符合应当宣告破产的条件。依照《中华人民共和国企业破产法》第一百零七条之规定，裁定如下：宣告常州市新福海餐饮服务有限公司破产。本裁定自即日起生效。审审审判"
+     ],
+     "transfer": [],
+     "stopped": [],
+     "accept_date": [],
+     "no_books": []
+    },
+    "source_text": "pdf",
+    "petitioner_how": "shouli_dui",
+    "petitioner_snippet": "江苏省常州市天宁区人民法院民事裁定书（2021）苏0402破4号之一2021年4月20日，本院裁定受理〔一名自然人，姓名已隐去〕对常州市新福海餐饮服务有限公司的破产清算申请。"
+   },
+   {
+    "title": "（2021）苏0402破4号受理债权人的破产清算申请-民事裁定书",
+    "kind": "裁判文书",
+    "date": "2021-06-05",
+    "stage": "accept",
+    "url": "https://pccz.court.gov.cn/pcajxxw/pcws/wsxq?id=2E39E1A7B28A5B8690B3AD29A02BCCC5",
+    "pdf_url": "https://pccz.court.gov.cn/filedownloads/2021-06-05/files/7115321e93ab4de393deb52302716181?fn=受理债权人的破产清算申请-民事裁定书.pdf",
+    "has_text": true,
+    "chars": 1376,
+    "petitioner": "creditor_person",
+    "self_petition_phrase": true,
+    "transfer_from_enforcement": true,
+    "basis_unable_to_pay": true,
+    "basis_balance_sheet": true,
+    "basis_clearly_lacking": true,
+    "declared_bankrupt": false,
+    "no_property_to_distribute": false,
+    "insufficient_for_expenses": false,
+    "distribution_plan": false,
+    "no_books": false,
+    "stopped_operating": false,
+    "no_employees": false,
+    "wage_arrears": false,
+    "nobody_sought_reorganisation": false,
+    "confirmed_claims_total": null,
+    "employee_claims": null,
+    "property_taken_over": null,
+    "bankruptcy_expenses": null,
+    "amount_in_chinese_numerals": false,
+    "snippets": {
+     "petitioner": [
+      "据此，依照《中华人民共和国企业破产法》第二条第一款、第三条、第七条第二款、第八条、第十条第一款，《最高人民法院关于适用〈中华人民共和国企业破产法〉若干问题的2规定（一）》第一条、第二条、第四条，《最高人民法院关于适用<中华人民共和国民事诉讼法>的解释》第五百一十三条、第五百一十四条之规定，裁定如下：受理〔一名自然人，姓名已隐去〕对常州市新福海餐饮服务有限公司的破产清算申请。"
+     ],
+     "no_property": [],
+     "declared": [],
+     "transfer": [
+      "意，于2021年3月29日决定将常州市新福海餐饮服务有限公司（以下简称新福海公司）作为被执行人的案件移送破产审查。本院对新福海公司作为被执行人的执行案件移送破产审查一案予以立案，并依法组成合议庭进行审查。新福海公"
+     ],
+     "stopped": [],
+     "accept_date": [],
+     "no_books": []
+    },
+    "source_text": "pdf",
+    "petitioner_how": "shouli_dui",
+    "petitioner_snippet": "据此，依照《中华人民共和国企业破产法》第二条第一款、第三条、第七条第二款、第八条、第十条第一款，《最高人民法院关于适用〈中华人民共和国企业破产法〉若干问题的2规定（一）》第一条、第二条、第四条，《最高人民法院关于适用<中华人民共和国民事诉讼法>的解释》第五百一十三条、第五百一十四条之规定，裁定如下：受理〔一名自然人，姓名已隐去〕对常州市新福海餐饮服务有限公司的破产清算申请。"
+   }
+  ],
+  "selected": [
+   "（2021）苏0402破4号宣告债务人破产-民事裁定书",
+   "（2021）苏0402破4号受理债权人的破产清算申请-民事裁定书"
+  ]
+ }
+]
