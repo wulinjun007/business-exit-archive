@@ -2,7 +2,7 @@
 /* 经营退出档案 · 断链检查
  * 用法：node tools/linkcheck.js
  *
- * 逐个访问数据里登记的每个链接（来源页、文书 PDF、来源目录站点），低频串行（间隔 1.5 秒）。
+ * 逐个访问数据里登记的每个链接（来源页、文书 PDF、来源目录站点），低频串行（间隔 1.2 秒）。
  * 用系统 curl 发请求：部分政府站点与 Node 自带 TLS 栈不兼容，curl 可以正常访问。
  * 只取响应头与前 2 KB，不保存文件。瞬时错误（5xx、超时）隔 5 秒重试一次。
  * 结果写入 evidence/linkcheck.json。
@@ -24,7 +24,7 @@ for (const c of data.catalog) if (c.url) targets.push({ url: c.url, ref: c.id, e
 
 function curl(url) {
   return new Promise((resolve) => {
-    execFile("curl", ["-s", "-k", "-L", "--max-time", "40", "-A", UA, "-e", "https://pccz.court.gov.cn/", "-r", "0-2047",
+    execFile("curl", ["-s", "-k", "-L", "--max-time", "20", "-A", UA, "-e", "https://pccz.court.gov.cn/", "-r", "0-2047",
       "-o", "/dev/null", "-w", "%{http_code}\t%{content_type}\t%{size_download}\t%{url_effective}", url],
       { maxBuffer: 1024 * 1024 }, (err, stdout) => {
         if (err && !stdout) return resolve({ ok: false, status: 0, error: err.code === 28 ? "超时" : err.message.slice(0, 80) });
@@ -43,7 +43,7 @@ function curl(url) {
     const verdict = r.ok ? "可达" : t.expect === "blocked" ? "已知受限" : "不可达";
     results.push({ ref: t.ref, url: t.url, verdict, ...r });
     console.log(`${verdict.padEnd(4, "　")}  ${String(r.status).padEnd(4)} ${t.ref.padEnd(7)} ${(r.type || "").padEnd(24)} ${t.url.slice(0, 96)}${r.error ? "  " + r.error : ""}${r.retried ? "  （已重试）" : ""}`);
-    await new Promise((res) => setTimeout(res, 1500));
+    await new Promise((res) => setTimeout(res, 1200));
   }
   const count = (v) => results.filter((x) => x.verdict === v).length;
   const report = { as_of: data.meta.as_of, checked_at: new Date().toISOString(), total: results.length,

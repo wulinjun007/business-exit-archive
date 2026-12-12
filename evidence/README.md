@@ -1,14 +1,17 @@
 # 证据台账（派生物）
 
-这些 CSV 由 `node tools/export-ledger.js` 从 `site/data.js` 导出，请勿直接修改。
+这些 CSV 由 `node tools/export-ledger.js` 从 `data.js` 导出，请勿直接修改。
 核查基准日：2026-12-06
 
 | 文件 | 内容 | 行数 |
 |---|---|---|
-| sources.csv | 每个来源的发布者、层级、日期、原文状态、链接 | 43 |
-| subjects.csv | 每个主体的四类状态、证据等级、一句话状态 | 14 |
-| events.csv | 每个事件及其首条证据的定位与原文摘录 | 51 |
-| claims.csv | 每条判断的类型、支持与反对材料、证明范围、未知项、重算 | 24 |
+| sources.csv | 每个来源的发布者、层级、日期、原文状态、链接 | 55 |
+| subjects.csv | 每个主体的四类状态、证据等级、一句话状态 | 17 |
+| events.csv | 每个事件及其首条证据的定位与原文摘录 | 63 |
+| claims.csv | 每条判断的类型、支持与反对材料、证明范围、未知项、重算 | 33 |
+| causings.csv | 每条原因编码的类别、判断类型、依据与未知项 | 34 |
+| lessons.csv | 每条经验模式的依据强度、适用条件、边界与检查项数 | 7 |
+| global.csv | 全球参照条目及其核验状态、许可证与链接 | 0 |
 
 - linkcheck.json：`node tools/linkcheck.js` 的结果，记录每个链接在基准日是否可达。
 - 摘录中的人名已按脱敏规则替换（events.csv“已脱敏”列为“是”），其余文字未改。

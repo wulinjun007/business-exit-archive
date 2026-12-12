@@ -523,7 +523,7 @@
     const cat = $("#catalog");
     if (cat) cat.innerHTML = `<div class="table-wrap"><table class="table"><thead><tr><th>来源</th><th>类别</th><th>本次实测</th><th>能取得什么</th><th>访问与复用条件</th><th>覆盖缺口</th></tr></thead><tbody>
       ${D.catalog.map((c) => `<tr><td><b>${esc(c.name)}</b><div class="small">${c.url ? ext(c.url, "站点") : ""}</div><div class="small muted mono">${esc(c.id)}</div></td><td>${esc(c.kind)}</td><td>${esc(c.tested)}</td><td>${esc(c.content)}</td><td>${esc(c.condition)}</td><td>${esc(c.gap)}</td></tr>`).join("")}</tbody></table></div>`;
-    const qs = $("#searches");
+    const qs = $("#searches-body") || $("#searches");
     if (qs) qs.innerHTML = `<div class="table-wrap"><table class="table"><thead><tr><th>编号</th><th>检索词</th><th>筛选</th><th>结果数</th><th>核对结论</th></tr></thead><tbody>
       ${D.searches.map((q) => `<tr><td class="mono">${esc(q.id)}</td><td>${esc(q.query)}</td><td>${esc(q.filters)}</td><td><b>${q.total}</b></td><td>${esc(q.finding)}<div class="small muted">${esc(q.site)} · ${esc(q.checked_at)}</div></td></tr>`).join("")}</tbody></table></div>
       <p class="small muted" style="margin-top:10px">结果数只说明“该平台以该关键词返回了多少条”，含大量假阳性，不是案件数，更不是失败数。</p>`;

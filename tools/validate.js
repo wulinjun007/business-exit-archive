@@ -529,6 +529,31 @@ check("L3 页面脚本不硬编码样本数字（数字只能来自 stats.js）"
   return nums.filter((n) => n >= 2).filter((n) => new RegExp(`(^|[^\\d.])${n}\\s*(案|个案件|页|行|份|起)`).test(literals)).map((n) => `app.js 的文字里出现了样本数字 ${n}`);
 });
 
+check("L4 全球参照：字段齐全、状态一致、可达即有 2xx、无自然人信息", () => {
+  const file = path.join(__dirname, "..", "global-data.js");
+  if (!fs.existsSync(file)) return ["缺少 global-data.js"];
+  const G = require(file);
+  const errs = [];
+  if (!(G.items || []).length) errs.push("全球参照还没有条目（先运行 tools/ingest-global.js）");
+  const cats = ["official_stats", "official_register", "research", "dataset", "github", "design"];
+  const ids = new Set();
+  for (const x of G.items || []) {
+    if (ids.has(x.id)) errs.push(`编号重复：${x.id}`);
+    ids.add(x.id);
+    for (const k of ["category", "name_zh", "url", "status", "what", "cannot", "relevance"]) if (!x[k]) errs.push(`${x.id} 缺 ${k}`);
+    if (!cats.includes(x.category)) errs.push(`${x.id} 的类别非法：${x.category}`);
+    if (!/^https?:\/\//.test(x.url || "")) errs.push(`${x.id} 的链接不是 http(s)`);
+    if (x.status === "可达" && !(x.http_status >= 200 && x.http_status < 400)) errs.push(`${x.id} 标为可达但 HTTP 是 ${x.http_status}`);
+    if (x.category === "github" && !/^[\w.-]+\/[\w.-]+$/.test(x.name_original || "")) errs.push(`${x.id} 的 GitHub 条目缺 OWNER/REPO`);
+  }
+  if ((G.items || []).length && !cats.every((c) => G.items.some((x) => x.category === c))) errs.push("有类别没有任何条目（页面会出现空组）");
+  const text = JSON.stringify(G.items || []);
+  errs.push(...R.scanRedaction(text).slice(0, 3).map((h) => `疑似自然人信息：${h.msg}`));
+  const html = fs.readFileSync(path.join(__dirname, "..", "global.html"), "utf8");
+  if (!/src="global-data.js"/.test(html)) errs.push("global.html 没有加载 global-data.js");
+  return errs;
+});
+
 /* ---------------- J. 规则函数测试集 ---------------- */
 for (const t of require("./testset.js").run()) results.push({ name: `测试集 ${t.id}  ${t.name}`, ok: t.ok, msgs: t.msgs });
 
