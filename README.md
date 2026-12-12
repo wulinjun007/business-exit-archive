@@ -33,7 +33,7 @@ python3 -m http.server 8793 --bind 127.0.0.1 --directory .
 ## 数据与校验
 
 ```bash
-node tools/validate.js      # 66 项发布规则校验（含 30 条规则测试）；结果写入 validation-report.js
+node tools/validate.js      # 67 项发布规则校验（含 30 条规则测试）；结果写入 validation-report.js
 node tools/build-stats.js   # 从 evidence/sample/ 重新生成 stats.js
 node tools/export-ledger.js # 从 data.js 导出 evidence/*.csv 台账
 node tools/linkcheck.js     # 逐个访问来源链接，记录可达性

@@ -17,7 +17,7 @@ const items = Array.isArray(raw) ? raw : raw.items;
 if (!Array.isArray(items) || !items.length) { console.error("refs.json 里没有条目"); process.exit(2); }
 
 const CATS = ["official_stats", "official_register", "research", "dataset", "github", "design"];
-const STATUS = ["可达", "需登录", "已停更", "未核验"];
+const STATUS = ["可达", "脚本受限", "需登录", "已停更", "未核验"];
 const errs = [];
 const seen = new Set();
 const norm = items.map((x, i) => {
@@ -30,6 +30,7 @@ const norm = items.map((x, i) => {
   if (!/^https?:\/\//.test(x.url || "")) errs.push(`${id} 的 URL 不是 http(s)：${x.url}`);
   if (x.final_url && !/^https?:\/\//.test(x.final_url)) errs.push(`${id} 的 final_url 不是 http(s)`);
   if (x.status === "可达" && !(x.http_status >= 200 && x.http_status < 400)) errs.push(`${id} 标为可达，但 HTTP 状态是 ${x.http_status}`);
+  if (x.status === "脚本受限" && !/403|412|401/.test(String(x.http_status))) errs.push(`${id} 标为脚本受限，但 HTTP 状态是 ${x.http_status}`);
   if (x.category === "github") {
     if (!x.name_original || !/^[\w.-]+\/[\w.-]+$/.test(x.name_original)) errs.push(`${id} 的 GitHub 条目缺少 OWNER/REPO`);
     if (!("license" in x)) errs.push(`${id} 的 GitHub 条目缺 license（没有就写“未声明”）`);
@@ -45,7 +46,8 @@ const norm = items.map((x, i) => {
   };
 });
 
-const text = JSON.stringify(norm);
+// 先遮蔽 URL 与 DOI：链接里的长数字串不是自然人信息
+const text = JSON.stringify(norm).replace(/https?:\/\/[^\s"\\]+/g, "〔链接〕");
 const hits = R.scanRedaction(text);
 if (hits.length) errs.push(...hits.slice(0, 5).map((h) => `疑似自然人信息：${h.msg}（位置 ${h.at}）`));
 if (/(姓名|电话|邮箱|身份证)/.test(text)) errs.push("条目文字里出现“姓名/电话/邮箱/身份证”，请人工确认");

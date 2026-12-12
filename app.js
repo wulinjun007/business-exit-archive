@@ -785,7 +785,7 @@
     if (!G || !$("#global-main")) return;
     const items = G.items || [];
     const pill = (x) => {
-      const k = x.status === "可达" ? "ok" : x.status === "已停更" ? "old" : "warn";
+      const k = x.status === "可达" ? "ok" : x.status === "未核验" || x.status === "已停更" ? "old" : "warn";
       return `<span class="gstatus gstatus--${k}">${esc(x.status)}</span>`;
     };
     const card = (x) => `<article class="gcard" id="${esc(x.id)}">

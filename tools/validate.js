@@ -544,10 +544,11 @@ check("L4 全球参照：字段齐全、状态一致、可达即有 2xx、无自
     if (!cats.includes(x.category)) errs.push(`${x.id} 的类别非法：${x.category}`);
     if (!/^https?:\/\//.test(x.url || "")) errs.push(`${x.id} 的链接不是 http(s)`);
     if (x.status === "可达" && !(x.http_status >= 200 && x.http_status < 400)) errs.push(`${x.id} 标为可达但 HTTP 是 ${x.http_status}`);
+    if (x.status === "脚本受限" && !/403|412|401/.test(String(x.http_status))) errs.push(`${x.id} 标为脚本受限但 HTTP 是 ${x.http_status}`);
     if (x.category === "github" && !/^[\w.-]+\/[\w.-]+$/.test(x.name_original || "")) errs.push(`${x.id} 的 GitHub 条目缺 OWNER/REPO`);
   }
   if ((G.items || []).length && !cats.every((c) => G.items.some((x) => x.category === c))) errs.push("有类别没有任何条目（页面会出现空组）");
-  const text = JSON.stringify(G.items || []);
+  const text = JSON.stringify(G.items || []).replace(/https?:\/\/[^\s"\\]+/g, "〔链接〕");
   errs.push(...R.scanRedaction(text).slice(0, 3).map((h) => `疑似自然人信息：${h.msg}`));
   const html = fs.readFileSync(path.join(__dirname, "..", "global.html"), "utf8");
   if (!/src="global-data.js"/.test(html)) errs.push("global.html 没有加载 global-data.js");
