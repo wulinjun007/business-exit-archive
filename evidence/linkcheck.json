@@ -805,5 +805,74 @@
    "firstChunkBytes": 2633,
    "finalUrl": "https://www.creditchina.gov.cn/"
   }
- ]
+ ],
+ "recheck_2026_12_13": {
+  "note": "平台在 2026-12 更换文件路径，旧地址 404。以下为从公告页重新取得的新地址的复核结果；S20 下载超时，页面仍可达。",
+  "results": [
+   {
+    "id": "S05",
+    "url": "https://pccz.court.gov.cn/filedownloads/2024/2024-04-22/%E5%8F%97%E7%90%86%E3%80%81%E5%80%BA%E6%9D%83%E4%BA%BA%E7%94%B3%E6%8A%A5%E3%80%81%E4%B8%80%E5%80%BA%E4%BC%9A%E5%85%AC%E5%91%8A1713759620249.pdf?fn=%E5%8F%97%E7%90%86%E3%80%81%E5%80%BA%E6%9D%83%E4%BA%BA%E7%94%B3%E6%8A%A5%E3%80%81%E4%B8%80%E5%80%BA%E4%BC%9A%E5%85%AC%E5%91%8A.pdf",
+    "page": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=050CCB376BA9D1B9CAC892716FB21F1D",
+    "status": 200,
+    "bytes": 58061,
+    "verdict": "可达"
+   },
+   {
+    "id": "S06",
+    "url": "https://pccz.court.gov.cn/filedownloads//writ_entity/6/20250327/ff808081953adeee0195d529bdcc6d6e_1743038037452.pdf?fn=%E5%AE%A3%E7%A0%B4%E7%BB%88%E7%BB%93%E8%A3%81%E5%AE%9A%E4%B9%A6.pdf",
+    "page": "https://pccz.court.gov.cn/pcajxxw/pcws/wsxq?id=B00C067BBC91A978589FFB6E2F63BCCF",
+    "status": 200,
+    "bytes": 428654,
+    "verdict": "可达"
+   },
+   {
+    "id": "S07",
+    "url": "https://pccz.court.gov.cn/filedownloads/2025/2025-03-27/%E5%AE%A3%E5%91%8A%E7%BB%88%E7%BB%93%E5%85%AC%E5%91%8A1743038076539.pdf?fn=%E5%AE%A3%E7%A0%B4%E7%BB%88%E7%BB%93%E5%85%AC%E5%91%8A.pdf",
+    "page": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=F247526EC7A3FEC420AE53814D6BC979",
+    "status": 200,
+    "bytes": 22598,
+    "verdict": "可达"
+   },
+   {
+    "id": "S16",
+    "url": "https://pccz.court.gov.cn/filedownloads/2025/2025-03-13/%E5%8F%97%E7%90%86%E5%80%BA%E5%8A%A1%E4%BA%BA%E7%9A%84%E7%A0%B4%E4%BA%A7%E6%B8%85%E7%AE%97%E7%94%B3%E8%AF%B7-%E6%B0%91%E4%BA%8B%E8%A3%81%E5%AE%9A%E4%B9%A61741828257001.pdf?fn=%E5%8F%97%E7%90%86%E5%80%BA%E5%8A%A1%E4%BA%BA%E7%9A%84%E7%A0%B4%E4%BA%A7%E6%B8%85%E7%AE%97%E7%94%B3%E8%AF%B7-%E6%B0%91%E4%BA%8B%E8%A3%81%E5%AE%9A%E4%B9%A6.pdf",
+    "page": "https://pccz.court.gov.cn/pcajxxw/pcws/wsxq?id=253098961497635FA180CC6B3654C818",
+    "status": 200,
+    "bytes": 109886,
+    "verdict": "可达"
+   },
+   {
+    "id": "S17",
+    "url": "https://pccz.court.gov.cn/filedownloads/2025/2025-03-18/%E5%8F%97%E7%90%86%E7%A0%B4%E4%BA%A7%E6%B8%85%E7%AE%97%E7%94%B3%E8%AF%B7%E4%B8%80%E6%8C%87%E5%AE%9A%E7%AE%A1%E7%90%86%E4%BA%BA%E4%B8%80%E5%80%BA%E6%9D%83%E7%94%B3%E6%8A%A5%E4%B8%80%E5%80%BA%E4%BC%9A%E5%85%AC%E5%91%8A1742262704658.pdf?fn=%E5%8F%97%E7%90%86%E7%A0%B4%E4%BA%A7%E6%B8%85%E7%AE%97%E7%94%B3%E8%AF%B7%E4%B8%80%E6%8C%87%E5%AE%9A%E7%AE%A1%E7%90%86%E4%BA%BA%E4%B8%80%E5%80%BA%E6%9D%83%E7%94%B3%E6%8A%A5%E4%B8%80%E5%80%BA%E4%BC%9A%E5%85%AC%E5%91%8A.pdf",
+    "page": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=75F373963998ACB7F43B70F3B2638193",
+    "status": 200,
+    "bytes": 42252,
+    "verdict": "可达"
+   },
+   {
+    "id": "S20",
+    "url": "https://pccz.court.gov.cn/filedownloads/2025/2025-05-15/%E5%8D%97%E4%BA%AC%E5%85%8B%E8%8E%89%E4%B8%9D%E6%B1%80%E9%A3%9F%E5%93%81%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E7%A0%B4%E4%BA%A7%E5%8F%97%E7%90%86%E8%A3%81%E5%AE%9A%E4%B9%A61747273163374.pdf?fn=%E5%8D%97%E4%BA%AC%E5%85%8B%E8%8E%89%E4%B8%9D%E6%B1%80%E9%A3%9F%E5%93%81%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E7%A0%B4%E4%BA%A7%E5%8F%97%E7%90%86%E8%A3%81%E5%AE%9A%E4%B9%A6.pdf",
+    "page": "https://pccz.court.gov.cn/pcajxxw/pcws/wsxq?id=04DBCDDB66431B6E89B507EE526FC6A3",
+    "status": 206,
+    "bytes": 2048,
+    "verdict": "可达"
+   },
+   {
+    "id": "S21",
+    "url": "https://pccz.court.gov.cn/filedownloads/2025/2025-05-15/%E5%8D%97%E4%BA%AC%E5%85%8B%E8%8E%89%E4%B8%9D%E6%B1%80%E9%A3%9F%E5%93%81%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E7%A0%B4%E4%BA%A7%E6%B8%85%E7%AE%97%E5%85%AC%E5%91%8A1747273377046.pdf?fn=%E5%8D%97%E4%BA%AC%E5%85%8B%E8%8E%89%E4%B8%9D%E6%B1%80%E9%A3%9F%E5%93%81%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E7%A0%B4%E4%BA%A7%E6%B8%85%E7%AE%97%E5%85%AC%E5%91%8A.pdf",
+    "page": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=BA60248C3BD678C84F4429536771B94C",
+    "status": 200,
+    "bytes": 63474,
+    "verdict": "可达"
+   },
+   {
+    "id": "S22",
+    "url": "https://pccz.court.gov.cn/filedownloads/2025/2025-05-15/%E5%85%8B%E8%8E%89%E4%B8%9D%E6%B1%80%E4%B8%80%E5%80%BA%E4%BC%9A%E5%85%AC%E5%91%8A1747303248773.pdf?fn=%E5%85%8B%E8%8E%89%E4%B8%9D%E6%B1%80%E4%B8%80%E5%80%BA%E4%BC%9A%E5%85%AC%E5%91%8A.pdf",
+    "page": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=DD0438D485185E0D8114ACDB4E775D55",
+    "status": 200,
+    "bytes": 68364,
+    "verdict": "可达"
+   }
+  ]
+ }
 }
