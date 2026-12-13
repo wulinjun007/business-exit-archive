@@ -33,7 +33,7 @@ python3 -m http.server 8793 --bind 127.0.0.1 --directory .
 ## 数据与校验
 
 ```bash
-node tools/validate.js      # 67 项发布规则校验（含 30 条规则测试）；结果写入 validation-report.js
+node tools/validate.js      # 68 项发布规则校验（含 30 条规则测试）；结果写入 validation-report.js
 node tools/build-stats.js   # 从 evidence/sample/ 重新生成 stats.js
 node tools/export-ledger.js # 从 data.js 导出 evidence/*.csv 台账
 node tools/linkcheck.js     # 逐个访问来源链接，记录可达性
@@ -55,6 +55,8 @@ rules.js                   纯函数规则（状态、证据等级、程序节�
 stats.js                   由 tools/build-stats.js 生成的统计（勿手改）
 global-data.js             全球参照条目（逐条实测）
 styles.css                 苹果风格设计系统
+assets/                    原创插图（SVG）与统计短片（MP4 + 海报 + 字幕）
+tools/visuals/             短片的生成脚本（从 stats-summary.json 渲染）
 evidence/sample/           抽样入库数据（cases / docs / bodies / manifest）
 evidence/*.csv             人工可读台账（由 export-ledger.js 生成）
 tools/                     校验、统计、入库、导出、链接检查

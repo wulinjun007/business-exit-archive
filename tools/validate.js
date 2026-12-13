@@ -555,6 +555,28 @@ check("L4 全球参照：字段齐全、状态一致、可达即有 2xx、无自
   return errs;
 });
 
+check("M1 插图与短片：文件存在、页面引用、体积可控", () => {
+  const errs = [];
+  const must = [
+    ["assets/hero-archive.svg", "index.html"],
+    ["assets/denominator.svg", "global.html"],
+    ["assets/film/stats-film.mp4", "stats.html"],
+    ["assets/film/stats-film-poster.jpg", "stats.html"],
+    ["assets/film/stats-film.zh.vtt", "stats.html"],
+  ];
+  for (const [f, page] of must) {
+    const p = path.join(__dirname, "..", f);
+    if (!fs.existsSync(p)) { errs.push(`缺少 ${f}`); continue; }
+    const size = fs.statSync(p).size;
+    if (size < 200) errs.push(`${f} 过小（${size} 字节），可能是空文件`);
+    const html = fs.readFileSync(path.join(__dirname, "..", page), "utf8");
+    if (!html.includes(f)) errs.push(`${page} 没有引用 ${f}`);
+  }
+  const mp4 = path.join(__dirname, "..", "assets/film/stats-film.mp4");
+  if (fs.existsSync(mp4) && fs.statSync(mp4).size > 8 * 1024 * 1024) errs.push("短片超过 8 MB，影响移动端加载");
+  return errs;
+});
+
 /* ---------------- J. 规则函数测试集 ---------------- */
 for (const t of require("./testset.js").run()) results.push({ name: `测试集 ${t.id}  ${t.name}`, ok: t.ok, msgs: t.msgs });
 

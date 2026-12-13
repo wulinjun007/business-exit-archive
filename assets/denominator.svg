@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" height="300" role="img" aria-label="示意图：一百家企业的点阵中，只有三个被标出，表示公开破产案件只是全部企业里极小的一部分">
+  <defs>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#eaf2fd"/><stop offset="1" stop-color="#eaf2fd" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="380" cy="150" r="150" fill="url(#glow)"/>
+  <g fill="#dcdce1">
+    <!-- 20 x 5 dots, 100 total; three replaced below -->
+    <g id="grid">
+      <circle cx="62" cy="70" r="7"/><circle cx="94" cy="70" r="7"/><circle cx="126" cy="70" r="7"/><circle cx="158" cy="70" r="7"/><circle cx="190" cy="70" r="7"/><circle cx="222" cy="70" r="7"/><circle cx="254" cy="70" r="7"/><circle cx="286" cy="70" r="7"/><circle cx="318" cy="70" r="7"/><circle cx="350" cy="70" r="7"/><circle cx="382" cy="70" r="7"/><circle cx="414" cy="70" r="7"/><circle cx="446" cy="70" r="7"/><circle cx="478" cy="70" r="7"/><circle cx="510" cy="70" r="7"/><circle cx="542" cy="70" r="7"/><circle cx="574" cy="70" r="7"/><circle cx="606" cy="70" r="7"/><circle cx="638" cy="70" r="7"/><circle cx="670" cy="70" r="7"/>
+      <circle cx="62" cy="110" r="7"/><circle cx="94" cy="110" r="7"/><circle cx="126" cy="110" r="7"/><circle cx="158" cy="110" r="7"/><circle cx="190" cy="110" r="7"/><circle cx="222" cy="110" r="7"/><circle cx="254" cy="110" r="7"/><circle cx="286" cy="110" r="7"/><circle cx="318" cy="110" r="7"/><circle cx="350" cy="110" r="7"/><circle cx="382" cy="110" r="7"/><circle cx="414" cy="110" r="7"/><circle cx="446" cy="110" r="7"/><circle cx="478" cy="110" r="7"/><circle cx="510" cy="110" r="7"/><circle cx="542" cy="110" r="7"/><circle cx="574" cy="110" r="7"/><circle cx="606" cy="110" r="7"/><circle cx="638" cy="110" r="7"/><circle cx="670" cy="110" r="7"/>
+      <circle cx="62" cy="150" r="7"/><circle cx="94" cy="150" r="7"/><circle cx="126" cy="150" r="7"/><circle cx="158" cy="150" r="7"/><circle cx="190" cy="150" r="7"/><circle cx="222" cy="150" r="7"/><circle cx="254" cy="150" r="7"/><circle cx="286" cy="150" r="7"/><circle cx="318" cy="150" r="7"/><circle cx="350" cy="150" r="7"/><circle cx="382" cy="150" r="7"/><circle cx="414" cy="150" r="7"/><circle cx="446" cy="150" r="7"/><circle cx="478" cy="150" r="7"/><circle cx="510" cy="150" r="7"/><circle cx="542" cy="150" r="7"/><circle cx="574" cy="150" r="7"/><circle cx="606" cy="150" r="7"/><circle cx="638" cy="150" r="7"/><circle cx="670" cy="150" r="7"/>
+      <circle cx="62" cy="190" r="7"/><circle cx="94" cy="190" r="7"/><circle cx="126" cy="190" r="7"/><circle cx="158" cy="190" r="7"/><circle cx="190" cy="190" r="7"/><circle cx="222" cy="190" r="7"/><circle cx="254" cy="190" r="7"/><circle cx="286" cy="190" r="7"/><circle cx="318" cy="190" r="7"/><circle cx="350" cy="190" r="7"/><circle cx="382" cy="190" r="7"/><circle cx="414" cy="190" r="7"/><circle cx="446" cy="190" r="7"/><circle cx="478" cy="190" r="7"/><circle cx="510" cy="190" r="7"/><circle cx="542" cy="190" r="7"/><circle cx="574" cy="190" r="7"/><circle cx="606" cy="190" r="7"/><circle cx="638" cy="190" r="7"/><circle cx="670" cy="190" r="7"/>
+      <circle cx="62" cy="230" r="7"/><circle cx="94" cy="230" r="7"/><circle cx="126" cy="230" r="7"/><circle cx="158" cy="230" r="7"/><circle cx="190" cy="230" r="7"/><circle cx="222" cy="230" r="7"/><circle cx="254" cy="230" r="7"/><circle cx="286" cy="230" r="7"/><circle cx="318" cy="230" r="7"/><circle cx="350" cy="230" r="7"/><circle cx="382" cy="230" r="7"/><circle cx="414" cy="230" r="7"/><circle cx="446" cy="230" r="7"/><circle cx="478" cy="230" r="7"/><circle cx="510" cy="230" r="7"/><circle cx="542" cy="230" r="7"/><circle cx="574" cy="230" r="7"/><circle cx="606" cy="230" r="7"/><circle cx="638" cy="230" r="7"/><circle cx="670" cy="230" r="7"/>
+    </g>
+  </g>
+  <g>
+    <circle cx="350" cy="110" r="16" fill="none" stroke="#0071e3" stroke-opacity=".25" stroke-width="10"/>
+    <circle cx="350" cy="110" r="8" fill="#0071e3"/>
+    <circle cx="286" cy="190" r="16" fill="none" stroke="#0071e3" stroke-opacity=".25" stroke-width="10"/>
+    <circle cx="286" cy="190" r="8" fill="#0071e3"/>
+    <circle cx="542" cy="150" r="16" fill="none" stroke="#0071e3" stroke-opacity=".25" stroke-width="10"/>
+    <circle cx="542" cy="150" r="8" fill="#0071e3"/>
+  </g>
+</svg>

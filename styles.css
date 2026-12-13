@@ -713,3 +713,45 @@ body[data-page="index"] .page-head .lede { font-size: 21px; line-height: 1.5; co
   section.block > h2 { flex-direction: column; align-items: flex-start; gap: 4px; }
   section.block > h2 .hint { font-size: 13.5px; }
 }
+
+/* ---------- 插图与短片 ---------- */
+.page-head--hero { display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(280px, .92fr); gap: 48px; align-items: center; max-width: 1120px; }
+.page-head--hero .lede { max-width: 54ch; }
+.hero-art { margin: 0; }
+.hero-art img { display: block; width: 100%; height: auto; }
+.wide-art { margin: 0 0 30px; background: var(--surface); border-radius: 22px; box-shadow: var(--shadow); padding: 24px 26px 18px; }
+.wide-art img { display: block; width: 100%; height: auto; max-width: 660px; margin: 0 auto; }
+.wide-art figcaption { font-size: 13.5px; color: var(--muted); margin-top: 12px; text-align: center; line-height: 1.65; }
+.film { margin: 0 0 6px; }
+.film video { display: block; width: 100%; height: auto; border-radius: 22px; background: #000; box-shadow: var(--shadow); }
+.film figcaption { font-size: 13.5px; color: var(--muted); margin-top: 10px; line-height: 1.65; }
+.film-script ol { margin: 8px 0 0; padding-left: 20px; font-size: 14px; line-height: 1.7; }
+.film-script li { margin-bottom: 4px; }
+
+/* 轻量的入场动画：加载时播放一次，最终状态一定可见；不支持动画时直接显示 */
+@keyframes bar-grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@keyframes rise-in { from { opacity: .001; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+.statchart .hbar .track i { transform-origin: left center; animation: bar-grow .9s cubic-bezier(.22, .7, .2, 1) both; }
+.path > div { animation: rise-in .55s ease both; }
+.path > div:nth-child(2) { animation-delay: .06s; }
+.path > div:nth-child(3) { animation-delay: .12s; }
+.path > div:nth-child(4) { animation-delay: .18s; }
+.path > div:nth-child(5) { animation-delay: .24s; }
+.path > div:nth-child(6) { animation-delay: .30s; }
+@media (prefers-reduced-motion: reduce) {
+  .statchart .hbar .track i, .path > div { animation: none; }
+}
+@media (max-width: 900px) {
+  .page-head--hero { grid-template-columns: minmax(0, 1fr); gap: 22px; }
+  .hero-art { max-width: 340px; margin: 0 auto; order: 2; }
+}
+@media (prefers-reduced-motion: reduce) {
+  body.anim .statchart .hbar .track i { transform: none; transition: none; }
+  body.anim .path > div { opacity: 1; transform: none; transition: none; }
+}
+body[data-page="index"] .page-head--hero h1 { font-size: clamp(34px, 3.7vw, 52px); }
+body[data-page="stats"] .page-head h1 { font-size: clamp(30px, 3.3vw, 44px); }
+@media (max-width: 680px) {
+  body[data-page="index"] .page-head--hero h1 { font-size: 32px; }
+  body[data-page="stats"] .page-head h1 { font-size: 30px; }
+}

@@ -37,6 +37,7 @@
   <div class="layout">
     <nav class="rail" aria-label="页内导航">
       <h4>本页内容</h4>
+      <a href="#film">可视化短片</a>
       <a href="#frame">样本从哪里来</a>
       <a href="#who">谁申请的</a>
       <a href="#stage">走到了哪一步</a>
@@ -48,6 +49,23 @@
     </nav>
 
     <div class="main">
+      <section class="block" id="film" style="border-top:0;padding-top:6px"><h2>20 秒看懂这份样本 <span class="hint">可视化短片 · 无音轨，字幕可开</span></h2>
+        <figure class="film">
+          <video id="stats-film" controls playsinline preload="metadata" poster="assets/film/stats-film-poster.jpg" width="1440" height="810">
+            <source src="assets/film/stats-film.mp4" type="video/mp4">
+            <track kind="captions" src="assets/film/stats-film.zh.vtt" srclang="zh" label="中文字幕">
+            你的浏览器不支持内嵌视频。<a href="assets/film/stats-film.mp4">下载短片</a>。
+          </video>
+          <figcaption>短片里的每个数字都来自 <a href="stats.html#frame">本站统计</a>，画面逐帧标注基数与来源。它只描述样本，不计算失败率。</figcaption>
+        </figure>
+        <details class="basis film-script"><summary>文字版（与字幕相同）</summary><ol>
+          <li>164 个公开破产案件：全国企业破产重整案件信息网，检索词“餐饮”，公开时间 2021 至 2025。</li>
+          <li>按案号年份：2019–2020 年 3 件，2021 年 10 件，2022 年 9 件，2023 年 20 件，2024 年 50 件，2025 年 72 件。6 个列表页未取得。</li>
+          <li>程序节点：已宣告并终结 47 件，案件页未列文书 27 件，已受理未见结果 21 件，见债权申报等文书 16 件，已终结未见宣告 14 件，已宣告未见终结 12 件，其它节点 27 件。</li>
+          <li>谁在申请：读到正文并写明申请人的 21 案中，债权人 18 案，清算组或管理人 3 案；另有 12 案未写明。</li>
+          <li>这些数字不能算失败率，不是全部倒闭，而且是机器编码、未逐案复核。</li>
+        </ol></details></section>
+
       <section class="block" id="frame" style="border-top:0;padding-top:6px"><h2>样本从哪里来</h2><div id="frame-body"></div></section>
       <section class="block" id="who"><h2>谁申请的</h2><div id="who-body"></div></section>
       <section class="block" id="stage"><h2>走到了哪一步</h2><div id="stage-body"></div></section>
